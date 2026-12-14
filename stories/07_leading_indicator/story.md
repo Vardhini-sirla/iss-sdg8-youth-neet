@@ -1,4 +1,4 @@
-# Story 07 -- Leading Indicator
+# Story 07 -- Growth and Youth NEET Move Together — but Growth Doesn't Predict Next Year
 
 ## Decision question
 Does GDP growth predict changes in youth NEET rates, and at what lag?

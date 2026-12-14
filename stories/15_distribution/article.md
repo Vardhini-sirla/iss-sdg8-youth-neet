@@ -1,12 +1,18 @@
 ---
 title: "How the World's NEET Distribution Shifted in a Decade"
-subtitle: "A ridgeline plot shows the median fell from 18% to 14% and the spread narrowed"
+subtitle: "A balanced-panel ridgeline (64 countries) shows the median fell from 14% to 12% and the spread narrowed"
 tags: [Ridgeline Plot, Distribution, Youth NEET, Data Visualization, SDG 8]
 ---
 
-The median country NEET rate fell from 17.8% (2015) to 14.3% (2024), and the cross-country spread narrowed from 8.9 to 8.6 pp (std dev).
+On the balanced panel (64 countries with data every year), the median NEET rate fell from 14.3% (2015) to 11.8% (2024) (-2.5 pp), and the cross-country spread narrowed from 7.5 to 6.2 pp (std dev).
 
-Summary statistics -- means, medians, totals -- are useful but incomplete. They compress a 150-country distribution into a single number. I wanted to see the whole shape. I am Shia, a data analyst, and I built this ridgeline chart during my work as a Data Analytics & Research Intern at the International Sibling Society (ISS).
+Summary statistics -- means, medians, totals -- are useful but incomplete. They compress a distribution into a single number. I wanted to see the whole shape. I am Shia, a data analyst, and I built this ridgeline chart during my work as a Data Analytics & Research Intern at the International Sibling Society (ISS).
+
+## Why a balanced panel
+
+The unbalanced sample shows a median drop from 17.8% to 14.3%, but this mixes a real decline with composition bias: different countries report in different years, and countries with better statistical capacity (and often lower NEET) are over-represented in later years. The balanced panel eliminates this bias by tracking the same 64 countries throughout.
+
+By restricting to 64 countries with complete data, every ridge has the same membership. Changes in the distribution reflect real shifts, not sampling artefacts.
 
 ## Why a ridgeline
 
@@ -34,6 +40,6 @@ Each ridge is one year. The x-axis is NEET rate. Taller ridges mean more countri
 
 ## What I am unsure about
 
-Kernel density estimation is sensitive to bandwidth. A wider bandwidth smooths out features; a narrower one creates noise. I used a bandwidth of 0.3 (Scott's rule variant), which is a reasonable default but not optimal for every year.
+Kernel density estimation is sensitive to bandwidth. A wider bandwidth smooths out features; a narrower one creates noise. I used a bandwidth of 0.3 (Scott's rule variant), which is a reasonable default but not optimal for every year. The balanced panel (64 countries) skews toward higher-income countries with better data infrastructure; low-income countries are under-represented.
 
 The full code and data are in [the GitHub repository](https://github.com/vardhini-sirla/iss-sdg8-neet/tree/main/stories/15_distribution).

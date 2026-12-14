@@ -196,6 +196,31 @@ key_finding = (
 )
 print(f"\n  KEY FINDING: {key_finding}")
 
+# ── 8b. Liberia driver note ─────────────────────────────────────────
+# Explain what drives Liberia's ranking: trend component from sparse data
+liberia_row = score_df[score_df["iso3"] == "LBR"]
+liberia_note = ""
+if not liberia_row.empty:
+    lib_data = wide[(wide["iso3"] == "LBR") & (wide["neet_total"].notna())].sort_values("year")
+    lib_years = lib_data["year"].tolist()
+    lib_vals = lib_data["neet_total"].round(1).tolist()
+    lib_trend = liberia_row.iloc[0]["trend"]
+    lib_trend_n = liberia_row.iloc[0]["trend_n"]
+    lib_burden_n = liberia_row.iloc[0]["burden_n"]
+    lib_gap_n = liberia_row.iloc[0]["gap_n"]
+    liberia_note = (
+        f"Liberia's top-5 ranking is driven almost entirely by its trend component "
+        f"(normalised score {lib_trend_n:.2f}). The trend slope of {lib_trend:.1f} pp/yr "
+        f"comes from just {len(lib_years)} data points "
+        f"({', '.join(str(y) for y in lib_years)}: "
+        f"{', '.join(str(v) + '%' for v in lib_vals)}). "
+        f"A single-year jump of this magnitude from only two observations is unreliable "
+        f"and may reflect a methodological break or survey redesign rather than a real "
+        f"deterioration. Its burden ({lib_burden_n:.2f}) and gap ({lib_gap_n:.2f}) scores "
+        f"are modest. ISS should verify the data before prioritising Liberia."
+    )
+    print(f"  Liberia note: {liberia_note}")
+
 # ── 9. Write story.md ────────────────────────────────────────────────
 story_md = f"""# Story 01 – Prioritization
 
@@ -228,6 +253,9 @@ Robustness: re-ranked under three alternative weightings (burden-heavy 70/15/15,
 
 ## So what / recommendation
 Concentrate the first phase of ISS programming in these {len(robust5)} countries. Each scores high on burden *and* at least one equity or trajectory dimension. Begin with a gender-disaggregated needs assessment in each before designing interventions.
+
+## Note on Liberia
+{liberia_note if liberia_note else "Liberia did not appear in the robust top 5."}
 
 ## Robustness check
 The robust shortlist survives 3 of 4 weighting schemes. Only when gap or trend is weighted at 50% do 1–2 countries rotate in/out — the core set is stable.
@@ -278,6 +306,10 @@ What makes this list robust is that the same countries keep surfacing regardless
 If ISS launches a first-phase youth-employment programme, these {len(robust5)} countries are the defensible starting point. Each one scores high on burden *and* at least one equity or trajectory dimension.
 
 But a priority score is a starting line, not a finish line. The next step is a gender-disaggregated needs assessment in each country, because the score tells you *where* to look, not *what* to do. A country that ranks high on the gender gap, for instance, may need care-infrastructure investment more than a traditional skills programme.
+
+## A note on Liberia
+
+{liberia_note if liberia_note else "Liberia did not appear in the robust top 5."}
 
 ## What I am unsure about
 

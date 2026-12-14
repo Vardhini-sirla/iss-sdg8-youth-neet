@@ -21,7 +21,7 @@ Each dimension min-max normalised 0–1. Baseline weighting: 50% burden, 25% gap
 Robustness: re-ranked under three alternative weightings (burden-heavy 70/15/15, gap-heavy 25/50/25, trend-heavy 25/25/50). A country is "robust" if it appears in the top 5 under at least 3 of 4 schemes.
 
 ## Key finding
-Under 3 of 4 weighting schemes, Pakistan, Liberia, India, Afghanistan, Mali consistently rank in the top 5 priority countries for youth-employment intervention.
+Under 3 of 4 weighting schemes, India, Pakistan, Liberia, Afghanistan, Mali consistently rank in the top 5 priority countries for youth-employment intervention.
 
 ## Supporting results
 
@@ -45,6 +45,9 @@ Under 3 of 4 weighting schemes, Pakistan, Liberia, India, Afghanistan, Mali cons
 
 ## So what / recommendation
 Concentrate the first phase of ISS programming in these 5 countries. Each scores high on burden *and* at least one equity or trajectory dimension. Begin with a gender-disaggregated needs assessment in each before designing interventions.
+
+## Note on Liberia
+Liberia's top-5 ranking is driven almost entirely by its trend component (normalised score 1.00). The trend slope of 26.7 pp/yr comes from just 2 data points (2016, 2017: 13.2%, 39.9%). A single-year jump of this magnitude from only two observations is unreliable and may reflect a methodological break or survey redesign rather than a real deterioration. Its burden (0.01) and gap (0.27) scores are modest. ISS should verify the data before prioritising Liberia.
 
 ## Robustness check
 The robust shortlist survives 3 of 4 weighting schemes. Only when gap or trend is weighted at 50% do 1–2 countries rotate in/out — the core set is stable.

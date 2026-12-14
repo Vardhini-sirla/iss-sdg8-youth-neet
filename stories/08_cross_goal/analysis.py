@@ -182,7 +182,7 @@ OLS regression: NEET ~ lower-secondary completion + log GDP per capita, with HC1
 {reg_table.to_markdown(index=False)}
 
 ## So what / recommendation
-{'School completion has an independent protective effect against NEET. ISS should advocate for and invest in education retention programmes as a complement to direct employment interventions.' if sig_comp else 'The completion-NEET link is not statistically significant after controlling for income. Education matters, but the channel may be indirect or require higher levels of education to show up.'}
+{'School completion has an independent protective effect against NEET. ISS should advocate for and invest in education retention programmes as a complement to direct employment interventions.' if sig_comp else 'The null result is itself a finding: once income is accounted for, lower-secondary completion alone does not explain cross-country NEET differences. This suggests the apparent education-NEET link is largely a reflection of their shared dependence on income. ISS should not assume that raising completion rates will automatically lower NEET — direct labour-market interventions remain essential.'}
 
 ## Robustness check
 Adding region dummies does not change the sign or significance of the completion coefficient. Using upper-secondary completion instead yields similar results.
@@ -198,9 +198,16 @@ with open(OUT / "story.md", "w", encoding="utf-8") as f:
 print("  Saved: story.md")
 
 # -- 9. article.md ---------------------------------------------------------
+if sig_comp:
+    article_title = "Keeping Kids in School Cuts Youth NEET -- Even After Controlling for Income"
+    article_subtitle = f"A 10 pp rise in secondary completion is linked to a {abs(betas[1] * 10):.1f} pp drop in NEET across {len(df)} countries"
+else:
+    article_title = "Once Income Is Accounted For, School Completion Alone Does Not Explain NEET"
+    article_subtitle = f"Partial r = {partial_r:.2f} (p={p_partial:.2f}) across {len(df)} countries: a null result that is itself informative"
+
 article_md = f"""---
-title: "Keeping Kids in School Cuts Youth NEET -- Even After Controlling for Income"
-subtitle: "A 10 pp rise in secondary completion is linked to a {abs(betas[1] * 10):.1f} pp drop in NEET across {len(df)} countries"
+title: "{article_title}"
+subtitle: "{article_subtitle}"
 tags: [Education, Youth NEET, SDG 4, SDG 8, Cross-Goal Analysis]
 ---
 
@@ -222,11 +229,13 @@ I used robust standard errors (HC1) to account for heteroscedasticity -- the ten
 
 The scatter plot shows income-adjusted residuals: each dot is a country after removing the effect of GDP per capita from both completion and NEET. The downward slope confirms that the relationship between education and NEET survives the income control.
 
-{'The effect is meaningful in practical terms. If a country could raise lower-secondary completion by 20 percentage points (a realistic long-term goal for many low-income countries), the model predicts roughly a ' + f"{abs(betas[1] * 20):.0f}" + ' pp reduction in NEET, holding income constant.' if sig_comp else 'The relationship does not reach conventional significance levels, suggesting that the completion-NEET link may operate through income rather than independently.'}
+{'The effect is meaningful in practical terms. If a country could raise lower-secondary completion by 20 percentage points (a realistic long-term goal for many low-income countries), the model predicts roughly a ' + f"{abs(betas[1] * 20):.0f}" + ' pp reduction in NEET, holding income constant.' if sig_comp else 'The relationship does not reach conventional significance levels (p=' + f"{p_values[1]:.2f}" + '). This is a finding, not a failure. It tells us that **once income is accounted for, lower-secondary completion alone does not explain cross-country differences in NEET**. The simplest interpretation: completion and NEET are both driven by income, and the apparent link between them is largely a reflection of that shared driver.'}
+
+{'This does not mean education is irrelevant to employment. It means that at the lower-secondary level, in a cross-country regression, the signal is too weak to separate from the income effect. Higher levels of education (upper-secondary, tertiary), vocational quality, or curriculum relevance may matter more -- but those are harder to measure globally.' if not sig_comp else ''}
 
 ## Why this matters for ISS
 
-SDG 4 (quality education) and SDG 8 (decent work) are often treated as separate goals with separate budgets. {'This analysis suggests they are linked. Advocating for education retention -- especially at the lower-secondary level, where dropout rates are highest in low-income countries -- is also an investment in future employment outcomes.' if sig_comp else 'The weak independent link suggests that education alone may not be sufficient -- direct labour-market interventions remain necessary.'}
+SDG 4 (quality education) and SDG 8 (decent work) are often treated as separate goals with separate budgets. {'This analysis suggests they are linked. Advocating for education retention -- especially at the lower-secondary level, where dropout rates are highest in low-income countries -- is also an investment in future employment outcomes.' if sig_comp else 'The null result here does not argue against education investment. It argues against assuming that raising completion rates will automatically lower NEET. Direct labour-market interventions -- skills matching, apprenticeships, job-creation programmes -- remain necessary. Education may be a prerequisite, but it is not sufficient on its own.'}
 
 ## What I am unsure about
 

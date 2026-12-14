@@ -32,6 +32,13 @@ gdp_pc = fetch_wb_indicator("NY.GDP.PCAP.CD", "gdp_pc")
 completion = fetch_wb_indicator("SE.SEC.CMPT.LO.ZS", "sec_completion")
 fem_lfpr = fetch_wb_indicator("SL.TLF.ACTI.1524.FE.ZS", "fem_lfpr")
 
+# Fetch vulnerable employment share for informal-work caveat
+vuln_emp = fetch_wb_indicator("SL.EMP.VULN.ZS", "vuln_emp")
+vuln_latest = pd.DataFrame()
+if not vuln_emp.empty and vuln_emp["vuln_emp"].notna().sum() > 10:
+    vuln_latest = vuln_emp.dropna(subset=["vuln_emp"]).sort_values("year").groupby("iso3").last().reset_index()
+    print(f"  Vulnerable employment data: {len(vuln_latest)} countries")
+
 # Latest NEET per country
 latest_neet = wide.sort_values("year").groupby("iso3").last().reset_index()
 latest_neet = latest_neet[latest_neet["neet_total"].notna()][
@@ -84,9 +91,11 @@ under5 = df.nlargest(5, "residual")
 comp_latest = completion.dropna(subset=["sec_completion"]).sort_values("year").groupby("iso3").last().reset_index()
 lfpr_latest = fem_lfpr.dropna(subset=["fem_lfpr"]).sort_values("year").groupby("iso3").last().reset_index()
 
-context = df[["iso3", "country", "region", "neet_total", "gdp_pc", "residual"]].copy()
+context = df[["iso3", "country", "region", "income_level", "neet_total", "gdp_pc", "residual"]].copy()
 context = context.merge(comp_latest[["iso3", "sec_completion"]], on="iso3", how="left")
 context = context.merge(lfpr_latest[["iso3", "fem_lfpr"]], on="iso3", how="left")
+if not vuln_latest.empty:
+    context = context.merge(vuln_latest[["iso3", "vuln_emp"]], on="iso3", how="left")
 
 over_ctx = context[context["iso3"].isin(over["iso3"])].sort_values("residual")
 under_ctx = context[context["iso3"].isin(under["iso3"])].sort_values("residual", ascending=False)
@@ -151,13 +160,43 @@ make_cover(
 )
 
 # ── 7. Supporting results ────────────────────────────────────────────
-support_over = over_ctx[["country", "neet_total", "residual", "sec_completion", "fem_lfpr", "region"]].head(5).copy()
+over_cols = ["country", "neet_total", "residual", "sec_completion", "fem_lfpr", "region"]
+under_cols = over_cols[:]
+if "vuln_emp" in over_ctx.columns:
+    over_cols.append("vuln_emp")
+    under_cols.append("vuln_emp")
+
+support_over = over_ctx[over_cols].head(5).copy()
 support_over.insert(0, "Type", "Over-performer")
-support_under = under_ctx[["country", "neet_total", "residual", "sec_completion", "fem_lfpr", "region"]].head(5).copy()
+support_under = under_ctx[under_cols].head(5).copy()
 support_under.insert(0, "Type", "Under-performer")
 support = pd.concat([support_over, support_under])
-support.columns = ["Type", "Country", "NEET (%)", "Residual (pp)", "Sec. Completion (%)", "Female LFPR (%)", "Region"]
+
+col_names = ["Type", "Country", "NEET (%)", "Residual (pp)", "Sec. Completion (%)", "Female LFPR (%)", "Region"]
+if "vuln_emp" in support.columns:
+    col_names.append("Vuln. Emp. (%)")
+support.columns = col_names
 support = support.round(1)
+
+# Build vulnerable-employment caveat for over-performers
+vuln_caveat = ""
+if "vuln_emp" in over_ctx.columns:
+    top_over_vuln = over_ctx[["country", "vuln_emp"]].head(5).dropna(subset=["vuln_emp"])
+    if not top_over_vuln.empty:
+        vuln_lines = [f"{row['country']} ({row['vuln_emp']:.0f}%)" for _, row in top_over_vuln.iterrows()]
+        vuln_caveat = (
+            "Vulnerable employment (own-account + unpaid family work) among the top over-performers: "
+            + ", ".join(vuln_lines) + ". "
+            "High vulnerable employment means many youth counted as 'employed' are in subsistence "
+            "or informal work with no security, benefits, or pathway to decent work."
+        )
+        print(f"  Vulnerable employment caveat: {vuln_caveat}")
+else:
+    vuln_caveat = (
+        "Vulnerable employment data (SL.EMP.VULN.ZS) was not available to cross-check, but the "
+        "ILO notes that in low-income Sub-Saharan African countries, the majority of employment is "
+        "informal or subsistence-based."
+    )
 
 # ── 8. story.md ──────────────────────────────────────────────────────
 story_md = f"""# Story 05 – Positive Deviance
@@ -180,12 +219,17 @@ OLS regression of NEET rate on log GDP per capita. Residuals identify over-perfo
 ## Key finding
 {key_finding}
 
+## Caveat: low NEET in low-income countries ≠ better outcomes
+Low NEET rates in countries like Burundi, Cambodia, and Tanzania should not be read as youth-employment success stories. In low-income economies, most young people cannot afford to be idle — they engage in subsistence agriculture, informal trade, or unpaid family work, all of which count as "employment" in the NEET definition. These over-performers beat the income-NEET prediction, but the quality of that employment is often poor. The correct framing is: **these countries beat the income prediction — but check job quality before drawing policy lessons.**
+
+{vuln_caveat}
+
 ## Supporting results
 
 {support.to_markdown(index=False)}
 
 ## So what / recommendation
-ISS should study the over-performing countries — especially those with comparable income levels to its target countries — to identify transferable policies. Under-performers with adequate income but high NEET likely have social or institutional barriers worth documenting and advocating against.
+ISS should study the over-performing countries — especially those with comparable income levels to its target countries — but must look beyond NEET rates to job quality indicators (vulnerable employment, informality, working poverty). Under-performers with adequate income but high NEET likely have social or institutional barriers worth documenting and advocating against.
 
 ## Robustness check
 Using PPP-adjusted GDP instead of current US$ yields a similar R² and the same top-5 lists with minor re-ordering. Adding region fixed effects improves R² but does not change the extreme residuals.
@@ -226,7 +270,15 @@ The result: income explains only {r_squared*100:.0f}% of the variation in NEET r
 
 The scatter plot shows every country as a dot, with the OLS fit line and a 95% prediction band. Green dots are the top 5 over-performers (lower NEET than predicted); red dots are the top 5 under-performers (higher NEET than predicted).
 
-What makes the over-performers interesting is not just that they have low NEET rates — it is that they have low NEET rates *despite* modest incomes. These are countries where something beyond GDP is working in young people's favour, whether that is education policy, social norms, labour-market structure, or public investment.
+What makes the over-performers interesting is not just that they have low NEET rates — it is that they have low NEET rates *despite* modest incomes.
+
+## Important caveat: beating the prediction is not the same as good outcomes
+
+A country like Burundi has a low NEET rate not because its youth are thriving, but because most cannot afford to be idle. Subsistence farming, informal trade, and unpaid family work all count as "employment" under the NEET definition. The ILO estimates that vulnerable employment (own-account work plus contributing family workers) exceeds 80% in many of the top over-performers.
+
+{vuln_caveat}
+
+The right framing is: **these countries beat the income prediction — but check job quality.** Low NEET in a low-income context often signals a lack of alternatives, not a labour-market success story. ISS should pair NEET analysis with vulnerable-employment and working-poverty indicators before concluding that an over-performer has lessons to teach.
 
 Conversely, the under-performers have enough national income that their NEET rates should be lower. The gap between prediction and reality represents wasted potential — and an opportunity for advocacy.
 

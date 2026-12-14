@@ -22,7 +22,15 @@ Burundi has a NEET rate 24.8 pp lower than predicted by its income, while Vanuat
 
 The scatter plot shows every country as a dot, with the OLS fit line and a 95% prediction band. Green dots are the top 5 over-performers (lower NEET than predicted); red dots are the top 5 under-performers (higher NEET than predicted).
 
-What makes the over-performers interesting is not just that they have low NEET rates — it is that they have low NEET rates *despite* modest incomes. These are countries where something beyond GDP is working in young people's favour, whether that is education policy, social norms, labour-market structure, or public investment.
+What makes the over-performers interesting is not just that they have low NEET rates — it is that they have low NEET rates *despite* modest incomes.
+
+## Important caveat: beating the prediction is not the same as good outcomes
+
+A country like Burundi has a low NEET rate not because its youth are thriving, but because most cannot afford to be idle. Subsistence farming, informal trade, and unpaid family work all count as "employment" under the NEET definition. The ILO estimates that vulnerable employment (own-account work plus contributing family workers) exceeds 80% in many of the top over-performers.
+
+Vulnerable employment (own-account + unpaid family work) among the top over-performers: Burundi (84%), Cambodia (53%), Nigeria (67%), Guinea-Bissau (75%), Tanzania (84%). High vulnerable employment means many youth counted as 'employed' are in subsistence or informal work with no security, benefits, or pathway to decent work.
+
+The right framing is: **these countries beat the income prediction — but check job quality.** Low NEET in a low-income context often signals a lack of alternatives, not a labour-market success story. ISS should pair NEET analysis with vulnerable-employment and working-poverty indicators before concluding that an over-performer has lessons to teach.
 
 Conversely, the under-performers have enough national income that their NEET rates should be lower. The gap between prediction and reality represents wasted potential — and an opportunity for advocacy.
 

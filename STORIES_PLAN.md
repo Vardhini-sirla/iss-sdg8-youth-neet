@@ -50,4 +50,4 @@ Shared helpers: `src/story_common.py`
   12. Gapminder bubbles: 30/97 countries still above 20% NEET in 2024 despite wide income variation
   13. Heatmap: 5 of 40 highest-NEET countries show visible COVID spike; clustering reveals trajectory groups
   14. Bump chart: South Asia shifted 2 rank positions (largest regional reshuffle)
-  15. Distribution: Median NEET fell 17.8% to 14.3%; cross-country spread narrowed 8.9 to 8.6 pp
+  15. Distribution (balanced panel, 64 countries): Median NEET fell 14.3% to 11.8% (−2.5 pp); spread narrowed 7.5 to 6.2 pp

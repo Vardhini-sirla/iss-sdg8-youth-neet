@@ -1,6 +1,6 @@
 ---
-title: "Can GDP Growth Tell Us Where Youth NEET Will Fall Next?"
-subtitle: "A 145-country panel regression says yes, but barely"
+title: "Growth and Youth NEET Move Together — but Growth Doesn't Predict Next Year"
+subtitle: "A 145-country panel regression finds a same-year link but no lagged effect"
 tags: [GDP Growth, Youth NEET, Panel Regression, SDG 8, Leading Indicators]
 ---
 

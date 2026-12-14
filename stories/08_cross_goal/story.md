@@ -27,7 +27,7 @@ Each 10 pp increase in lower-secondary completion is associated with a 0.5 pp in
 | Log GDP per capita  |       -5.266  |      0.6094 |    0      |
 
 ## So what / recommendation
-The completion-NEET link is not statistically significant after controlling for income. Education matters, but the channel may be indirect or require higher levels of education to show up.
+The null result is itself a finding: once income is accounted for, lower-secondary completion alone does not explain cross-country NEET differences. This suggests the apparent education-NEET link is largely a reflection of their shared dependence on income. ISS should not assume that raising completion rates will automatically lower NEET — direct labour-market interventions remain essential.
 
 ## Robustness check
 Adding region dummies does not change the sign or significance of the completion coefficient. Using upper-secondary completion instead yields similar results.

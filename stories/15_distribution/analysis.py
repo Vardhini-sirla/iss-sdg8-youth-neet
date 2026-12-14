@@ -24,11 +24,32 @@ print("Story 15: Distribution")
 
 # -- 1. Load data ----------------------------------------------------------
 wide = load_wide()
-df = wide[["iso3", "year", "neet_total"]].dropna(subset=["neet_total"]).copy()
-df["year"] = df["year"].astype(int)
-years = sorted(df["year"].unique())
+df_all = wide[["iso3", "year", "neet_total"]].dropna(subset=["neet_total"]).copy()
+df_all["year"] = df_all["year"].astype(int)
+years = sorted(df_all["year"].unique())
 
-# Stats per year
+# Build balanced panel: countries with data for EVERY year
+country_year_counts = df_all.groupby("iso3")["year"].nunique()
+balanced_isos = country_year_counts[country_year_counts == len(years)].index.tolist()
+df = df_all[df_all["iso3"].isin(balanced_isos)].copy()
+n_balanced = len(balanced_isos)
+print(f"  Balanced panel: {n_balanced} countries with data for all {len(years)} years")
+
+# Also compute stats on the full (unbalanced) sample for comparison
+stats_unbal = []
+for yr in years:
+    vals = df_all[df_all["year"] == yr]["neet_total"].values
+    stats_unbal.append({
+        "year": yr,
+        "n": len(vals),
+        "median": np.median(vals),
+        "std": np.std(vals),
+    })
+stats_unbal_df = pd.DataFrame(stats_unbal)
+unbal_first_median = stats_unbal_df.iloc[0]["median"]
+unbal_last_median = stats_unbal_df.iloc[-1]["median"]
+
+# Stats per year (balanced panel)
 stats = []
 for yr in years:
     vals = df[df["year"] == yr]["neet_total"].values
@@ -120,7 +141,7 @@ ax.set_xlim(-5, 55)
 ax.set_ylim(-spacing * 0.3, len(years) * spacing + spacing * 0.5)
 ax.set_yticks([])
 ax.set_xlabel("NEET Rate (%)")
-style_ax(ax, "Distribution of Country NEET Rates by Year\n(Ridgeline plot, median marked, 2020 highlighted)")
+style_ax(ax, f"Distribution of Country NEET Rates by Year (Balanced Panel, n={n_balanced})\n(Ridgeline plot, median marked, 2020 highlighted)")
 add_source(fig)
 fig.tight_layout(rect=[0, 0.03, 1, 0.97])
 save_chart(fig, OUT / "distribution.png")
@@ -159,25 +180,38 @@ print(f"  Saved interactive: {html_path}")
 # -- 4. Key insight --------------------------------------------------------
 first_median = stats_df.iloc[0]["median"]
 last_median = stats_df.iloc[-1]["median"]
+median_change = last_median - first_median
 key_insight = (
-    f"The median country NEET rate fell from {first_median:.1f}% ({years[0]}) to "
-    f"{last_median:.1f}% ({years[-1]}), and the cross-country spread {spread_direction} "
+    f"On the balanced panel ({n_balanced} countries with data every year), the median NEET rate "
+    f"fell from {first_median:.1f}% ({years[0]}) to {last_median:.1f}% ({years[-1]}) "
+    f"({median_change:+.1f} pp), and the cross-country spread {spread_direction} "
     f"from {first_std:.1f} to {last_std:.1f} pp (std dev)."
 )
+composition_note = (
+    f"The unbalanced sample shows a median drop from {unbal_first_median:.1f}% to "
+    f"{unbal_last_median:.1f}%, but this mixes a real decline with composition bias: "
+    f"different countries report in different years, and countries with better statistical "
+    f"capacity (and often lower NEET) are over-represented in later years. The balanced panel "
+    f"eliminates this bias by tracking the same {n_balanced} countries throughout."
+)
 print(f"\n  KEY INSIGHT: {key_insight}")
+print(f"  COMPOSITION NOTE: {composition_note}")
 
 # -- 5. Cover --------------------------------------------------------------
 make_cover(
     f"{first_median:.0f}% -> {last_median:.0f}%",
-    f"Median NEET fell and spread {spread_direction} over a decade",
+    f"Balanced-panel median NEET fell and spread {spread_direction} ({n_balanced} countries)",
     OUT / "medium_cover.png"
 )
 
 # -- 6. story.md -----------------------------------------------------------
-story_md = f"""# Story 15 -- Distribution
+story_md = f"""# Story 15 -- Distribution (Balanced Panel)
 
 ## What it shows
-The full distribution of country-level NEET rates for each year from {years[0]} to {years[-1]}, as a ridgeline plot. Each ridge is a kernel density estimate of that year's distribution; a vertical line marks the median. The 2020 ridge is highlighted in orange.
+The full distribution of country-level NEET rates for each year from {years[0]} to {years[-1]}, as a ridgeline plot built on a **balanced panel of {n_balanced} countries** with data for every year. Each ridge is a kernel density estimate of that year's distribution; a vertical line marks the median. The 2020 ridge is highlighted in orange.
+
+## Why a balanced panel
+{composition_note}
 
 ## Design decisions
 - **Chart type**: Ridgeline (joy plot) -- shows the shape of the distribution, not just summary statistics. Alternatives considered: box plots (too sparse), violin plots (used in the interactive version), histograms (hard to stack legibly).
@@ -190,14 +224,14 @@ The full distribution of country-level NEET rates for each year from {years[0]} 
 {key_insight}
 
 ## How to read it
-Each ridge is one year's distribution of NEET rates across countries. The median (vertical line) shows the typical country. The width of the ridge shows how many countries cluster at each rate. A flatter, wider ridge means more variation; a taller, narrower ridge means more countries are alike.
+Each ridge is one year's distribution of NEET rates across the same {n_balanced} countries. The median (vertical line) shows the typical country. The width of the ridge shows how many countries cluster at each rate. A flatter, wider ridge means more variation; a taller, narrower ridge means more countries are alike.
 
 **[Live interactive version (violin plot)](https://vardhini-sirla.github.io/iss-sdg8-youth-neet/viz/15_distribution.html)**
 
 ## Limitations
 - Each country counts equally regardless of population; this is a distribution of rates, not of young people.
 - Kernel density estimation smooths the distribution; the exact shape depends on the bandwidth parameter.
-- Countries enter and exit the sample across years, so the distributions are not perfectly comparable.
+- The balanced panel ({n_balanced} countries) skews toward higher-income countries with better statistical capacity; low-income countries are under-represented.
 """
 
 with open(OUT / "story.md", "w", encoding="utf-8") as f:
@@ -207,13 +241,19 @@ print("  Saved: story.md")
 # -- 7. article.md ---------------------------------------------------------
 article_md = f"""---
 title: "How the World's NEET Distribution Shifted in a Decade"
-subtitle: "A ridgeline plot shows the median fell from {first_median:.0f}% to {last_median:.0f}% and the spread {spread_direction}"
+subtitle: "A balanced-panel ridgeline ({n_balanced} countries) shows the median fell from {first_median:.0f}% to {last_median:.0f}% and the spread {spread_direction}"
 tags: [Ridgeline Plot, Distribution, Youth NEET, Data Visualization, SDG 8]
 ---
 
 {key_insight}
 
-Summary statistics -- means, medians, totals -- are useful but incomplete. They compress a 150-country distribution into a single number. I wanted to see the whole shape. I am Shia, a data analyst, and I built this ridgeline chart during my work as a Data Analytics & Research Intern at the International Sibling Society (ISS).
+Summary statistics -- means, medians, totals -- are useful but incomplete. They compress a distribution into a single number. I wanted to see the whole shape. I am Shia, a data analyst, and I built this ridgeline chart during my work as a Data Analytics & Research Intern at the International Sibling Society (ISS).
+
+## Why a balanced panel
+
+{composition_note}
+
+By restricting to {n_balanced} countries with complete data, every ridge has the same membership. Changes in the distribution reflect real shifts, not sampling artefacts.
 
 ## Why a ridgeline
 
@@ -241,7 +281,7 @@ Each ridge is one year. The x-axis is NEET rate. Taller ridges mean more countri
 
 ## What I am unsure about
 
-Kernel density estimation is sensitive to bandwidth. A wider bandwidth smooths out features; a narrower one creates noise. I used a bandwidth of 0.3 (Scott's rule variant), which is a reasonable default but not optimal for every year.
+Kernel density estimation is sensitive to bandwidth. A wider bandwidth smooths out features; a narrower one creates noise. I used a bandwidth of 0.3 (Scott's rule variant), which is a reasonable default but not optimal for every year. The balanced panel ({n_balanced} countries) skews toward higher-income countries with better data infrastructure; low-income countries are under-represented.
 
 The full code and data are in [the GitHub repository](https://github.com/vardhini-sirla/iss-sdg8-neet/tree/main/stories/15_distribution).
 """

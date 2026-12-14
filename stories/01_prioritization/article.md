@@ -22,7 +22,7 @@ Each dimension was min-max normalised to a 0–1 scale, then combined with weigh
 
 ![Top 15 countries by priority score](prioritization.png)
 
-Under 3 of 4 weighting schemes, Pakistan, Liberia, India, Afghanistan, Mali consistently rank in the top 5 priority countries for youth-employment intervention.
+Under 3 of 4 weighting schemes, India, Pakistan, Liberia, Afghanistan, Mali consistently rank in the top 5 priority countries for youth-employment intervention.
 
 The chart shows the top 15 countries by baseline score, with the robust top 5 highlighted in orange. The inset table shows how often each country appears in the top 5 across all four weighting schemes.
 
@@ -33,6 +33,10 @@ What makes this list robust is that the same countries keep surfacing regardless
 If ISS launches a first-phase youth-employment programme, these 5 countries are the defensible starting point. Each one scores high on burden *and* at least one equity or trajectory dimension.
 
 But a priority score is a starting line, not a finish line. The next step is a gender-disaggregated needs assessment in each country, because the score tells you *where* to look, not *what* to do. A country that ranks high on the gender gap, for instance, may need care-infrastructure investment more than a traditional skills programme.
+
+## A note on Liberia
+
+Liberia's top-5 ranking is driven almost entirely by its trend component (normalised score 1.00). The trend slope of 26.7 pp/yr comes from just 2 data points (2016, 2017: 13.2%, 39.9%). A single-year jump of this magnitude from only two observations is unreliable and may reflect a methodological break or survey redesign rather than a real deterioration. Its burden (0.01) and gap (0.27) scores are modest. ISS should verify the data before prioritising Liberia.
 
 ## What I am unsure about
 

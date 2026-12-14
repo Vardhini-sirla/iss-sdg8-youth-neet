@@ -1,6 +1,6 @@
 ---
-title: "Keeping Kids in School Cuts Youth NEET -- Even After Controlling for Income"
-subtitle: "A 10 pp rise in secondary completion is linked to a 0.5 pp drop in NEET across 153 countries"
+title: "Once Income Is Accounted For, School Completion Alone Does Not Explain NEET"
+subtitle: "Partial r = 0.11 (p=0.16) across 153 countries: a null result that is itself informative"
 tags: [Education, Youth NEET, SDG 4, SDG 8, Cross-Goal Analysis]
 ---
 
@@ -22,11 +22,13 @@ Each 10 pp increase in lower-secondary completion is associated with a 0.5 pp in
 
 The scatter plot shows income-adjusted residuals: each dot is a country after removing the effect of GDP per capita from both completion and NEET. The downward slope confirms that the relationship between education and NEET survives the income control.
 
-The relationship does not reach conventional significance levels, suggesting that the completion-NEET link may operate through income rather than independently.
+The relationship does not reach conventional significance levels (p=0.16). This is a finding, not a failure. It tells us that **once income is accounted for, lower-secondary completion alone does not explain cross-country differences in NEET**. The simplest interpretation: completion and NEET are both driven by income, and the apparent link between them is largely a reflection of that shared driver.
+
+This does not mean education is irrelevant to employment. It means that at the lower-secondary level, in a cross-country regression, the signal is too weak to separate from the income effect. Higher levels of education (upper-secondary, tertiary), vocational quality, or curriculum relevance may matter more -- but those are harder to measure globally.
 
 ## Why this matters for ISS
 
-SDG 4 (quality education) and SDG 8 (decent work) are often treated as separate goals with separate budgets. The weak independent link suggests that education alone may not be sufficient -- direct labour-market interventions remain necessary.
+SDG 4 (quality education) and SDG 8 (decent work) are often treated as separate goals with separate budgets. The null result here does not argue against education investment. It argues against assuming that raising completion rates will automatically lower NEET. Direct labour-market interventions -- skills matching, apprenticeships, job-creation programmes -- remain necessary. Education may be a prerequisite, but it is not sufficient on its own.
 
 ## What I am unsure about
 

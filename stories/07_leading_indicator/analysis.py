@@ -126,7 +126,7 @@ ax.axvline(0, color=C["dark"], linewidth=1, linestyle="--", alpha=0.6, zorder=1)
 ax.set_yticks(y_pos)
 ax.set_yticklabels(lag_labels, fontsize=11)
 ax.invert_yaxis()
-style_ax(ax, f"Effect of GDP Growth on NEET Change (pp)\nFixed-effects panel, {n_groups} countries, clustered SEs")
+style_ax(ax, f"Growth and Youth NEET Move Together — but Growth Doesn't Predict Next Year\nFixed-effects panel, {n_groups} countries, clustered SEs")
 ax.set_xlabel("Coefficient (pp change in NEET per 1 pp GDP growth)")
 add_source(fig, "Source: World Bank WDI / ILO, SDG 8.6.1 | GDP growth: NY.GDP.MKTP.KD.ZG")
 fig.tight_layout(rect=[0, 0.03, 1, 0.97])
@@ -168,7 +168,7 @@ support.columns = ["Lag", "Coefficient", "Clustered SE", "p-value"]
 support = support.round(4)
 
 # -- 7. story.md -----------------------------------------------------------
-story_md = f"""# Story 07 -- Leading Indicator
+story_md = f"""# Story 07 -- Growth and Youth NEET Move Together — but Growth Doesn't Predict Next Year
 
 ## Decision question
 Does GDP growth predict changes in youth NEET rates, and at what lag?
@@ -209,8 +209,8 @@ print("  Saved: story.md")
 
 # -- 8. article.md ---------------------------------------------------------
 article_md = f"""---
-title: "Can GDP Growth Tell Us Where Youth NEET Will Fall Next?"
-subtitle: "A {n_groups}-country panel regression says {'yes, but barely' if sig_lags else 'not really'}"
+title: "Growth and Youth NEET Move Together — but Growth Doesn't Predict Next Year"
+subtitle: "A {n_groups}-country panel regression finds a same-year link but no lagged effect"
 tags: [GDP Growth, Youth NEET, Panel Regression, SDG 8, Leading Indicators]
 ---
 
