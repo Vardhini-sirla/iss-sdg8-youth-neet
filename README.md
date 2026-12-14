@@ -2,7 +2,7 @@
 
 **A data-driven look at youth not in education, employment, or training across 180+ countries, with a 64-country balanced panel to cut through composition bias.**
 
-*Includes 10 decision-focused analyses: prioritization, decomposition, panel regression, forecasting with uncertainty and missing-data analysis.*
+*Includes 10 decision-focused analyses: prioritization, decomposition, panel regression, forecasting with uncertainty and missing-data analysis. Plus 5 interactive visualization stories with live Plotly charts on GitHub Pages.*
 
 [![Live Dashboard](https://img.shields.io/badge/Live_Dashboard-GitHub_Pages-blue)](https://vardhini-sirla.github.io/iss-sdg8-youth-neet/)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
@@ -75,6 +75,20 @@ Each story answers a decision a nonprofit (ISS) would face, backed by reproducib
 
 ---
 
+## Visual Gallery
+
+Five visualization stories with interactive Plotly charts hosted on GitHub Pages. Each includes a static PNG, a design write-up (`story.md`), and a Medium article draft (`article.md`).
+
+| | |
+|---|---|
+| [![Animated Map](stories/11_animated_map/animated_map.png)](https://vardhini-sirla.github.io/iss-sdg8-youth-neet/viz/11_animated_map.html) | **11. Animated Map** — Choropleth of NEET by country, 2015–2024, with year slider. 81% of countries improved. [Live](https://vardhini-sirla.github.io/iss-sdg8-youth-neet/viz/11_animated_map.html) · [story](stories/11_animated_map/story.md) · [article](stories/11_animated_map/article.md) |
+| [![Gapminder Bubbles](stories/12_gapminder_bubbles/gapminder_bubbles.png)](https://vardhini-sirla.github.io/iss-sdg8-youth-neet/viz/12_gapminder_bubbles.html) | **12. Gapminder Bubbles** — GDP pc vs NEET, bubble = population, animated by year. 30 of 97 countries still above 20%. [Live](https://vardhini-sirla.github.io/iss-sdg8-youth-neet/viz/12_gapminder_bubbles.html) · [story](stories/12_gapminder_bubbles/story.md) · [article](stories/12_gapminder_bubbles/article.md) |
+| [![Heatmap](stories/13_heatmap/heatmap.png)](https://vardhini-sirla.github.io/iss-sdg8-youth-neet/viz/13_heatmap.html) | **13. Heatmap** — 40 highest-NEET countries, clustered by trajectory. 2020 column marked. [Live](https://vardhini-sirla.github.io/iss-sdg8-youth-neet/viz/13_heatmap.html) · [story](stories/13_heatmap/story.md) · [article](stories/13_heatmap/article.md) |
+| [![Bump Chart](stories/14_bump_chart/bump_chart.png)](https://vardhini-sirla.github.io/iss-sdg8-youth-neet/viz/14_bump_chart.html) | **14. Bump Chart** — Regional NEET rankings over time. South Asia shifted 2 positions. [Live](https://vardhini-sirla.github.io/iss-sdg8-youth-neet/viz/14_bump_chart.html) · [story](stories/14_bump_chart/story.md) · [article](stories/14_bump_chart/article.md) |
+| [![Distribution](stories/15_distribution/distribution.png)](https://vardhini-sirla.github.io/iss-sdg8-youth-neet/viz/15_distribution.html) | **15. Distribution** — Ridgeline of country NEET distributions by year. Median fell 17.8% to 14.3%; spread narrowed. [Live](https://vardhini-sirla.github.io/iss-sdg8-youth-neet/viz/15_distribution.html) · [story](stories/15_distribution/story.md) · [article](stories/15_distribution/article.md) |
+
+---
+
 ## Methods
 
 | Item | Detail |
@@ -109,13 +123,16 @@ iss-sdg8-youth-neet/
 │   ├── dashboard.html    # Interactive Plotly dashboard (self-contained)
 │   ├── summary.md        # Detailed findings write-up
 │   └── analysis_results.json
-├── stories/              # 10 decision-focused analyses
+├── stories/              # 10 decision analyses + 5 visualization stories
 │   ├── 01_prioritization/  # analysis.py, chart PNGs, story.md, article.md
-│   ├── 02_shock_recovery/
 │   ├── ...
-│   └── 10_data_risk/
+│   ├── 10_data_risk/
+│   ├── 11_animated_map/    # + interactive HTML in docs/viz/
+│   ├── ...
+│   └── 15_distribution/
 ├── docs/
-│   └── index.html        # GitHub Pages (copy of dashboard.html)
+│   ├── index.html        # GitHub Pages (copy of dashboard.html)
+│   └── viz/              # Interactive Plotly charts (11-15)
 ├── src/
 │   ├── run_all.py        # Pipeline orchestrator (includes stories)
 │   ├── story_common.py   # Shared helpers for decision stories

@@ -34,6 +34,11 @@ STORY_STEPS = [
     ("stories/08_cross_goal/analysis.py", "Story 08: Cross-Goal"),
     ("stories/09_forecast_2030/analysis.py", "Story 09: Forecast 2030"),
     ("stories/10_data_risk/analysis.py", "Story 10: Data Risk"),
+    ("stories/11_animated_map/analysis.py", "Story 11: Animated Map"),
+    ("stories/12_gapminder_bubbles/analysis.py", "Story 12: Gapminder Bubbles"),
+    ("stories/13_heatmap/analysis.py", "Story 13: Heatmap"),
+    ("stories/14_bump_chart/analysis.py", "Story 14: Bump Chart"),
+    ("stories/15_distribution/analysis.py", "Story 15: Distribution"),
 ]
 
 
