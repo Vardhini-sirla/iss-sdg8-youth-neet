@@ -34,7 +34,7 @@ Shared helpers: `src/story_common.py`
 ## Session log
 
 - **Session 1** (2026-12-14): Stories 1-5 complete. Key findings:
-  1. Pakistan, Liberia, India, Afghanistan, Mali consistently rank top 5 under 3+ weighting schemes
+  1. Afghanistan, Pakistan, India, Sudan, Malawi rank top 5 under 3+ weighting schemes (trend requires ≥3 data points spanning 4+ years)
   2. 69% of countries recovered female NEET to pre-COVID levels vs 54% for males by 2023
   3. Median 76% of youth NEET is inactivity, not unemployment; 20 countries inactivity-driven
   4. 25 countries have gender gap >10 pp; 9 stuck, 6 widening

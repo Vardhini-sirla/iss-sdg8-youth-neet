@@ -15,7 +15,7 @@ If economic growth reliably reduces NEET, then ISS can time interventions around
 Fixed-effects panel regression: change in NEET(t) on GDP growth at lags 0, 1, and 2 years. Country fixed effects absorb time-invariant country characteristics. Standard errors clustered at the country level to account for within-country serial correlation.
 
 ## Key finding
-A 1 pp increase in GDP growth is associated with a 0.199 pp decrease in NEET the same year (p=0.000, 145-country fixed-effects panel).
+A 1 pp increase in GDP growth is associated with a 0.199 pp decrease in NEET the same year (p<0.001, 145-country fixed-effects panel).
 
 ## Supporting results
 

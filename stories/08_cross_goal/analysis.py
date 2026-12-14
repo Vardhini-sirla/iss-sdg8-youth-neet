@@ -21,6 +21,13 @@ from story_common import (
 OUT = pathlib.Path(__file__).resolve().parent
 print("Story 08: Cross-Goal")
 
+def fmt_p(p, digits=3):
+    """Format p-value: use p<0.001 instead of p=0.000."""
+    threshold = 10 ** -digits
+    if p < threshold:
+        return f"p<{threshold}"
+    return f"p={p:.{digits}f}"
+
 # -- 1. Load data ----------------------------------------------------------
 wide = load_wide()
 gdp_pc = fetch_wb_indicator("NY.GDP.PCAP.CD", "gdp_pc")
@@ -73,8 +80,8 @@ ss_tot = np.sum((y - y.mean())**2)
 r2 = 1 - ss_res / ss_tot
 
 print(f"  R2 = {r2:.3f}")
-print(f"  Completion coeff: {betas[1]:.3f} (SE={se_robust[1]:.3f}, p={p_values[1]:.4f})")
-print(f"  Log GDP coeff:    {betas[2]:.3f} (SE={se_robust[2]:.3f}, p={p_values[2]:.4f})")
+print(f"  Completion coeff: {betas[1]:.3f} (SE={se_robust[1]:.3f}, {fmt_p(p_values[1], 4)})")
+print(f"  Log GDP coeff:    {betas[2]:.3f} (SE={se_robust[2]:.3f}, {fmt_p(p_values[2], 4)})")
 
 # -- 3. Partial residuals for scatter --------------------------------------
 # Residualize NEET and completion on log_gdp_pc
@@ -135,7 +142,7 @@ sig_comp = p_values[1] < 0.05
 key_finding = (
     f"Each 10 pp increase in lower-secondary completion is associated with a "
     f"{abs(betas[1] * 10):.1f} pp {'decrease' if betas[1] < 0 else 'increase'} in NEET, "
-    f"controlling for income (p={p_values[1]:.3f}). "
+    f"controlling for income ({fmt_p(p_values[1])}). "
     f"Partial r = {partial_r:.2f} across {len(df)} countries."
 )
 print(f"\n  KEY FINDING: {key_finding}")

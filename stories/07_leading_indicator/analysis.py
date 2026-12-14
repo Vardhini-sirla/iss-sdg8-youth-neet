@@ -21,6 +21,13 @@ from story_common import (
 OUT = pathlib.Path(__file__).resolve().parent
 print("Story 07: Leading Indicator")
 
+def fmt_p(p, digits=3):
+    """Format p-value: use p<0.001 instead of p=0.000."""
+    threshold = 10 ** -digits  # 0.001 for digits=3
+    if p < threshold:
+        return f"p<{threshold}"
+    return f"p={p:.{digits}f}"
+
 # -- 1. Load data ----------------------------------------------------------
 wide = load_wide()
 gdp_growth = fetch_wb_indicator("NY.GDP.MKTP.KD.ZG", "gdp_growth")
@@ -117,7 +124,7 @@ for i in range(len(betas)):
     # Label
     sig = "*" if p_values[i] < 0.05 else ""
     ax.text(results.iloc[i]["CI_upper"] + 0.005, y_pos[i],
-            f"  {betas[i]:.3f}{sig} (p={p_values[i]:.3f})",
+            f"  {betas[i]:.3f}{sig} ({fmt_p(p_values[i])})",
             va="center", fontsize=10, color=C["dark"])
 
 # Zero reference line
@@ -141,14 +148,14 @@ if sig_lags:
         f"A 1 pp increase in GDP growth is associated with a {abs(betas[best_lag]):.3f} pp "
         f"{'decrease' if betas[best_lag] < 0 else 'increase'} in NEET the "
         f"{'same year' if best_lag == 0 else f'{best_lag} year(s) later'} "
-        f"(p={p_values[best_lag]:.3f}, {n_groups}-country fixed-effects panel)."
+        f"({fmt_p(p_values[best_lag])}, {n_groups}-country fixed-effects panel)."
     )
 else:
     # Pick the strongest even if not significant
     best_lag = np.argmin(betas)
     key_finding = (
         f"GDP growth shows no statistically significant effect on NEET at any lag "
-        f"(strongest: lag {best_lag}, coeff={betas[best_lag]:.3f}, p={p_values[best_lag]:.3f}); "
+        f"(strongest: lag {best_lag}, coeff={betas[best_lag]:.3f}, {fmt_p(p_values[best_lag])}); "
         f"growth alone is not enough to move the needle."
     )
 print(f"\n  KEY FINDING: {key_finding}")

@@ -18,7 +18,7 @@ To isolate the within-country effect (does growth in *this* country predict NEET
 
 ![Coefficient plot](leading_indicator.png)
 
-A 1 pp increase in GDP growth is associated with a 0.199 pp decrease in NEET the same year (p=0.000, 145-country fixed-effects panel).
+A 1 pp increase in GDP growth is associated with a 0.199 pp decrease in NEET the same year (p<0.001, 145-country fixed-effects panel).
 
 The chart shows the coefficient estimate for each lag, with 95% confidence intervals. The orange point is statistically significant; grey points are not. The dashed line at zero is the null hypothesis: growth has no effect.
 

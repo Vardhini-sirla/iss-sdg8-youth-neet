@@ -61,19 +61,42 @@ latest["neet_count"] = (latest["neet_total"] / 100) * latest["youth_pop"]
 latest["gap"] = latest["gender_gap"].abs()  # absolute gap, but we prefer raw
 
 # Trend: slope of neet_total since 2015 (positive = worsening)
+# Require >= 3 data points spanning >= 4 years; otherwise trend is unreliable.
+MIN_TREND_POINTS = 3
+MIN_TREND_SPAN = 4  # years between first and last observation
+
 def trend_slope(iso3):
     sub = wide[(wide["iso3"] == iso3) & (wide["neet_total"].notna())].sort_values("year")
-    if len(sub) < 2:
+    if len(sub) < MIN_TREND_POINTS:
+        return np.nan
+    span = sub["year"].max() - sub["year"].min()
+    if span < MIN_TREND_SPAN:
         return np.nan
     x = sub["year"].values - 2015
     y = sub["neet_total"].values
     slope = np.polyfit(x, y, 1)[0]
     return slope
 
-latest["trend"] = latest["iso3"].apply(trend_slope)
+latest["trend_raw"] = latest["iso3"].apply(trend_slope)
 
-# Drop rows missing any scoring component
-score_df = latest.dropna(subset=["neet_count", "gender_gap", "trend"]).copy()
+# Countries with insufficient trend data get flagged and assigned median trend (neutral)
+trend_flagged = latest[latest["trend_raw"].isna() & latest["neet_count"].notna() & latest["gender_gap"].notna()].copy()
+trend_flagged_isos = set(trend_flagged["iso3"])
+median_trend = latest["trend_raw"].median()
+
+latest["trend"] = latest["trend_raw"].fillna(median_trend)
+latest["trend_flag"] = latest["trend_raw"].isna()
+
+n_flagged = latest["trend_flag"].sum()
+print(f"  Countries with trend set to median (insufficient data): {n_flagged}")
+
+# Check Liberia specifically
+lib_check = latest[latest["iso3"] == "LBR"]
+if not lib_check.empty:
+    print(f"  Liberia trend_raw={lib_check.iloc[0]['trend_raw']}, trend={lib_check.iloc[0]['trend']:.2f}, flagged={lib_check.iloc[0]['trend_flag']}")
+
+# Drop rows missing burden or gender_gap (trend is now filled for all)
+score_df = latest.dropna(subset=["neet_count", "gender_gap"]).copy()
 print(f"  Countries with complete data for scoring: {len(score_df)}")
 
 # ── 3. Min-max normalise ─────────────────────────────────────────────
@@ -196,30 +219,32 @@ key_finding = (
 )
 print(f"\n  KEY FINDING: {key_finding}")
 
-# ── 8b. Liberia driver note ─────────────────────────────────────────
-# Explain what drives Liberia's ranking: trend component from sparse data
-liberia_row = score_df[score_df["iso3"] == "LBR"]
-liberia_note = ""
-if not liberia_row.empty:
-    lib_data = wide[(wide["iso3"] == "LBR") & (wide["neet_total"].notna())].sort_values("year")
-    lib_years = lib_data["year"].tolist()
-    lib_vals = lib_data["neet_total"].round(1).tolist()
-    lib_trend = liberia_row.iloc[0]["trend"]
-    lib_trend_n = liberia_row.iloc[0]["trend_n"]
-    lib_burden_n = liberia_row.iloc[0]["burden_n"]
-    lib_gap_n = liberia_row.iloc[0]["gap_n"]
-    liberia_note = (
-        f"Liberia's top-5 ranking is driven almost entirely by its trend component "
-        f"(normalised score {lib_trend_n:.2f}). The trend slope of {lib_trend:.1f} pp/yr "
-        f"comes from just {len(lib_years)} data points "
-        f"({', '.join(str(y) for y in lib_years)}: "
-        f"{', '.join(str(v) + '%' for v in lib_vals)}). "
-        f"A single-year jump of this magnitude from only two observations is unreliable "
-        f"and may reflect a methodological break or survey redesign rather than a real "
-        f"deterioration. Its burden ({lib_burden_n:.2f}) and gap ({lib_gap_n:.2f}) scores "
-        f"are modest. ISS should verify the data before prioritising Liberia."
-    )
-    print(f"  Liberia note: {liberia_note}")
+# ── 8b. Trend-filter note ───────────────────────────────────────────
+# Build a note about countries excluded from reliable trend scoring
+flagged_in_top15 = score_df[score_df["iso3"].isin(top15["iso3"]) & score_df["trend_flag"]]
+flagged_names = flagged_in_top15["country"].tolist()
+
+# Liberia-specific note (always include since it was in the previous robust top 5)
+lib_data = wide[(wide["iso3"] == "LBR") & (wide["neet_total"].notna())].sort_values("year")
+lib_years = lib_data["year"].tolist()
+lib_vals = lib_data["neet_total"].round(1).tolist()
+liberia_note = (
+    f"Liberia had only {len(lib_years)} NEET observations "
+    f"({', '.join(str(y) for y in lib_years)}: "
+    f"{', '.join(str(v) + '%' for v in lib_vals)}), "
+    f"producing an extreme trend slope of {lib_vals[-1] - lib_vals[0]:.0f} pp in one year. "
+    f"Because this fell below the 3-point / 4-year threshold, Liberia's trend was set to "
+    f"the median ({median_trend:.2f} pp/yr). It previously appeared in the top 5 solely "
+    f"due to that unreliable trend; with the filter applied it no longer dominates the ranking."
+)
+print(f"  Liberia note: {liberia_note}")
+
+trend_filter_note = (
+    f"To avoid unreliable trend estimates, countries with fewer than {MIN_TREND_POINTS} "
+    f"NEET observations or a data span shorter than {MIN_TREND_SPAN} years receive the "
+    f"median trend score ({median_trend:.2f} pp/yr) instead of their raw slope. "
+    f"{n_flagged} countries were affected."
+)
 
 # ── 9. Write story.md ────────────────────────────────────────────────
 story_md = f"""# Story 01 – Prioritization
@@ -239,7 +264,7 @@ Donor budgets are finite. Picking the right countries maximises the number of yo
 Three dimensions scored per country:
 1. **Burden** — NEET count (rate × youth population)
 2. **Gender gap** — female minus male NEET rate (latest year)
-3. **Trend** — OLS slope of total NEET since 2015 (positive = worsening)
+3. **Trend** — OLS slope of total NEET since 2015 (positive = worsening). Countries with fewer than {MIN_TREND_POINTS} observations or a data span shorter than {MIN_TREND_SPAN} years receive the median trend ({median_trend:.2f} pp/yr) to avoid unreliable extremes.
 
 Each dimension min-max normalised 0–1. Baseline weighting: 50% burden, 25% gap, 25% trend.
 Robustness: re-ranked under three alternative weightings (burden-heavy 70/15/15, gap-heavy 25/50/25, trend-heavy 25/25/50). A country is "robust" if it appears in the top 5 under at least 3 of 4 schemes.
@@ -254,8 +279,11 @@ Robustness: re-ranked under three alternative weightings (burden-heavy 70/15/15,
 ## So what / recommendation
 Concentrate the first phase of ISS programming in these {len(robust5)} countries. Each scores high on burden *and* at least one equity or trajectory dimension. Begin with a gender-disaggregated needs assessment in each before designing interventions.
 
+## Trend-data filter
+{trend_filter_note}
+
 ## Note on Liberia
-{liberia_note if liberia_note else "Liberia did not appear in the robust top 5."}
+{liberia_note}
 
 ## Robustness check
 The robust shortlist survives 3 of 4 weighting schemes. Only when gap or trend is weighted at 50% do 1–2 countries rotate in/out — the core set is stable.
@@ -287,7 +315,7 @@ I combined three dimensions into a single priority score:
 
 1. **Burden** — how many young people are affected (NEET rate × youth population aged 15–24). A 30% rate in a country of 50 million youth is a bigger absolute problem than 40% in a country of 2 million.
 2. **Gender gap** — the difference between female and male NEET rates. A wide gap signals structural barriers — often unpaid care work or social norms — that a programme must address.
-3. **Trend** — the slope of the NEET rate since 2015. Countries where the rate is rising deserve attention before the problem deepens.
+3. **Trend** — the slope of the NEET rate since 2015. Countries where the rate is rising deserve attention before the problem deepens. To prevent noisy two-point slopes from dominating the ranking, countries with fewer than {MIN_TREND_POINTS} observations or a data span under {MIN_TREND_SPAN} years receive the median trend score instead.
 
 Each dimension was min-max normalised to a 0–1 scale, then combined with weights of 50% burden, 25% gap, and 25% trend. I re-ran the ranking under three alternative weightings to check robustness.
 
@@ -309,7 +337,7 @@ But a priority score is a starting line, not a finish line. The next step is a g
 
 ## A note on Liberia
 
-{liberia_note if liberia_note else "Liberia did not appear in the robust top 5."}
+{liberia_note}
 
 ## What I am unsure about
 
