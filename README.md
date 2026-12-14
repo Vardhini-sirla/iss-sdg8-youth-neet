@@ -2,6 +2,8 @@
 
 **A data-driven look at youth not in education, employment, or training across 180+ countries, with a 64-country balanced panel to cut through composition bias.**
 
+*Includes 10 decision-focused analyses: prioritization, decomposition, panel regression, forecasting with uncertainty and missing-data analysis.*
+
 [![Live Dashboard](https://img.shields.io/badge/Live_Dashboard-GitHub_Pages-blue)](https://vardhini-sirla.github.io/iss-sdg8-youth-neet/)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-3.1-150458?logo=pandas&logoColor=white)
@@ -43,6 +45,36 @@ SDG Target 8.6 called on the world to **"substantially reduce the proportion of 
 
 ---
 
+## 10 Decision Stories
+
+Each story answers a decision a nonprofit (ISS) would face, backed by reproducible analysis and a Medium-ready article draft. Code, charts, and write-ups live in `stories/NN_slug/`.
+
+| # | Decision Question | Key Finding | Method | Links |
+|---|-------------------|-------------|--------|-------|
+| 1 | Which 5 countries should a youth-employment programme target? | Pakistan, Liberia, India, Afghanistan, Mali rank top 5 under 3 of 4 weighting schemes | Min-max scoring on burden, gender gap, trend; 4 robustness weightings | [story](stories/01_prioritization/story.md) · [article](stories/01_prioritization/article.md) |
+| 2 | How did COVID-19 affect NEET by sex, and who recovered? | 69% of countries recovered female NEET to pre-COVID levels vs 54% for males by 2023 | 2019-2020-2023 change by sex and region across 102 countries | [story](stories/02_shock_recovery/story.md) · [article](stories/02_shock_recovery/article.md) |
+| 3 | Is high NEET driven by unemployment or inactivity? | Median 76% of youth NEET is inactivity, not unemployment; 20 countries are inactivity-driven | NEET decomposition via youth unemployment + LFPR, 159 countries | [story](stories/03_unemp_vs_inactivity/story.md) · [article](stories/03_unemp_vs_inactivity/article.md) |
+| 4 | Where is the gender gap closing, widening, or stuck? | 25 countries have a gender gap above 10 pp; 9 are stuck, 6 are widening | Per-country OLS slope of gender gap 2015-latest, 125 countries | [story](stories/04_gender_gap_trend/story.md) · [article](stories/04_gender_gap_trend/article.md) |
+| 5 | Which countries beat expectations given their income? | Income explains only 35% of NEET variation (R²=0.35); Burundi is 24.8 pp below prediction | OLS of NEET on log GDP pc, 169 countries | [story](stories/05_positive_deviance/story.md) · [article](stories/05_positive_deviance/article.md) |
+| 6 | Are high-NEET countries catching up? | Beta convergence slope = -0.25; high-NEET countries saw larger declines since 2015 | Beta convergence (change vs level) + sigma convergence (std dev over time) | [story](stories/06_convergence/story.md) · [article](stories/06_convergence/article.md) |
+| 7 | Does GDP growth predict NEET changes? | 1 pp GDP growth associated with 0.20 pp NEET decrease same year (p<0.001); no lagged effect | Country fixed-effects panel regression, 145 countries, clustered SEs | [story](stories/07_leading_indicator/story.md) · [article](stories/07_leading_indicator/article.md) |
+| 8 | Does school completion reduce NEET beyond income? | Partial r = 0.11 (p=0.16); completion-NEET link not significant after income control | OLS with HC1 robust SEs: NEET ~ completion + log GDP pc, 153 countries | [story](stories/08_cross_goal/story.md) · [article](stories/08_cross_goal/article.md) |
+| 9 | Which countries risk NEET above 20% in 2030? | 37 countries have >50% probability of exceeding 20% NEET in 2030 | Log-linear trend + 2,000-draw bootstrap per country; COVID sensitivity check | [story](stories/09_forecast_2030/story.md) · [article](stories/09_forecast_2030/article.md) |
+| 10 | Does missing data bias the global NEET average? | 60 of 217 countries lack data; imputing by income-group median shifts the global average by only +0.1 pp | Comparison of reporting vs non-reporting countries; income-group median imputation | [story](stories/10_data_risk/story.md) · [article](stories/10_data_risk/article.md) |
+
+### Selected Charts
+
+![Prioritization: Top 15 countries by composite score](stories/01_prioritization/prioritization.png)
+*Robust top 5 (orange) appear in the top 5 under at least 3 of 4 weighting schemes.*
+
+![Leading Indicator: GDP growth effect on NEET](stories/07_leading_indicator/leading_indicator.png)
+*Contemporaneous GDP growth significantly predicts NEET declines; lagged effects are not significant.*
+
+![Forecast 2030: Bootstrap intervals for closest calls](stories/09_forecast_2030/forecast_2030.png)
+*20 countries where the 2030 outcome is most uncertain, coloured by probability of exceeding 20%.*
+
+---
+
 ## Methods
 
 | Item | Detail |
@@ -77,10 +109,16 @@ iss-sdg8-youth-neet/
 │   ├── dashboard.html    # Interactive Plotly dashboard (self-contained)
 │   ├── summary.md        # Detailed findings write-up
 │   └── analysis_results.json
+├── stories/              # 10 decision-focused analyses
+│   ├── 01_prioritization/  # analysis.py, chart PNGs, story.md, article.md
+│   ├── 02_shock_recovery/
+│   ├── ...
+│   └── 10_data_risk/
 ├── docs/
 │   └── index.html        # GitHub Pages (copy of dashboard.html)
 ├── src/
-│   ├── run_all.py        # Pipeline orchestrator
+│   ├── run_all.py        # Pipeline orchestrator (includes stories)
+│   ├── story_common.py   # Shared helpers for decision stories
 │   ├── fetch.py          # World Bank API data download
 │   ├── clean.py          # Data cleaning, outlier flagging, reshaping
 │   ├── analyze.py        # Statistical analysis
@@ -88,6 +126,7 @@ iss-sdg8-youth-neet/
 │   ├── dashboard.py      # Interactive dashboard (Plotly)
 │   ├── export.py         # Tableau/Excel export
 │   └── summary.py        # Summary report writer
+├── STORIES_PLAN.md       # Story tracker with status and session log
 ├── requirements.txt
 ├── LICENSE
 └── README.md

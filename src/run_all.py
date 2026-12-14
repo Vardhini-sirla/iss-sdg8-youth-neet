@@ -29,6 +29,11 @@ STORY_STEPS = [
     ("stories/03_unemp_vs_inactivity/analysis.py", "Story 03: Unemployment vs Inactivity"),
     ("stories/04_gender_gap_trend/analysis.py", "Story 04: Gender Gap Trend"),
     ("stories/05_positive_deviance/analysis.py", "Story 05: Positive Deviance"),
+    ("stories/06_convergence/analysis.py", "Story 06: Convergence"),
+    ("stories/07_leading_indicator/analysis.py", "Story 07: Leading Indicator"),
+    ("stories/08_cross_goal/analysis.py", "Story 08: Cross-Goal"),
+    ("stories/09_forecast_2030/analysis.py", "Story 09: Forecast 2030"),
+    ("stories/10_data_risk/analysis.py", "Story 10: Data Risk"),
 ]
 
 
