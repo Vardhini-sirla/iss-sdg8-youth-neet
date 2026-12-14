@@ -1,0 +1,25 @@
+country,iso3,region,income_level,is_aggregate,year,sex,neet_rate,population,is_outlier,outlier_reason
+Afghanistan,AFG,"Middle East, North Africa, Afghanistan & Pakistan",Low income,False,2020,Female,74.011,39068979.0,True,propagated from Total
+Afghanistan,AFG,"Middle East, North Africa, Afghanistan & Pakistan",Low income,False,2020,Male,32.164,39068979.0,True,propagated from Total
+Afghanistan,AFG,"Middle East, North Africa, Afghanistan & Pakistan",Low income,False,2020,Total,53.764,39068979.0,True,rate>50%; 
+Belarus,BLR,Europe & Central Asia,Upper middle income,False,2024,Female,65.634,9132629.0,True,propagated from Total
+Belarus,BLR,Europe & Central Asia,Upper middle income,False,2024,Male,65.828,9132629.0,True,propagated from Total
+Belarus,BLR,Europe & Central Asia,Upper middle income,False,2024,Total,65.734,9132629.0,True,rate>50%; 
+Djibouti,DJI,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2017,Female,54.314,1054841.0,True,propagated from Total
+Djibouti,DJI,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2017,Male,47.691,1054841.0,True,propagated from Total
+Djibouti,DJI,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2017,Total,51.027,1054841.0,True,rate>50%; 
+Kiribati,KIR,East Asia & Pacific,Lower middle income,False,2019,Female,50.428,123921.0,True,propagated from Total
+Kiribati,KIR,East Asia & Pacific,Lower middle income,False,2019,Male,53.456,123921.0,True,propagated from Total
+Kiribati,KIR,East Asia & Pacific,Lower middle income,False,2019,Total,52.01,123921.0,True,rate>50%; 
+Kiribati,KIR,East Asia & Pacific,Lower middle income,False,2020,Female,55.847,126099.0,True,propagated from Total
+Kiribati,KIR,East Asia & Pacific,Lower middle income,False,2020,Male,51.583,126099.0,True,propagated from Total
+Kiribati,KIR,East Asia & Pacific,Lower middle income,False,2020,Total,53.669,126099.0,True,rate>50%; 
+Nauru,NRU,East Asia & Pacific,High income,False,2024,Female,50.098,11947.0,True,propagated from Total
+Nauru,NRU,East Asia & Pacific,High income,False,2024,Male,50.712,11947.0,True,propagated from Total
+Nauru,NRU,East Asia & Pacific,High income,False,2024,Total,50.41,11947.0,True,rate>50%; 
+Niger,NER,Sub-Saharan Africa,Low income,False,2017,Female,77.205,21435446.0,True,propagated from Total
+Niger,NER,Sub-Saharan Africa,Low income,False,2017,Male,56.938,21435446.0,True,propagated from Total
+Niger,NER,Sub-Saharan Africa,Low income,False,2017,Total,68.658,21435446.0,True,rate>50%; 
+"Somalia, Fed. Rep.",SOM,Sub-Saharan Africa,Low income,False,2022,Female,58.305,17801897.0,True,propagated from Total
+"Somalia, Fed. Rep.",SOM,Sub-Saharan Africa,Low income,False,2022,Male,42.073,17801897.0,True,propagated from Total
+"Somalia, Fed. Rep.",SOM,Sub-Saharan Africa,Low income,False,2022,Total,50.951,17801897.0,True,rate>50%; 

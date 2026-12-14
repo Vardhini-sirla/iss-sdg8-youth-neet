@@ -1,0 +1,756 @@
+{
+  "outliers": [
+    {
+      "country": "Afghanistan",
+      "iso3": "AFG",
+      "year": 2020,
+      "neet_rate": 53.764,
+      "outlier_reason": "rate>50%; "
+    },
+    {
+      "country": "Belarus",
+      "iso3": "BLR",
+      "year": 2024,
+      "neet_rate": 65.734,
+      "outlier_reason": "rate>50%; "
+    },
+    {
+      "country": "Djibouti",
+      "iso3": "DJI",
+      "year": 2017,
+      "neet_rate": 51.027,
+      "outlier_reason": "rate>50%; "
+    },
+    {
+      "country": "Kiribati",
+      "iso3": "KIR",
+      "year": 2019,
+      "neet_rate": 52.01,
+      "outlier_reason": "rate>50%; "
+    },
+    {
+      "country": "Kiribati",
+      "iso3": "KIR",
+      "year": 2020,
+      "neet_rate": 53.669,
+      "outlier_reason": "rate>50%; "
+    },
+    {
+      "country": "Nauru",
+      "iso3": "NRU",
+      "year": 2024,
+      "neet_rate": 50.41,
+      "outlier_reason": "rate>50%; "
+    },
+    {
+      "country": "Niger",
+      "iso3": "NER",
+      "year": 2017,
+      "neet_rate": 68.658,
+      "outlier_reason": "rate>50%; "
+    },
+    {
+      "country": "Somalia, Fed. Rep.",
+      "iso3": "SOM",
+      "year": 2022,
+      "neet_rate": 50.951,
+      "outlier_reason": "rate>50%; "
+    }
+  ],
+  "balanced_panel_n": 64,
+  "balanced_panel_isos": [
+    "ALB",
+    "AUS",
+    "AUT",
+    "BEL",
+    "BGR",
+    "BIH",
+    "BOL",
+    "BRA",
+    "CAN",
+    "CHE",
+    "CRI",
+    "CYP",
+    "CZE",
+    "DEU",
+    "DNK",
+    "DOM",
+    "EGY",
+    "ESP",
+    "EST",
+    "FIN",
+    "FRA",
+    "GBR",
+    "GEO",
+    "GRC",
+    "HKG",
+    "HRV",
+    "HUN",
+    "IRL",
+    "IRN",
+    "ISL",
+    "ISR",
+    "ITA",
+    "LKA",
+    "LTU",
+    "LUX",
+    "LVA",
+    "MDA",
+    "MEX",
+    "MKD",
+    "MLT",
+    "MNE",
+    "MNG",
+    "MUS",
+    "NLD",
+    "NOR",
+    "NZL",
+    "PAN",
+    "PHL",
+    "POL",
+    "PRT",
+    "ROU",
+    "SGP",
+    "SLV",
+    "SRB",
+    "SVK",
+    "SVN",
+    "SWE",
+    "THA",
+    "TUR",
+    "URY",
+    "USA",
+    "VNM",
+    "XKX",
+    "ZAF"
+  ],
+  "world_trend_balanced": [
+    {
+      "year": 2015,
+      "neet_rate": 15.89
+    },
+    {
+      "year": 2016,
+      "neet_rate": 15.48
+    },
+    {
+      "year": 2017,
+      "neet_rate": 14.99
+    },
+    {
+      "year": 2018,
+      "neet_rate": 14.51
+    },
+    {
+      "year": 2019,
+      "neet_rate": 14.35
+    },
+    {
+      "year": 2020,
+      "neet_rate": 15.87
+    },
+    {
+      "year": 2021,
+      "neet_rate": 14.78
+    },
+    {
+      "year": 2022,
+      "neet_rate": 13.69
+    },
+    {
+      "year": 2023,
+      "neet_rate": 13.02
+    },
+    {
+      "year": 2024,
+      "neet_rate": 12.79
+    }
+  ],
+  "world_trend": [
+    {
+      "year": 2015,
+      "neet_rate": 17.83
+    },
+    {
+      "year": 2016,
+      "neet_rate": 18.37
+    },
+    {
+      "year": 2017,
+      "neet_rate": 19.43
+    },
+    {
+      "year": 2018,
+      "neet_rate": 18.42
+    },
+    {
+      "year": 2019,
+      "neet_rate": 19.1
+    },
+    {
+      "year": 2020,
+      "neet_rate": 19.3
+    },
+    {
+      "year": 2021,
+      "neet_rate": 18.89
+    },
+    {
+      "year": 2022,
+      "neet_rate": 17.88
+    },
+    {
+      "year": 2023,
+      "neet_rate": 16.9
+    },
+    {
+      "year": 2024,
+      "neet_rate": 16.47
+    }
+  ],
+  "world_trend_weighted": [
+    {
+      "year": 2015,
+      "neet_rate_weighted": 18.63
+    },
+    {
+      "year": 2016,
+      "neet_rate_weighted": 19.8
+    },
+    {
+      "year": 2017,
+      "neet_rate_weighted": 18.74
+    },
+    {
+      "year": 2018,
+      "neet_rate_weighted": 22.36
+    },
+    {
+      "year": 2019,
+      "neet_rate_weighted": 22.39
+    },
+    {
+      "year": 2020,
+      "neet_rate_weighted": 24.31
+    },
+    {
+      "year": 2021,
+      "neet_rate_weighted": 22.41
+    },
+    {
+      "year": 2022,
+      "neet_rate_weighted": 19.88
+    },
+    {
+      "year": 2023,
+      "neet_rate_weighted": 18.14
+    },
+    {
+      "year": 2024,
+      "neet_rate_weighted": 18.55
+    }
+  ],
+  "entrants_2018": [
+    {
+      "country": "India",
+      "iso3": "IND",
+      "population": 1374659064.0,
+      "neet_2018": 30.805
+    },
+    {
+      "country": "Pakistan",
+      "iso3": "PAK",
+      "population": 226928892.0,
+      "neet_2018": 30.958
+    },
+    {
+      "country": "Burkina Faso",
+      "iso3": "BFA",
+      "population": 20438288.0,
+      "neet_2018": 41.004
+    },
+    {
+      "country": "Chad",
+      "iso3": "TCD",
+      "population": 16156531.0,
+      "neet_2018": 37.047
+    },
+    {
+      "country": "Sierra Leone",
+      "iso3": "SLE",
+      "population": 7554563.0,
+      "neet_2018": 25.913
+    },
+    {
+      "country": "Namibia",
+      "iso3": "NAM",
+      "population": 2577327.0,
+      "neet_2018": 31.884
+    },
+    {
+      "country": "Gambia, The",
+      "iso3": "GMB",
+      "population": 2399632.0,
+      "neet_2018": 28.987
+    },
+    {
+      "country": "Guinea-Bissau",
+      "iso3": "GNB",
+      "population": 1922168.0,
+      "neet_2018": 21.585
+    },
+    {
+      "country": "Guyana",
+      "iso3": "GUY",
+      "population": 791556.0,
+      "neet_2018": 42.926
+    },
+    {
+      "country": "Bhutan",
+      "iso3": "BTN",
+      "population": 759759.0,
+      "neet_2018": 15.188
+    },
+    {
+      "country": "Curacao",
+      "iso3": "CUW",
+      "population": 159336.0,
+      "neet_2018": 5.06
+    },
+    {
+      "country": "Grenada",
+      "iso3": "GRD",
+      "population": 115691.0,
+      "neet_2018": 26.434
+    },
+    {
+      "country": "Tonga",
+      "iso3": "TON",
+      "population": 105567.0,
+      "neet_2018": 27.922
+    },
+    {
+      "country": "Antigua and Barbuda",
+      "iso3": "ATG",
+      "population": 90926.0,
+      "neet_2018": 20.78
+    }
+  ],
+  "gender_gap": [
+    {
+      "year": 2015,
+      "neet_female": 21.39,
+      "neet_male": 15.26,
+      "gender_gap": 6.13
+    },
+    {
+      "year": 2016,
+      "neet_female": 22.29,
+      "neet_male": 14.61,
+      "gender_gap": 7.68
+    },
+    {
+      "year": 2017,
+      "neet_female": 23.31,
+      "neet_male": 15.5,
+      "gender_gap": 7.82
+    },
+    {
+      "year": 2018,
+      "neet_female": 21.95,
+      "neet_male": 14.86,
+      "gender_gap": 7.09
+    },
+    {
+      "year": 2019,
+      "neet_female": 22.72,
+      "neet_male": 15.46,
+      "gender_gap": 7.25
+    },
+    {
+      "year": 2020,
+      "neet_female": 21.49,
+      "neet_male": 17.15,
+      "gender_gap": 4.34
+    },
+    {
+      "year": 2021,
+      "neet_female": 21.95,
+      "neet_male": 15.88,
+      "gender_gap": 6.07
+    },
+    {
+      "year": 2022,
+      "neet_female": 20.69,
+      "neet_male": 15.08,
+      "gender_gap": 5.62
+    },
+    {
+      "year": 2023,
+      "neet_female": 19.2,
+      "neet_male": 14.63,
+      "gender_gap": 4.56
+    },
+    {
+      "year": 2024,
+      "neet_female": 18.9,
+      "neet_male": 14.04,
+      "gender_gap": 4.86
+    }
+  ],
+  "regions": [
+    {
+      "region_name": "South Asia",
+      "neet_2015": 26.6,
+      "neet_latest": 23.2,
+      "latest_year": 2024,
+      "change": -3.400000000000002
+    },
+    {
+      "region_name": "Middle East & North Africa",
+      "neet_2015": 29.1,
+      "neet_latest": 22.9,
+      "latest_year": 2024,
+      "change": -6.200000000000003
+    },
+    {
+      "region_name": "Sub-Saharan Africa",
+      "neet_2015": 31.0,
+      "neet_latest": 20.7,
+      "latest_year": 2024,
+      "change": -10.3
+    },
+    {
+      "region_name": "Latin America & Caribbean",
+      "neet_2015": 21.1,
+      "neet_latest": 18.6,
+      "latest_year": 2024,
+      "change": -2.5
+    },
+    {
+      "region_name": "East Asia & Pacific",
+      "neet_2015": 15.9,
+      "neet_latest": 12.7,
+      "latest_year": 2024,
+      "change": -3.200000000000001
+    },
+    {
+      "region_name": "North America",
+      "neet_2015": 12.5,
+      "neet_latest": 11.7,
+      "latest_year": 2024,
+      "change": -0.8000000000000007
+    },
+    {
+      "region_name": "Europe & Central Asia",
+      "neet_2015": 14.3,
+      "neet_latest": 11.5,
+      "latest_year": 2024,
+      "change": -2.8000000000000007
+    }
+  ],
+  "top10": [
+    {
+      "country": "Vanuatu",
+      "iso3": "VUT",
+      "year": 2020,
+      "neet_total": 47.532
+    },
+    {
+      "country": "Sudan",
+      "iso3": "SDN",
+      "year": 2022,
+      "neet_total": 46.529
+    },
+    {
+      "country": "Afghanistan",
+      "iso3": "AFG",
+      "year": 2021,
+      "neet_total": 43.769
+    },
+    {
+      "country": "Chad",
+      "iso3": "TCD",
+      "year": 2022,
+      "neet_total": 42.318
+    },
+    {
+      "country": "Nauru",
+      "iso3": "NRU",
+      "year": 2021,
+      "neet_total": 40.986
+    },
+    {
+      "country": "Marshall Islands",
+      "iso3": "MHL",
+      "year": 2021,
+      "neet_total": 39.972
+    },
+    {
+      "country": "Gambia, The",
+      "iso3": "GMB",
+      "year": 2023,
+      "neet_total": 39.848
+    },
+    {
+      "country": "Malawi",
+      "iso3": "MWI",
+      "year": 2024,
+      "neet_total": 39.419
+    },
+    {
+      "country": "Botswana",
+      "iso3": "BWA",
+      "year": 2024,
+      "neet_total": 37.998
+    },
+    {
+      "country": "Lesotho",
+      "iso3": "LSO",
+      "year": 2024,
+      "neet_total": 37.98
+    }
+  ],
+  "bottom10": [
+    {
+      "country": "Iceland",
+      "iso3": "ISL",
+      "year": 2024,
+      "neet_total": 3.975
+    },
+    {
+      "country": "Netherlands",
+      "iso3": "NLD",
+      "year": 2024,
+      "neet_total": 4.14
+    },
+    {
+      "country": "Czechia",
+      "iso3": "CZE",
+      "year": 2024,
+      "neet_total": 4.617
+    },
+    {
+      "country": "Belarus",
+      "iso3": "BLR",
+      "year": 2022,
+      "neet_total": 5.149
+    },
+    {
+      "country": "Sweden",
+      "iso3": "SWE",
+      "year": 2024,
+      "neet_total": 5.576
+    },
+    {
+      "country": "Ireland",
+      "iso3": "IRL",
+      "year": 2024,
+      "neet_total": 5.667
+    },
+    {
+      "country": "Hong Kong SAR, China",
+      "iso3": "HKG",
+      "year": 2024,
+      "neet_total": 5.668
+    },
+    {
+      "country": "Norway",
+      "iso3": "NOR",
+      "year": 2024,
+      "neet_total": 5.818
+    },
+    {
+      "country": "Cambodia",
+      "iso3": "KHM",
+      "year": 2023,
+      "neet_total": 6.315
+    },
+    {
+      "country": "Singapore",
+      "iso3": "SGP",
+      "year": 2024,
+      "neet_total": 6.446
+    }
+  ],
+  "improvers": [
+    {
+      "iso3": "ARM",
+      "country": "Armenia",
+      "neet_2015": 35.56,
+      "latest_year": 2023,
+      "neet_latest": 20.177,
+      "change_pp": -15.383000000000003
+    },
+    {
+      "iso3": "ZMB",
+      "country": "Zambia",
+      "neet_2015": 41.371,
+      "latest_year": 2024,
+      "neet_latest": 26.694,
+      "change_pp": -14.677000000000003
+    },
+    {
+      "iso3": "BIH",
+      "country": "Bosnia and Herzegovina",
+      "neet_2015": 28.348,
+      "latest_year": 2024,
+      "neet_latest": 14.306,
+      "change_pp": -14.042
+    },
+    {
+      "iso3": "GEO",
+      "country": "Georgia",
+      "neet_2015": 27.436,
+      "latest_year": 2024,
+      "neet_latest": 14.692,
+      "change_pp": -12.744
+    },
+    {
+      "iso3": "KIR",
+      "country": "Kiribati",
+      "neet_2015": 46.89,
+      "latest_year": 2023,
+      "neet_latest": 35.412,
+      "change_pp": -11.478000000000002
+    },
+    {
+      "iso3": "HRV",
+      "country": "Croatia",
+      "neet_2015": 17.952,
+      "latest_year": 2024,
+      "neet_latest": 8.083,
+      "change_pp": -9.869000000000002
+    },
+    {
+      "iso3": "ITA",
+      "country": "Italy",
+      "neet_2015": 21.457,
+      "latest_year": 2024,
+      "neet_latest": 11.959,
+      "change_pp": -9.498000000000001
+    },
+    {
+      "iso3": "LKA",
+      "country": "Sri Lanka",
+      "neet_2015": 26.63,
+      "latest_year": 2024,
+      "neet_latest": 17.234,
+      "change_pp": -9.395999999999997
+    },
+    {
+      "iso3": "ALB",
+      "country": "Albania",
+      "neet_2015": 29.816,
+      "latest_year": 2024,
+      "neet_latest": 21.029,
+      "change_pp": -8.786999999999999
+    },
+    {
+      "iso3": "IRL",
+      "country": "Ireland",
+      "neet_2015": 14.293,
+      "latest_year": 2024,
+      "neet_latest": 5.667,
+      "change_pp": -8.626
+    }
+  ],
+  "worseners": [
+    {
+      "iso3": "LAO",
+      "country": "Lao PDR",
+      "neet_2015": 6.781,
+      "latest_year": 2022,
+      "neet_latest": 22.509,
+      "change_pp": 15.728000000000002
+    },
+    {
+      "iso3": "TLS",
+      "country": "Timor-Leste",
+      "neet_2015": 21.004,
+      "latest_year": 2022,
+      "neet_latest": 29.122,
+      "change_pp": 8.117999999999999
+    },
+    {
+      "iso3": "LTU",
+      "country": "Lithuania",
+      "neet_2015": 9.196,
+      "latest_year": 2024,
+      "neet_latest": 14.912,
+      "change_pp": 5.716000000000001
+    },
+    {
+      "iso3": "MLI",
+      "country": "Mali",
+      "neet_2015": 24.945,
+      "latest_year": 2024,
+      "neet_latest": 30.122,
+      "change_pp": 5.177
+    },
+    {
+      "iso3": "LUX",
+      "country": "Luxembourg",
+      "neet_2015": 5.808,
+      "latest_year": 2024,
+      "neet_latest": 10.231,
+      "change_pp": 4.423
+    },
+    {
+      "iso3": "PER",
+      "country": "Peru",
+      "neet_2015": 18.586,
+      "latest_year": 2022,
+      "neet_latest": 22.779,
+      "change_pp": 4.193000000000001
+    },
+    {
+      "iso3": "PAK",
+      "country": "Pakistan",
+      "neet_2015": 30.41,
+      "latest_year": 2021,
+      "neet_latest": 34.564,
+      "change_pp": 4.154
+    },
+    {
+      "iso3": "ZAF",
+      "country": "South Africa",
+      "neet_2015": 30.499,
+      "latest_year": 2024,
+      "neet_latest": 34.61,
+      "change_pp": 4.111000000000001
+    },
+    {
+      "iso3": "HND",
+      "country": "Honduras",
+      "neet_2015": 26.957,
+      "latest_year": 2024,
+      "neet_latest": 30.75,
+      "change_pp": 3.7929999999999993
+    },
+    {
+      "iso3": "SGP",
+      "country": "Singapore",
+      "neet_2015": 3.6,
+      "latest_year": 2024,
+      "neet_latest": 6.446,
+      "change_pp": 2.8459999999999996
+    }
+  ],
+  "covid": [
+    {
+      "year": 2019,
+      "neet_rate": 14.35
+    },
+    {
+      "year": 2020,
+      "neet_rate": 15.87
+    },
+    {
+      "year": 2021,
+      "neet_rate": 14.78
+    }
+  ],
+  "sdg_verdict": "Using a balanced panel of 64 countries tracked every year from 2015 to 2024: the mean NEET rate went from 15.9% in 2015 to 15.9% in 2020 (-0.0 pp), then to 12.8% in 2024 (-3.1 pp overall). The world did NOT meet SDG target 8.6's goal to 'substantially reduce' youth NEET by 2020.",
+  "methodology_note": "Global trends are shown three ways: (1) unweighted country mean (varying sample), (2) population-weighted mean using SP.POP.TOTL, and (3) a balanced panel of 64 countries with Total NEET data for every year 2015-2024. Regional comparisons are population-weighted from country-level data. The World Bank does not publish a 'World' NEET aggregate."
+}

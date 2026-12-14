@@ -1,0 +1,1217 @@
+country,iso3,region,income_level,is_aggregate,year,neet_female,neet_male,neet_total,is_outlier,outlier_reason,population,gender_gap
+Afghanistan,AFG,"Middle East, North Africa, Afghanistan & Pakistan",Low income,False,2017,67.177,18.638,42.84,False,,35688935.0,48.539
+Afghanistan,AFG,"Middle East, North Africa, Afghanistan & Pakistan",Low income,False,2020,74.011,32.164,53.764,True,rate>50%; ,39068979.0,41.846999999999994
+Afghanistan,AFG,"Middle East, North Africa, Afghanistan & Pakistan",Low income,False,2021,65.079,19.632,43.769,False,,40000412.0,45.44699999999999
+Africa Western and Central,AFW,Aggregates,Aggregates,True,2019,33.0494193493724,18.5900382195286,26.0108377770924,False,,462522286.0,14.459381129843798
+Africa Western and Central,AFW,Aggregates,Aggregates,True,2022,24.3146652934682,12.8316589440306,18.7165945757857,False,,496366058.0,11.483006349437598
+Albania,ALB,Europe & Central Asia,Upper middle income,False,2015,31.283,28.485,29.816,False,,2731293.0,2.798000000000002
+Albania,ALB,Europe & Central Asia,Upper middle income,False,2016,27.622,27.192,27.391,False,,2689469.0,0.4299999999999997
+Albania,ALB,Europe & Central Asia,Upper middle income,False,2017,27.608,25.084,26.227,False,,2648285.0,2.524000000000001
+Albania,ALB,Europe & Central Asia,Upper middle income,False,2018,27.772,25.531,26.614,False,,2607733.0,2.2409999999999997
+Albania,ALB,Europe & Central Asia,Upper middle income,False,2019,25.454,26.196,25.824,False,,2567801.0,-0.7420000000000009
+Albania,ALB,Europe & Central Asia,Upper middle income,False,2020,26.47,27.414,26.943,False,,2528480.0,-0.9440000000000026
+Albania,ALB,Europe & Central Asia,Upper middle income,False,2021,25.96,22.19,24.084,False,,2489762.0,3.7699999999999996
+Albania,ALB,Europe & Central Asia,Upper middle income,False,2022,25.656,21.727,23.714,False,,2451636.0,3.9289999999999985
+Albania,ALB,Europe & Central Asia,Upper middle income,False,2023,25.49,21.383,23.359,False,,2411658.0,4.106999999999999
+Albania,ALB,Europe & Central Asia,Upper middle income,False,2024,22.545,19.611,21.029,False,,2377128.0,2.934000000000001
+Algeria,DZA,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,False,2015,32.1,10.8,21.2,False,,40019529.0,21.3
+Algeria,DZA,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,False,2017,31.69,10.94,20.95,False,,41689299.0,20.75
+Angola,AGO,Sub-Saharan Africa,Lower middle income,False,2019,26.067,19.636,22.922,False,,32375632.0,6.431000000000001
+Angola,AGO,Sub-Saharan Africa,Lower middle income,False,2020,29.452,25.031,27.286,False,,33451132.0,4.421000000000003
+Angola,AGO,Sub-Saharan Africa,Lower middle income,False,2021,29.492,26.71,28.126,False,,34532429.0,2.782
+Angola,AGO,Sub-Saharan Africa,Lower middle income,False,2022,25.999,23.492,24.766,False,,35635029.0,2.506999999999998
+Angola,AGO,Sub-Saharan Africa,Lower middle income,False,2023,21.855,20.897,21.383,False,,36749906.0,0.958000000000002
+Angola,AGO,Sub-Saharan Africa,Lower middle income,False,2024,25.981,23.108,24.564,False,,37885849.0,2.873000000000001
+Antigua and Barbuda,ATG,Latin America & Caribbean,High income,False,2018,23.551,17.982,20.78,False,,90926.0,5.568999999999999
+Antigua and Barbuda,ATG,Latin America & Caribbean,High income,False,2023,15.956,15.732,15.843,False,,93316.0,0.2240000000000002
+Argentina,ARG,Latin America & Caribbean,Upper middle income,False,2017,22.781,15.777,19.246,False,,44288894.0,7.004
+Argentina,ARG,Latin America & Caribbean,Upper middle income,False,2018,22.49,15.527,19.023,False,,44654882.0,6.962999999999999
+Argentina,ARG,Latin America & Caribbean,Upper middle income,False,2019,21.694,16.833,19.228,False,,44973465.0,4.861000000000001
+Argentina,ARG,Latin America & Caribbean,Upper middle income,False,2020,23.67,21.004,22.328,False,,45191965.0,2.6660000000000004
+Argentina,ARG,Latin America & Caribbean,Upper middle income,False,2021,18.558,13.767,16.118,False,,45312281.0,4.791
+Argentina,ARG,Latin America & Caribbean,Upper middle income,False,2022,17.848,13.994,15.872,False,,45407904.0,3.853999999999999
+Argentina,ARG,Latin America & Caribbean,Upper middle income,False,2023,16.734,13.397,15.028,False,,45538401.0,3.3370000000000015
+Argentina,ARG,Latin America & Caribbean,Upper middle income,False,2024,18.063,14.684,16.324,False,,45696159.0,3.3789999999999996
+Armenia,ARM,Europe & Central Asia,Upper middle income,False,2015,34.797,36.35,35.56,False,,3004600.0,-1.5530000000000044
+Armenia,ARM,Europe & Central Asia,Upper middle income,False,2016,37.83,35.393,36.584,False,,2992300.0,2.4369999999999976
+Armenia,ARM,Europe & Central Asia,Upper middle income,False,2017,37.528,35.722,36.586,False,,2979400.0,1.8059999999999974
+Armenia,ARM,Europe & Central Asia,Upper middle income,False,2018,29.647,18.689,24.746,False,,2969000.0,10.957999999999998
+Armenia,ARM,Europe & Central Asia,Upper middle income,False,2019,29.165,21.206,25.461,False,,2962500.0,7.959
+Armenia,ARM,Europe & Central Asia,Upper middle income,False,2020,30.601,21.117,25.984,False,,2961500.0,9.483999999999998
+Armenia,ARM,Europe & Central Asia,Upper middle income,False,2021,25.142,18.16,21.892,False,,2962300.0,6.981999999999999
+Armenia,ARM,Europe & Central Asia,Upper middle income,False,2022,27.731,20.974,24.533,False,,2969200.0,6.7570000000000014
+Armenia,ARM,Europe & Central Asia,Upper middle income,False,2023,23.02,16.985,20.177,False,,2964300.0,6.035
+Australia,AUS,East Asia & Pacific,High income,False,2015,10.2,9.45,9.8,False,,23815995.0,0.75
+Australia,AUS,East Asia & Pacific,High income,False,2016,9.06,8.42,8.69,False,,24190907.0,0.6400000000000006
+Australia,AUS,East Asia & Pacific,High income,False,2017,8.98,8.91,8.96,False,,24592588.0,0.07000000000000028
+Australia,AUS,East Asia & Pacific,High income,False,2018,10.146,8.725,9.419,False,,24963258.0,1.4210000000000012
+Australia,AUS,East Asia & Pacific,High income,False,2019,9.349,9.373,9.361,False,,25334826.0,-0.023999999999999133
+Australia,AUS,East Asia & Pacific,High income,False,2020,9.656,11.698,10.706,False,,25649248.0,-2.042
+Australia,AUS,East Asia & Pacific,High income,False,2021,8.408,10.083,9.27,False,,25685412.0,-1.6750000000000007
+Australia,AUS,East Asia & Pacific,High income,False,2022,8.046,8.713,8.389,False,,26018721.0,-0.6669999999999998
+Australia,AUS,East Asia & Pacific,High income,False,2023,7.729,8.085,7.913,False,,26659922.0,-0.35600000000000076
+Australia,AUS,East Asia & Pacific,High income,False,2024,7.957,9.066,8.53,False,,27194286.0,-1.1090000000000009
+Austria,AUT,Europe & Central Asia,High income,False,2015,9.007,12.971,11.038,False,,8642699.0,-3.9640000000000004
+Austria,AUT,Europe & Central Asia,High income,False,2016,9.108,12.601,10.914,False,,8736668.0,-3.4930000000000003
+Austria,AUT,Europe & Central Asia,High income,False,2017,7.541,13.188,10.454,False,,8797566.0,-5.647
+Austria,AUT,Europe & Central Asia,High income,False,2018,8.752,12.013,10.422,False,,8840521.0,-3.2609999999999992
+Austria,AUT,Europe & Central Asia,High income,False,2019,9.221,12.723,11.008,False,,8879920.0,-3.5020000000000007
+Austria,AUT,Europe & Central Asia,High income,False,2020,8.504,14.206,11.419,False,,8916864.0,-5.702
+Austria,AUT,Europe & Central Asia,High income,False,2021,10.343,14.073,12.257,False,,8955797.0,-3.7300000000000004
+Austria,AUT,Europe & Central Asia,High income,False,2022,10.136,14.061,12.155,False,,9041851.0,-3.9250000000000007
+Austria,AUT,Europe & Central Asia,High income,False,2023,10.912,15.189,13.118,False,,9131761.0,-4.276999999999999
+Austria,AUT,Europe & Central Asia,High income,False,2024,11.29,15.126,13.265,False,,9177982.0,-3.8360000000000003
+Bangladesh,BGD,South Asia,Lower middle income,False,2016,46.99,9.97,28.88,False,,160811932.0,37.02
+Bangladesh,BGD,South Asia,Lower middle income,False,2017,44.55,9.811,27.386,False,,162186147.0,34.739
+Bangladesh,BGD,South Asia,Lower middle income,False,2022,19.131,10.472,14.958,False,,169384897.0,8.659
+Bangladesh,BGD,South Asia,Lower middle income,False,2023,18.804,9.642,14.338,False,,171466990.0,9.161999999999999
+Bangladesh,BGD,South Asia,Lower middle income,False,2024,19.727,10.882,15.431,False,,173562364.0,8.845
+Barbados,BRB,Latin America & Caribbean,High income,False,2016,25.882,32.151,28.993,False,,279598.0,-6.269000000000002
+Belarus,BLR,Europe & Central Asia,Upper middle income,False,2016,7.55,8.529,8.052,False,,9469379.0,-0.9790000000000001
+Belarus,BLR,Europe & Central Asia,Upper middle income,False,2017,6.595,7.601,7.111,False,,9458989.0,-1.0060000000000002
+Belarus,BLR,Europe & Central Asia,Upper middle income,False,2018,5.466,6.9,6.203,False,,9438785.0,-1.4340000000000002
+Belarus,BLR,Europe & Central Asia,Upper middle income,False,2019,5.654,8.07,6.897,False,,9419758.0,-2.4160000000000004
+Belarus,BLR,Europe & Central Asia,Upper middle income,False,2020,5.764,7.761,6.79,False,,9379952.0,-1.9969999999999999
+Belarus,BLR,Europe & Central Asia,Upper middle income,False,2021,4.836,6.086,5.476,False,,9302585.0,-1.25
+Belarus,BLR,Europe & Central Asia,Upper middle income,False,2022,5.13,5.168,5.149,False,,9228071.0,-0.038000000000000256
+Belarus,BLR,Europe & Central Asia,Upper middle income,False,2024,65.634,65.828,65.734,True,rate>50%; ,9132629.0,-0.19400000000000261
+Belgium,BEL,Europe & Central Asia,High income,False,2015,11.816,12.537,12.182,False,,11274196.0,-0.7210000000000001
+Belgium,BEL,Europe & Central Asia,High income,False,2016,9.712,10.055,9.886,False,,11331422.0,-0.34299999999999997
+Belgium,BEL,Europe & Central Asia,High income,False,2017,9.431,10.265,9.855,False,,11375158.0,-0.8340000000000014
+Belgium,BEL,Europe & Central Asia,High income,False,2018,10.021,9.59,9.801,False,,11427054.0,0.43100000000000094
+Belgium,BEL,Europe & Central Asia,High income,False,2019,8.719,9.762,9.25,False,,11488980.0,-1.043000000000001
+Belgium,BEL,Europe & Central Asia,High income,False,2020,9.525,10.445,9.994,False,,11538604.0,-0.9199999999999999
+Belgium,BEL,Europe & Central Asia,High income,False,2021,5.669,7.602,6.654,False,,11586195.0,-1.9330000000000007
+Belgium,BEL,Europe & Central Asia,High income,False,2022,6.316,7.869,7.107,False,,11680210.0,-1.553
+Belgium,BEL,Europe & Central Asia,High income,False,2023,5.523,7.962,6.765,False,,11779946.0,-2.439
+Belgium,BEL,Europe & Central Asia,High income,False,2024,7.372,8.892,8.147,False,,11858610.0,-1.5199999999999996
+Belize,BLZ,Latin America & Caribbean,Upper middle income,False,2015,40.986,14.016,27.679,False,,356333.0,26.97
+Belize,BLZ,Latin America & Caribbean,Upper middle income,False,2016,39.354,15.033,27.378,False,,364705.0,24.320999999999998
+Belize,BLZ,Latin America & Caribbean,Upper middle income,False,2017,39.51,14.854,27.378,False,,373202.0,24.656
+Belize,BLZ,Latin America & Caribbean,Upper middle income,False,2018,35.469,13.508,24.714,False,,380226.0,21.961000000000002
+Belize,BLZ,Latin America & Caribbean,Upper middle income,False,2019,34.817,14.698,24.884,False,,385829.0,20.119
+Benin,BEN,Sub-Saharan Africa,Lower middle income,False,2019,18.639,12.982,15.863,False,,12726755.0,5.657
+Benin,BEN,Sub-Saharan Africa,Lower middle income,False,2022,16.746,11.766,14.241,False,,13759501.0,4.979999999999999
+Bhutan,BTN,South Asia,Lower middle income,False,2018,18.616,11.511,15.188,False,,759759.0,7.105
+Bhutan,BTN,South Asia,Lower middle income,False,2019,12.942,7.804,10.405,False,,764824.0,5.138
+Bhutan,BTN,South Asia,Lower middle income,False,2020,15.441,8.148,11.968,False,,770006.0,7.293000000000001
+Bhutan,BTN,South Asia,Lower middle income,False,2021,12.159,6.932,9.563,False,,775442.0,5.227
+Bhutan,BTN,South Asia,Lower middle income,False,2022,22.512,14.351,18.624,False,,780914.0,8.161
+Bhutan,BTN,South Asia,Lower middle income,False,2023,22.735,16.917,19.812,False,,786385.0,5.817999999999998
+Bhutan,BTN,South Asia,Lower middle income,False,2024,23.521,17.594,20.543,False,,791524.0,5.927
+Bolivia,BOL,Latin America & Caribbean,Lower middle income,False,2015,22.183,6.785,14.561,False,,11014705.0,15.398
+Bolivia,BOL,Latin America & Caribbean,Lower middle income,False,2016,16.479,4.704,10.791,False,,11180020.0,11.774999999999999
+Bolivia,BOL,Latin America & Caribbean,Lower middle income,False,2017,18.083,5.014,11.577,False,,11344587.0,13.068999999999999
+Bolivia,BOL,Latin America & Caribbean,Lower middle income,False,2018,17.548,4.108,10.834,False,,11508368.0,13.439999999999998
+Bolivia,BOL,Latin America & Caribbean,Lower middle income,False,2019,16.751,6.413,11.606,False,,11671386.0,10.338000000000001
+Bolivia,BOL,Latin America & Caribbean,Lower middle income,False,2020,17.894,9.434,13.702,False,,11816299.0,8.459999999999999
+Bolivia,BOL,Latin America & Caribbean,Lower middle income,False,2021,14.98,6.939,10.976,False,,11937360.0,8.041
+Bolivia,BOL,Latin America & Caribbean,Lower middle income,False,2022,14.288,5.665,9.969,False,,12077154.0,8.623000000000001
+Bolivia,BOL,Latin America & Caribbean,Lower middle income,False,2023,13.593,5.656,9.597,False,,12244159.0,7.937
+Bolivia,BOL,Latin America & Caribbean,Lower middle income,False,2024,11.136,4.938,8.021,False,,12413315.0,6.1979999999999995
+Bosnia and Herzegovina,BIH,Europe & Central Asia,Upper middle income,False,2015,26.539,29.944,28.348,False,,3518541.0,-3.4049999999999976
+Bosnia and Herzegovina,BIH,Europe & Central Asia,Upper middle income,False,2016,25.383,28.598,27.09,False,,3473003.0,-3.215
+Bosnia and Herzegovina,BIH,Europe & Central Asia,Upper middle income,False,2017,25.084,25.857,25.506,False,,3428682.0,-0.7729999999999997
+Bosnia and Herzegovina,BIH,Europe & Central Asia,Upper middle income,False,2018,22.154,23.006,22.605,False,,3387000.0,-0.8520000000000003
+Bosnia and Herzegovina,BIH,Europe & Central Asia,Upper middle income,False,2019,22.718,22.501,22.598,False,,3345533.0,0.21699999999999875
+Bosnia and Herzegovina,BIH,Europe & Central Asia,Upper middle income,False,2020,23.272,20.412,21.805,False,,3299349.0,2.8599999999999994
+Bosnia and Herzegovina,BIH,Europe & Central Asia,Upper middle income,False,2021,19.866,18.773,19.302,False,,3244907.0,1.093
+Bosnia and Herzegovina,BIH,Europe & Central Asia,Upper middle income,False,2022,18.08,17.193,17.623,False,,3204802.0,0.8869999999999969
+Bosnia and Herzegovina,BIH,Europe & Central Asia,Upper middle income,False,2023,14.996,16.909,15.98,False,,3185073.0,-1.9129999999999985
+Bosnia and Herzegovina,BIH,Europe & Central Asia,Upper middle income,False,2024,13.845,14.742,14.306,False,,3164253.0,-0.8970000000000002
+Botswana,BWA,Sub-Saharan Africa,Upper middle income,False,2019,34.798,29.193,31.985,False,,2332083.0,5.605
+Botswana,BWA,Sub-Saharan Africa,Upper middle income,False,2020,39.268,35.063,37.144,False,,2365894.0,4.204999999999998
+Botswana,BWA,Sub-Saharan Africa,Upper middle income,False,2021,40.244,30.12,35.168,False,,2401441.0,10.123999999999999
+Botswana,BWA,Sub-Saharan Africa,Upper middle income,False,2022,40.39,33.705,37.003,False,,2439892.0,6.685000000000002
+Botswana,BWA,Sub-Saharan Africa,Upper middle income,False,2023,40.434,34.76,37.581,False,,2480244.0,5.6739999999999995
+Botswana,BWA,Sub-Saharan Africa,Upper middle income,False,2024,38.211,37.794,37.998,False,,2521139.0,0.4170000000000016
+Brazil,BRA,Latin America & Caribbean,Upper middle income,False,2015,28.581,15.74,22.103,False,,201675532.0,12.841
+Brazil,BRA,Latin America & Caribbean,Upper middle income,False,2016,29.589,18.125,23.803,False,,203218114.0,11.463999999999999
+Brazil,BRA,Latin America & Caribbean,Upper middle income,False,2017,30.491,19.362,24.866,False,,204703445.0,11.129000000000001
+Brazil,BRA,Latin America & Caribbean,Upper middle income,False,2018,30.047,19.302,24.605,False,,206107261.0,10.745000000000001
+Brazil,BRA,Latin America & Caribbean,Upper middle income,False,2019,29.471,18.643,23.986,False,,207455459.0,10.828
+Brazil,BRA,Latin America & Caribbean,Upper middle income,False,2020,31.251,20.879,25.991,False,,208660842.0,10.372
+Brazil,BRA,Latin America & Caribbean,Upper middle income,False,2021,28.272,18.627,23.377,False,,209550294.0,9.645
+Brazil,BRA,Latin America & Caribbean,Upper middle income,False,2022,25.825,16.25,20.975,False,,210306415.0,9.575
+Brazil,BRA,Latin America & Caribbean,Upper middle income,False,2023,25.469,15.927,20.621,False,,211140729.0,9.542000000000002
+Brazil,BRA,Latin America & Caribbean,Upper middle income,False,2024,24.299,14.509,19.312,False,,211998573.0,9.79
+Brunei Darussalam,BRN,East Asia & Pacific,High income,False,2017,19.945,19.986,19.966,False,,432772.0,-0.04100000000000037
+Brunei Darussalam,BRN,East Asia & Pacific,High income,False,2018,23.259,18.627,20.716,False,,437810.0,4.6320000000000014
+Brunei Darussalam,BRN,East Asia & Pacific,High income,False,2019,21.968,18.603,20.092,False,,442680.0,3.3649999999999984
+Brunei Darussalam,BRN,East Asia & Pacific,High income,False,2020,22.763,20.3,21.433,False,,447404.0,2.463000000000001
+Brunei Darussalam,BRN,East Asia & Pacific,High income,False,2021,19.982,17.494,18.679,False,,451721.0,2.4879999999999995
+Brunei Darussalam,BRN,East Asia & Pacific,High income,False,2022,20.926,19.191,20.004,False,,455370.0,1.7349999999999994
+Brunei Darussalam,BRN,East Asia & Pacific,High income,False,2023,18.913,14.356,16.524,False,,458949.0,4.557
+Brunei Darussalam,BRN,East Asia & Pacific,High income,False,2024,22.28,16.345,19.049,False,,462721.0,5.935000000000002
+Bulgaria,BGR,Europe & Central Asia,High income,False,2015,19.186,17.799,18.474,False,,6984225.0,1.3870000000000005
+Bulgaria,BGR,Europe & Central Asia,High income,False,2016,19.642,16.831,18.198,False,,6894139.0,2.811
+Bulgaria,BGR,Europe & Central Asia,High income,False,2017,18.071,13.745,15.848,False,,6803468.0,4.326000000000002
+Bulgaria,BGR,Europe & Central Asia,High income,False,2018,15.796,11.995,13.844,False,,6710798.0,3.801
+Bulgaria,BGR,Europe & Central Asia,High income,False,2019,13.803,13.301,13.546,False,,6616726.0,0.5020000000000007
+Bulgaria,BGR,Europe & Central Asia,High income,False,2020,15.273,14.166,14.706,False,,6550696.0,1.1069999999999993
+Bulgaria,BGR,Europe & Central Asia,High income,False,2021,13.942,13.212,13.568,False,,6507301.0,0.7300000000000004
+Bulgaria,BGR,Europe & Central Asia,High income,False,2022,13.883,11.286,12.55,False,,6465097.0,2.5969999999999995
+Bulgaria,BGR,Europe & Central Asia,High income,False,2023,10.829,11.458,11.152,False,,6446596.0,-0.6289999999999996
+Bulgaria,BGR,Europe & Central Asia,High income,False,2024,11.995,9.853,10.893,False,,6441421.0,2.1419999999999995
+Burkina Faso,BFA,Sub-Saharan Africa,Low income,False,2018,49.099,30.454,41.004,False,,20438288.0,18.644999999999996
+Burkina Faso,BFA,Sub-Saharan Africa,Low income,False,2019,17.754,8.401,13.358,False,,20961952.0,9.353000000000002
+Burkina Faso,BFA,Sub-Saharan Africa,Low income,False,2022,24.505,11.201,18.528,False,,22509038.0,13.303999999999998
+Burkina Faso,BFA,Sub-Saharan Africa,Low income,False,2023,39.517,27.038,34.25,False,,23025776.0,12.479000000000003
+Burkina Faso,BFA,Sub-Saharan Africa,Low income,False,2024,26.336,15.84,21.634,False,,23548781.0,10.495999999999999
+Burundi,BDI,Sub-Saharan Africa,Low income,False,2017,5.98,6.44,6.19,False,,11506762.0,-0.45999999999999996
+Burundi,BDI,Sub-Saharan Africa,Low income,False,2020,10.942,11.458,11.167,False,,12617036.0,-0.516
+Cabo Verde,CPV,Sub-Saharan Africa,Upper middle income,False,2017,33.0,29.9,31.4,False,,512893.0,3.1000000000000014
+Cabo Verde,CPV,Sub-Saharan Africa,Upper middle income,False,2018,32.83,27.68,30.25,False,,513415.0,5.149999999999999
+Cabo Verde,CPV,Sub-Saharan Africa,Upper middle income,False,2019,29.0,27.1,27.99,False,,514104.0,1.8999999999999986
+Cambodia,KHM,East Asia & Pacific,Lower middle income,False,2015,10.763,2.567,6.592,False,,15623251.0,8.196
+Cambodia,KHM,East Asia & Pacific,Lower middle income,False,2016,10.026,2.984,6.414,False,,15852803.0,7.042
+Cambodia,KHM,East Asia & Pacific,Lower middle income,False,2017,9.762,3.328,6.46,False,,16073372.0,6.434000000000001
+Cambodia,KHM,East Asia & Pacific,Lower middle income,False,2019,12.592,10.043,11.383,False,,16481304.0,2.5490000000000013
+Cambodia,KHM,East Asia & Pacific,Lower middle income,False,2020,7.252,4.101,5.692,False,,16725474.0,3.151
+Cambodia,KHM,East Asia & Pacific,Lower middle income,False,2021,8.114,4.27,6.188,False,,16974305.0,3.844000000000001
+Cambodia,KHM,East Asia & Pacific,Lower middle income,False,2023,8.342,4.333,6.315,False,,17423880.0,4.009
+Cameroon,CMR,Sub-Saharan Africa,Lower middle income,False,2021,30.418,14.703,23.223,False,,26915758.0,15.715
+Canada,CAN,North America,High income,False,2015,12.664,13.892,13.299,False,,35704498.0,-1.2279999999999998
+Canada,CAN,North America,High income,False,2016,12.072,13.626,12.876,False,,36110803.0,-1.5540000000000003
+Canada,CAN,North America,High income,False,2017,11.518,12.542,12.047,False,,36545075.0,-1.0239999999999991
+Canada,CAN,North America,High income,False,2018,11.595,12.735,12.183,False,,37072620.0,-1.1399999999999988
+Canada,CAN,North America,High income,False,2019,11.181,12.812,12.023,False,,37618495.0,-1.6310000000000002
+Canada,CAN,North America,High income,False,2020,16.708,18.997,17.888,False,,38028638.0,-2.2890000000000015
+Canada,CAN,North America,High income,False,2021,11.342,14.165,12.798,False,,38239864.0,-2.8229999999999986
+Canada,CAN,North America,High income,False,2022,10.226,12.841,11.574,False,,38950132.0,-2.6149999999999984
+Canada,CAN,North America,High income,False,2023,10.806,12.508,11.685,False,,40049088.0,-1.702
+Canada,CAN,North America,High income,False,2024,11.827,14.01,12.959,False,,41262329.0,-2.183
+Central Europe and the Baltics,CEB,Aggregates,Aggregates,True,2015,14.0484585064207,12.4136505919509,13.2056597502077,False,,102973167.0,1.6348079144697998
+Central Europe and the Baltics,CEB,Aggregates,Aggregates,True,2016,13.9767782553531,11.4690722026743,12.687547662384,False,,102647939.0,2.5077060526788006
+Central Europe and the Baltics,CEB,Aggregates,Aggregates,True,2017,13.4308168728703,9.85982285566991,11.5989560082014,False,,102337501.0,3.570994017200391
+Central Europe and the Baltics,CEB,Aggregates,Aggregates,True,2018,12.7417180796143,8.88280431303733,10.7605887258187,False,,102074201.0,3.85891376657697
+Central Europe and the Baltics,CEB,Aggregates,Aggregates,True,2019,12.2871517262081,9.05591449272418,10.6277509099596,False,,101864274.0,3.2312372334839203
+Central Europe and the Baltics,CEB,Aggregates,Aggregates,True,2020,12.7356129033178,9.72454059840341,11.1862969084758,False,,101215763.0,3.011072304914391
+Central Europe and the Baltics,CEB,Aggregates,Aggregates,True,2021,14.1189974632009,11.1269963390927,12.5788243352122,False,,100205732.0,2.9920011241081994
+Central Europe and the Baltics,CEB,Aggregates,Aggregates,True,2022,12.8481701068827,10.3859660654666,11.5796951075358,False,,100071871.0,2.462204041416099
+Central Europe and the Baltics,CEB,Aggregates,Aggregates,True,2023,11.9846497111849,10.1795637588171,11.067332928549,False,,100183707.0,1.8050859523678007
+Central Europe and the Baltics,CEB,Aggregates,Aggregates,True,2024,11.9909762961593,10.1292576094332,11.0386344881728,False,,100061963.0,1.8617186867260997
+Chad,TCD,Sub-Saharan Africa,Low income,False,2018,46.376,24.814,37.047,False,,16156531.0,21.561999999999998
+Chad,TCD,Sub-Saharan Africa,Low income,False,2022,51.176,32.979,42.318,False,,18455316.0,18.197000000000003
+Chile,CHL,Latin America & Caribbean,High income,False,2015,23.455,15.075,19.198,False,,18047625.0,8.379999999999999
+Chile,CHL,Latin America & Caribbean,High income,False,2016,21.088,14.029,17.502,False,,18267221.0,7.059000000000001
+Chile,CHL,Latin America & Caribbean,High income,False,2017,21.693,14.928,18.277,False,,18558868.0,6.765000000000001
+Chile,CHL,Latin America & Caribbean,High income,False,2020,20.58,17.907,19.222,False,,19370624.0,2.6729999999999983
+Chile,CHL,Latin America & Caribbean,High income,False,2021,17.246,13.485,15.335,False,,19456334.0,3.7609999999999992
+Chile,CHL,Latin America & Caribbean,High income,False,2022,16.042,12.849,14.42,False,,19553036.0,3.1930000000000014
+Chile,CHL,Latin America & Caribbean,High income,False,2023,16.7,13.986,15.321,False,,19658835.0,2.7139999999999986
+Chile,CHL,Latin America & Caribbean,High income,False,2024,14.95,12.607,13.759,False,,19764771.0,2.343
+Colombia,COL,Latin America & Caribbean,Upper middle income,False,2015,29.693,12.778,21.141,False,,46969940.0,16.915
+Colombia,COL,Latin America & Caribbean,Upper middle income,False,2016,28.779,13.66,21.131,False,,47437512.0,15.119
+Colombia,COL,Latin America & Caribbean,Upper middle income,False,2017,29.999,13.869,21.837,False,,48131078.0,16.13
+Colombia,COL,Latin America & Caribbean,Upper middle income,False,2018,31.024,14.827,22.841,False,,49024465.0,16.197000000000003
+Colombia,COL,Latin America & Caribbean,Upper middle income,False,2019,31.898,16.106,23.917,False,,49907985.0,15.791999999999998
+Colombia,COL,Latin America & Caribbean,Upper middle income,False,2021,35.7,18.743,27.264,False,,51188173.0,16.957000000000004
+Colombia,COL,Latin America & Caribbean,Upper middle income,False,2022,31.714,17.306,24.423,False,,51737944.0,14.407999999999998
+Colombia,COL,Latin America & Caribbean,Upper middle income,False,2023,30.017,16.648,23.251,False,,52321152.0,13.369
+Colombia,COL,Latin America & Caribbean,Upper middle income,False,2024,29.852,16.621,23.152,False,,52886363.0,13.231000000000002
+Comoros,COM,Sub-Saharan Africa,Lower middle income,False,2021,22.834,19.606,21.168,False,,818174.0,3.227999999999998
+"Congo, Dem. Rep.",COD,Sub-Saharan Africa,Low income,False,2020,33.88,28.66,31.372,False,,95989998.0,5.220000000000002
+Costa Rica,CRI,Latin America & Caribbean,High income,False,2015,24.749,13.294,18.648,False,,4818038.0,11.454999999999998
+Costa Rica,CRI,Latin America & Caribbean,High income,False,2016,25.887,15.898,20.447,False,,4866998.0,9.989
+Costa Rica,CRI,Latin America & Caribbean,High income,False,2017,24.886,15.486,19.96,False,,4913177.0,9.399999999999999
+Costa Rica,CRI,Latin America & Caribbean,High income,False,2018,23.526,14.387,18.678,False,,4957818.0,9.139
+Costa Rica,CRI,Latin America & Caribbean,High income,False,2019,21.241,14.41,17.582,False,,4999553.0,6.8309999999999995
+Costa Rica,CRI,Latin America & Caribbean,High income,False,2020,24.001,16.403,19.946,False,,5034320.0,7.5980000000000025
+Costa Rica,CRI,Latin America & Caribbean,High income,False,2021,22.626,16.023,18.991,False,,5059988.0,6.6030000000000015
+Costa Rica,CRI,Latin America & Caribbean,High income,False,2022,21.492,13.596,17.181,False,,5081765.0,7.896000000000001
+Costa Rica,CRI,Latin America & Caribbean,High income,False,2023,23.746,18.58,20.883,False,,5105525.0,5.166
+Costa Rica,CRI,Latin America & Caribbean,High income,False,2024,21.494,15.61,18.282,False,,5129910.0,5.884
+Cote d'Ivoire,CIV,Sub-Saharan Africa,Lower middle income,False,2016,36.049,13.636,25.759,False,,25989405.0,22.413
+Cote d'Ivoire,CIV,Sub-Saharan Africa,Lower middle income,False,2017,44.161,25.359,34.827,False,,26733372.0,18.802
+Cote d'Ivoire,CIV,Sub-Saharan Africa,Lower middle income,False,2019,31.457,11.878,21.917,False,,28193009.0,19.579
+Cote d'Ivoire,CIV,Sub-Saharan Africa,Lower middle income,False,2022,24.568,12.86,18.834,False,,30395002.0,11.708000000000002
+Croatia,HRV,Europe & Central Asia,High income,False,2015,15.401,20.433,17.952,False,,4151725.0,-5.032
+Croatia,HRV,Europe & Central Asia,High income,False,2016,14.456,18.817,16.664,False,,4106867.0,-4.361000000000001
+Croatia,HRV,Europe & Central Asia,High income,False,2017,15.046,15.469,15.26,False,,4041407.0,-0.42300000000000004
+Croatia,HRV,Europe & Central Asia,High income,False,2018,13.792,12.881,13.33,False,,3988775.0,0.9109999999999996
+Croatia,HRV,Europe & Central Asia,High income,False,2019,11.95,11.981,11.966,False,,3949390.0,-0.031000000000000583
+Croatia,HRV,Europe & Central Asia,High income,False,2020,11.929,12.176,12.055,False,,3914206.0,-0.2469999999999999
+Croatia,HRV,Europe & Central Asia,High income,False,2021,13.284,11.817,12.53,False,,3878981.0,1.4670000000000005
+Croatia,HRV,Europe & Central Asia,High income,False,2022,11.227,11.61,11.425,False,,3855641.0,-0.3829999999999991
+Croatia,HRV,Europe & Central Asia,High income,False,2023,9.663,10.07,9.874,False,,3859686.0,-0.40700000000000003
+Croatia,HRV,Europe & Central Asia,High income,False,2024,7.73,8.406,8.083,False,,3866200.0,-0.6760000000000002
+Curacao,CUW,Latin America & Caribbean,High income,False,2018,5.62,4.52,5.06,False,,159336.0,1.1000000000000005
+Curacao,CUW,Latin America & Caribbean,High income,False,2020,16.08,18.81,17.46,False,,155482.0,-2.7300000000000004
+Cyprus,CYP,Europe & Central Asia,High income,False,2015,14.732,15.931,15.301,False,,1219502.0,-1.1989999999999998
+Cyprus,CYP,Europe & Central Asia,High income,False,2016,16.924,15.018,16.02,False,,1237112.0,1.9059999999999988
+Cyprus,CYP,Europe & Central Asia,High income,False,2017,16.042,16.15,16.094,False,,1254275.0,-0.10799999999999699
+Cyprus,CYP,Europe & Central Asia,High income,False,2018,11.694,14.814,13.21,False,,1270737.0,-3.119999999999999
+Cyprus,CYP,Europe & Central Asia,High income,False,2019,13.155,14.222,13.659,False,,1286671.0,-1.0670000000000002
+Cyprus,CYP,Europe & Central Asia,High income,False,2020,13.53,15.298,14.357,False,,1302247.0,-1.7680000000000007
+Cyprus,CYP,Europe & Central Asia,High income,False,2021,13.707,13.846,13.774,False,,1317309.0,-0.13899999999999935
+Cyprus,CYP,Europe & Central Asia,High income,False,2022,16.143,13.172,14.721,False,,1331370.0,2.971
+Cyprus,CYP,Europe & Central Asia,High income,False,2023,14.631,12.68,13.644,False,,1344976.0,1.9510000000000005
+Cyprus,CYP,Europe & Central Asia,High income,False,2024,14.673,11.696,13.172,False,,1358282.0,2.9770000000000003
+Czechia,CZE,Europe & Central Asia,High income,False,2015,9.761,5.769,7.718,False,,10546059.0,3.991999999999999
+Czechia,CZE,Europe & Central Asia,High income,False,2016,8.707,5.667,7.149,False,,10566332.0,3.040000000000001
+Czechia,CZE,Europe & Central Asia,High income,False,2017,8.427,4.48,6.405,False,,10594438.0,3.946999999999999
+Czechia,CZE,Europe & Central Asia,High income,False,2018,7.962,3.627,5.738,False,,10629928.0,4.335
+Czechia,CZE,Europe & Central Asia,High income,False,2019,8.373,3.41,5.824,False,,10671870.0,4.962999999999999
+Czechia,CZE,Europe & Central Asia,High income,False,2020,9.171,4.333,6.682,False,,10697858.0,4.837999999999999
+Czechia,CZE,Europe & Central Asia,High income,False,2021,8.424,4.896,6.61,False,,10505772.0,3.5279999999999996
+Czechia,CZE,Europe & Central Asia,High income,False,2022,9.385,5.877,7.58,False,,10672118.0,3.508
+Czechia,CZE,Europe & Central Asia,High income,False,2023,9.572,4.419,7.034,False,,10864042.0,5.153
+Czechia,CZE,Europe & Central Asia,High income,False,2024,5.948,3.27,4.617,False,,10905028.0,2.6780000000000004
+Denmark,DNK,Europe & Central Asia,High income,False,2015,6.929,7.13,7.032,False,,5683483.0,-0.20099999999999962
+Denmark,DNK,Europe & Central Asia,High income,False,2016,5.908,7.497,6.72,False,,5728010.0,-1.5889999999999995
+Denmark,DNK,Europe & Central Asia,High income,False,2017,7.635,7.532,7.582,False,,5764980.0,0.10299999999999976
+Denmark,DNK,Europe & Central Asia,High income,False,2018,7.601,7.761,7.683,False,,5793636.0,-0.16000000000000014
+Denmark,DNK,Europe & Central Asia,High income,False,2019,7.445,7.987,7.722,False,,5814422.0,-0.5419999999999998
+Denmark,DNK,Europe & Central Asia,High income,False,2020,7.203,7.714,7.464,False,,5831404.0,-0.5110000000000001
+Denmark,DNK,Europe & Central Asia,High income,False,2021,7.149,7.075,7.111,False,,5856733.0,0.07399999999999984
+Denmark,DNK,Europe & Central Asia,High income,False,2022,6.981,6.559,6.766,False,,5903037.0,0.4219999999999997
+Denmark,DNK,Europe & Central Asia,High income,False,2023,7.026,7.28,7.155,False,,5946952.0,-0.25400000000000045
+Denmark,DNK,Europe & Central Asia,High income,False,2024,7.199,6.606,6.897,False,,5976992.0,0.593
+Djibouti,DJI,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2017,54.314,47.691,51.027,True,rate>50%; ,1054841.0,6.6229999999999976
+Dominican Republic,DOM,Latin America & Caribbean,Upper middle income,False,2015,31.074,19.537,25.232,False,,10434829.0,11.537000000000003
+Dominican Republic,DOM,Latin America & Caribbean,Upper middle income,False,2016,31.617,19.203,25.374,False,,10551430.0,12.414000000000001
+Dominican Republic,DOM,Latin America & Caribbean,Upper middle income,False,2017,30.537,18.27,24.336,False,,10666843.0,12.267
+Dominican Republic,DOM,Latin America & Caribbean,Upper middle income,False,2018,30.955,18.104,24.5,False,,10782053.0,12.850999999999999
+Dominican Republic,DOM,Latin America & Caribbean,Upper middle income,False,2019,30.486,18.775,24.727,False,,10894043.0,11.711000000000002
+Dominican Republic,DOM,Latin America & Caribbean,Upper middle income,False,2020,44.147,31.085,37.702,False,,11008300.0,13.061999999999998
+Dominican Republic,DOM,Latin America & Caribbean,Upper middle income,False,2021,33.569,21.117,27.333,False,,11123476.0,12.452000000000002
+Dominican Republic,DOM,Latin America & Caribbean,Upper middle income,False,2022,31.697,21.452,26.61,False,,11230734.0,10.244999999999997
+Dominican Republic,DOM,Latin America & Caribbean,Upper middle income,False,2023,30.831,20.671,25.678,False,,11331265.0,10.16
+Dominican Republic,DOM,Latin America & Caribbean,Upper middle income,False,2024,30.768,20.659,25.688,False,,11427557.0,10.109000000000002
+Early-demographic dividend,EAR,Aggregates,Aggregates,True,2018,41.7998596646488,14.6146274593121,27.7390616638768,False,,3314245247.0,27.1852322053367
+Early-demographic dividend,EAR,Aggregates,Aggregates,True,2019,40.8313579763311,14.9560412942855,27.5753695688594,False,,3355014793.0,25.8753166820456
+Early-demographic dividend,EAR,Aggregates,Aggregates,True,2020,41.6486199790798,18.0817388926549,29.3020911041131,False,,3396051187.0,23.566881086424896
+Early-demographic dividend,EAR,Aggregates,Aggregates,True,2021,38.3108852696171,14.7169678112167,26.1898448916038,False,,3432026092.0,23.593917458400405
+Early-demographic dividend,EAR,Aggregates,Aggregates,True,2022,34.8390313641803,13.2831785372801,23.7258138343722,False,,3470644834.0,21.5558528269002
+Early-demographic dividend,EAR,Aggregates,Aggregates,True,2023,31.6906414917154,11.8123895410811,21.4220194329613,False,,3511607650.0,19.8782519506343
+Early-demographic dividend,EAR,Aggregates,Aggregates,True,2024,33.7503064673993,12.1554942825117,22.7030245846634,False,,3552306404.0,21.594812184887598
+Ecuador,ECU,Latin America & Caribbean,Upper middle income,False,2015,29.264,10.5,19.811,False,,16266225.0,18.764
+Ecuador,ECU,Latin America & Caribbean,Upper middle income,False,2016,26.682,10.236,18.44,False,,16505139.0,16.445999999999998
+Ecuador,ECU,Latin America & Caribbean,Upper middle income,False,2017,25.982,9.267,17.56,False,,16759519.0,16.715
+Ecuador,ECU,Latin America & Caribbean,Upper middle income,False,2018,26.054,9.826,17.67,False,,17049547.0,16.227999999999998
+Ecuador,ECU,Latin America & Caribbean,Upper middle income,False,2019,25.815,9.965,17.516,False,,17340021.0,15.850000000000001
+Ecuador,ECU,Latin America & Caribbean,Upper middle income,False,2021,27.162,10.592,18.497,False,,17682454.0,16.57
+Ecuador,ECU,Latin America & Caribbean,Upper middle income,False,2022,26.279,10.547,17.99,False,,17823897.0,15.732
+Ecuador,ECU,Latin America & Caribbean,Upper middle income,False,2023,26.331,11.288,18.634,False,,17980083.0,15.043
+Ecuador,ECU,Latin America & Caribbean,Upper middle income,False,2024,27.98,11.091,18.951,False,,18135478.0,16.889000000000003
+"Egypt, Arab Rep.",EGY,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2015,35.809,19.762,27.605,False,,99597342.0,16.046999999999997
+"Egypt, Arab Rep.",EGY,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2016,35.69,19.879,27.61,False,,101644589.0,15.810999999999996
+"Egypt, Arab Rep.",EGY,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2017,34.996,19.583,26.903,False,,103696057.0,15.413000000000004
+"Egypt, Arab Rep.",EGY,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2018,36.602,18.599,27.095,False,,105682094.0,18.002999999999997
+"Egypt, Arab Rep.",EGY,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2019,40.345,16.438,27.959,False,,107553158.0,23.907
+"Egypt, Arab Rep.",EGY,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2020,43.93,17.178,30.156,False,,109315124.0,26.752
+"Egypt, Arab Rep.",EGY,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2021,42.158,16.749,28.743,False,,110957008.0,25.409000000000002
+"Egypt, Arab Rep.",EGY,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2022,40.117,15.833,26.92,False,,112618250.0,24.284
+"Egypt, Arab Rep.",EGY,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2023,36.166,14.616,24.567,False,,114535772.0,21.549999999999997
+"Egypt, Arab Rep.",EGY,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2024,34.763,14.761,23.776,False,,116538258.0,20.002
+El Salvador,SLV,Latin America & Caribbean,Upper middle income,False,2015,41.243,15.549,28.541,False,,6183676.0,25.694000000000003
+El Salvador,SLV,Latin America & Caribbean,Upper middle income,False,2016,40.258,15.394,28.224,False,,6200800.0,24.864000000000004
+El Salvador,SLV,Latin America & Caribbean,Upper middle income,False,2017,40.954,14.914,28.398,False,,6213533.0,26.04
+El Salvador,SLV,Latin America & Caribbean,Upper middle income,False,2018,39.139,14.522,27.149,False,,6219807.0,24.617000000000004
+El Salvador,SLV,Latin America & Caribbean,Upper middle income,False,2019,39.816,14.902,27.94,False,,6222318.0,24.914
+El Salvador,SLV,Latin America & Caribbean,Upper middle income,False,2020,35.615,14.542,25.169,False,,6234673.0,21.073
+El Salvador,SLV,Latin America & Caribbean,Upper middle income,False,2021,37.368,14.056,26.152,False,,6255782.0,23.312000000000005
+El Salvador,SLV,Latin America & Caribbean,Upper middle income,False,2022,33.948,12.374,23.462,False,,6280319.0,21.573999999999998
+El Salvador,SLV,Latin America & Caribbean,Upper middle income,False,2023,30.757,11.49,21.518,False,,6309624.0,19.267000000000003
+El Salvador,SLV,Latin America & Caribbean,Upper middle income,False,2024,29.891,11.136,20.536,False,,6338193.0,18.755
+Equatorial Guinea,GNQ,Sub-Saharan Africa,Upper middle income,False,2023,23.027,11.449,17.455,False,,1847549.0,11.578000000000001
+Estonia,EST,Europe & Central Asia,High income,False,2015,13.17,9.818,11.482,False,,1315407.0,3.3520000000000003
+Estonia,EST,Europe & Central Asia,High income,False,2016,11.804,7.35,9.568,False,,1315790.0,4.454000000000001
+Estonia,EST,Europe & Central Asia,High income,False,2017,10.773,9.284,10.026,False,,1317384.0,1.488999999999999
+Estonia,EST,Europe & Central Asia,High income,False,2018,9.611,11.08,10.348,False,,1321977.0,-1.4689999999999994
+Estonia,EST,Europe & Central Asia,High income,False,2019,7.762,7.958,7.859,False,,1326898.0,-0.19600000000000062
+Estonia,EST,Europe & Central Asia,High income,False,2020,9.796,8.611,9.204,False,,1329522.0,1.1849999999999987
+Estonia,EST,Europe & Central Asia,High income,False,2021,9.722,12.12,10.921,False,,1330932.0,-2.3979999999999997
+Estonia,EST,Europe & Central Asia,High income,False,2022,7.842,13.607,10.735,False,,1348840.0,-5.765
+Estonia,EST,Europe & Central Asia,High income,False,2023,7.216,12.005,9.595,False,,1370286.0,-4.789000000000001
+Estonia,EST,Europe & Central Asia,High income,False,2024,8.617,11.872,10.233,False,,1372341.0,-3.254999999999999
+Eswatini,SWZ,Sub-Saharan Africa,Lower middle income,False,2016,41.195,29.917,35.498,False,,1149507.0,11.277999999999999
+Eswatini,SWZ,Sub-Saharan Africa,Lower middle income,False,2021,38.883,29.88,34.389,False,,1206593.0,9.003000000000004
+Eswatini,SWZ,Sub-Saharan Africa,Lower middle income,False,2023,39.031,33.854,36.472,False,,1230506.0,5.177
+Ethiopia,ETH,Sub-Saharan Africa,Low income,False,2021,24.875,9.869,17.529,False,,122138588.0,15.006
+Euro area,EMU,Aggregates,Aggregates,True,2015,12.4099910169479,13.0720779117152,12.747739776778,False,,350164707.0,-0.6620868947672989
+Euro area,EMU,Aggregates,Aggregates,True,2016,12.1998984497365,12.3388003783672,12.2706511406724,False,,351027116.0,-0.13890192863070006
+Euro area,EMU,Aggregates,Aggregates,True,2017,11.489800103169,11.9456609863274,11.722738434429,False,,351613647.0,-0.455860883158401
+Euro area,EMU,Aggregates,Aggregates,True,2018,11.0331449078662,11.3168441788904,11.1772445383487,False,,352303991.0,-0.2836992710242008
+Euro area,EMU,Aggregates,Aggregates,True,2019,10.6160782347471,10.8303486030761,10.7249912162526,False,,353113327.0,-0.21427036832900015
+Euro area,EMU,Aggregates,Aggregates,True,2020,11.4222017993503,12.1245850033303,11.7828900279792,False,,353536838.0,-0.7023832039799984
+Euro area,EMU,Aggregates,Aggregates,True,2021,10.6287668577181,11.5832209765186,11.1190436034526,False,,353715415.0,-0.9544541188005002
+Euro area,EMU,Aggregates,Aggregates,True,2022,9.74309868975871,10.2634846831372,10.0112775341069,False,,354666175.0,-0.5203859933784898
+Euro area,EMU,Aggregates,Aggregates,True,2023,9.21877033625558,10.2550216997903,9.7495405655344,False,,356209318.0,-1.0362513635347188
+Euro area,EMU,Aggregates,Aggregates,True,2024,9.33871363582228,10.259114124435,9.80967515469748,False,,357603357.0,-0.9204004886127191
+Europe & Central Asia,ECS,Aggregates,Aggregates,True,2015,16.9605073068882,12.8677549521852,14.7173360442456,False,,907526485.0,4.092752354703
+Europe & Central Asia,ECS,Aggregates,Aggregates,True,2016,17.4551517222539,12.8311778303458,14.9401325704827,False,,911578015.0,4.623973891908099
+Europe & Central Asia,ECS,Aggregates,Aggregates,True,2017,16.5166088700186,12.4380748968235,14.4279421408335,False,,915063823.0,4.078533973195102
+Europe & Central Asia,ECS,Aggregates,Aggregates,True,2018,15.9703868467543,12.025083115553,13.952661175431,False,,918415818.0,3.9453037312012995
+Europe & Central Asia,ECS,Aggregates,Aggregates,True,2019,15.6650629807781,12.349579245154,13.9701596530792,False,,921929161.0,3.315483735624099
+Europe & Central Asia,ECS,Aggregates,Aggregates,True,2020,16.4065995846037,13.7268885593914,15.0294074851091,False,,923660463.0,2.679711025212301
+Europe & Central Asia,ECS,Aggregates,Aggregates,True,2021,15.3351696504887,12.7174990865106,13.9865054886682,False,,924375980.0,2.6176705639781
+Europe & Central Asia,ECS,Aggregates,Aggregates,True,2022,14.1706432359016,11.2811757045303,12.6849819078908,False,,924267385.0,2.8894675313713005
+Europe & Central Asia,ECS,Aggregates,Aggregates,True,2023,13.3169688323367,10.9739010029348,12.1058742207372,False,,924805070.0,2.3430678294018996
+Europe & Central Asia,ECS,Aggregates,Aggregates,True,2024,13.674866688184,11.6366213512851,12.6143573511046,False,,928566925.0,2.0382453368988998
+Europe & Central Asia (IDA & IBRD countries),TEC,Aggregates,Aggregates,True,2015,22.2075608623582,13.6715370176348,17.3867484572645,False,,453662073.0,8.5360238447234
+Europe & Central Asia (IDA & IBRD countries),TEC,Aggregates,Aggregates,True,2016,23.3788597655039,14.0750619378812,18.1613521955337,False,,455913002.0,9.3037978276227
+Europe & Central Asia (IDA & IBRD countries),TEC,Aggregates,Aggregates,True,2022,19.8535339652941,12.6334294503891,16.163888873949,False,,460942269.0,7.220104514905001
+Europe & Central Asia (IDA & IBRD countries),TEC,Aggregates,Aggregates,True,2023,18.327826488278,11.8635489625203,15.0085995912923,False,,458599775.0,6.4642775257577
+Europe & Central Asia (IDA & IBRD countries),TEC,Aggregates,Aggregates,True,2024,19.0518127001612,12.941734323963,15.8987177910803,False,,459982788.0,6.110078376198199
+Europe & Central Asia (excluding high income),ECA,Aggregates,Aggregates,True,2015,,,21.3533890479405,False,,240083379.0,
+Europe & Central Asia (excluding high income),ECA,Aggregates,Aggregates,True,2016,30.683287818019,16.5016152565178,22.1702915587057,False,,242224182.0,14.181672561501202
+Europe & Central Asia (excluding high income),ECA,Aggregates,Aggregates,True,2017,28.6622805424785,15.2415397059633,21.8426354219471,False,,244308649.0,13.420740836515199
+European Union,EUU,Aggregates,Aggregates,True,2015,12.4650500398527,12.6007707047794,12.5317938647084,False,,443793218.0,-0.13572066492669954
+European Union,EUU,Aggregates,Aggregates,True,2016,12.2814008915708,11.8683814590659,12.0672364424437,False,,444676652.0,0.4130194325049015
+European Union,EUU,Aggregates,Aggregates,True,2017,11.6318936569635,11.2787807083402,11.4474376505681,False,,445321060.0,0.3531129486233002
+European Union,EUU,Aggregates,Aggregates,True,2018,11.1932202097332,10.6671377823978,10.919346121259,False,,446058453.0,0.5260824273353997
+European Union,EUU,Aggregates,Aggregates,True,2019,10.7848003246649,10.2931292019129,10.5294881983729,False,,446910453.0,0.49167112275200076
+European Union,EUU,Aggregates,Aggregates,True,2020,11.5026363904569,11.4575164259311,11.4769054618122,False,,446870959.0,0.04511996452579936
+European Union,EUU,Aggregates,Aggregates,True,2021,11.1230678182221,11.2829850783347,11.2025713698176,False,,446228281.0,-0.1599172601126
+European Union,EUU,Aggregates,Aggregates,True,2022,10.209624003358,10.0784039145491,10.1407738764509,False,,447203596.0,0.13122008880890057
+European Union,EUU,Aggregates,Aggregates,True,2023,9.67939911998114,10.0442425531683,9.86657262131849,False,,448897545.0,-0.3648434331871595
+European Union,EUU,Aggregates,Aggregates,True,2024,9.75046161816002,10.0690224302594,9.912242329168,False,,450228188.0,-0.3185608120993795
+Fiji,FJI,East Asia & Pacific,Upper middle income,False,2016,29.592,10.828,20.086,False,,919166.0,18.764
+Fiji,FJI,East Asia & Pacific,Upper middle income,False,2024,26.894,15.348,20.786,False,,928784.0,11.545999999999998
+Finland,FIN,Europe & Central Asia,High income,False,2015,9.044,12.158,10.59,False,,5479531.0,-3.113999999999999
+Finland,FIN,Europe & Central Asia,High income,False,2016,8.603,9.871,9.238,False,,5495303.0,-1.2680000000000007
+Finland,FIN,Europe & Central Asia,High income,False,2017,8.315,9.454,8.888,False,,5508214.0,-1.1390000000000011
+Finland,FIN,Europe & Central Asia,High income,False,2018,7.915,7.578,7.746,False,,5515525.0,0.33699999999999974
+Finland,FIN,Europe & Central Asia,High income,False,2019,7.303,7.468,7.386,False,,5521606.0,-0.16500000000000004
+Finland,FIN,Europe & Central Asia,High income,False,2020,8.456,10.257,9.365,False,,5529543.0,-1.8010000000000002
+Finland,FIN,Europe & Central Asia,High income,False,2021,7.232,9.754,8.492,False,,5541017.0,-2.5219999999999994
+Finland,FIN,Europe & Central Asia,High income,False,2022,7.276,8.851,8.068,False,,5556106.0,-1.575000000000001
+Finland,FIN,Europe & Central Asia,High income,False,2023,7.274,10.389,8.841,False,,5583911.0,-3.1149999999999993
+Finland,FIN,Europe & Central Asia,High income,False,2024,7.639,8.919,8.279,False,,5619911.0,-1.2800000000000002
+France,FRA,Europe & Central Asia,High income,False,2015,13.133,14.79,13.967,False,,66548272.0,-1.657
+France,FRA,Europe & Central Asia,High income,False,2016,13.535,14.337,13.94,False,,66724104.0,-0.8019999999999996
+France,FRA,Europe & Central Asia,High income,False,2017,12.525,14.301,13.425,False,,66918020.0,-1.7759999999999998
+France,FRA,Europe & Central Asia,High income,False,2018,12.01,14.13,13.082,False,,67158348.0,-2.120000000000001
+France,FRA,Europe & Central Asia,High income,False,2019,12.056,13.166,12.618,False,,67382061.0,-1.1100000000000012
+France,FRA,Europe & Central Asia,High income,False,2020,12.183,13.206,12.701,False,,67601110.0,-1.0229999999999997
+France,FRA,Europe & Central Asia,High income,False,2021,10.394,12.534,11.483,False,,67842811.0,-2.1400000000000006
+France,FRA,Europe & Central Asia,High income,False,2022,10.244,12.823,11.557,False,,68184457.0,-2.5790000000000006
+France,FRA,Europe & Central Asia,High income,False,2023,10.39,13.162,11.804,False,,68372286.0,-2.7720000000000002
+France,FRA,Europe & Central Asia,High income,False,2024,11.413,13.694,12.571,False,,68551653.0,-2.2810000000000006
+Gabon,GAB,Sub-Saharan Africa,Upper middle income,False,2024,21.629,18.675,20.207,False,,2538952.0,2.9540000000000006
+"Gambia, The",GMB,Sub-Saharan Africa,Low income,False,2018,29.468,28.463,28.987,False,,2399632.0,1.004999999999999
+"Gambia, The",GMB,Sub-Saharan Africa,Low income,False,2023,38.84,40.971,39.848,False,,2697845.0,-2.130999999999993
+Georgia,GEO,Europe & Central Asia,Upper middle income,False,2015,33.517,21.945,27.436,False,,3725276.0,11.572000000000003
+Georgia,GEO,Europe & Central Asia,Upper middle income,False,2016,31.695,22.465,26.815,False,,3727505.0,9.23
+Georgia,GEO,Europe & Central Asia,Upper middle income,False,2017,28.672,21.229,24.758,False,,3728004.0,7.443000000000001
+Georgia,GEO,Europe & Central Asia,Upper middle income,False,2018,30.988,23.229,26.851,False,,3726549.0,7.759
+Georgia,GEO,Europe & Central Asia,Upper middle income,False,2019,29.061,23.33,25.998,False,,3720161.0,5.731000000000002
+Georgia,GEO,Europe & Central Asia,Upper middle income,False,2020,26.366,23.575,24.906,False,,3722716.0,2.7910000000000004
+Georgia,GEO,Europe & Central Asia,Upper middle income,False,2021,24.088,20.695,22.357,False,,3708610.0,3.3930000000000007
+Georgia,GEO,Europe & Central Asia,Upper middle income,False,2022,21.792,18.639,20.166,False,,3712502.0,3.1530000000000022
+Georgia,GEO,Europe & Central Asia,Upper middle income,False,2023,19.557,16.659,18.049,False,,3715483.0,2.8979999999999997
+Georgia,GEO,Europe & Central Asia,Upper middle income,False,2024,15.71,13.787,14.692,False,,3812518.0,1.923
+Germany,DEU,Europe & Central Asia,High income,False,2015,7.119,5.413,6.239,False,,81686611.0,1.7059999999999995
+Germany,DEU,Europe & Central Asia,High income,False,2016,7.427,6.036,6.701,False,,82348669.0,1.391
+Germany,DEU,Europe & Central Asia,High income,False,2017,6.741,5.836,6.266,False,,82657002.0,0.9049999999999994
+Germany,DEU,Europe & Central Asia,High income,False,2018,6.596,5.473,6.011,False,,82905782.0,1.1230000000000002
+Germany,DEU,Europe & Central Asia,High income,False,2019,6.164,5.095,5.607,False,,83092962.0,1.069
+Germany,DEU,Europe & Central Asia,High income,False,2020,7.821,6.804,7.295,False,,83160871.0,1.0169999999999995
+Germany,DEU,Europe & Central Asia,High income,False,2021,8.023,7.427,7.717,False,,83196078.0,0.5960000000000001
+Germany,DEU,Europe & Central Asia,High income,False,2022,7.768,6.46,7.096,False,,83177813.0,1.3079999999999998
+Germany,DEU,Europe & Central Asia,High income,False,2023,7.963,7.414,7.678,False,,83287273.0,0.5490000000000004
+Germany,DEU,Europe & Central Asia,High income,False,2024,7.834,7.336,7.576,False,,83516593.0,0.49799999999999933
+Ghana,GHA,Sub-Saharan Africa,Lower middle income,False,2015,37.092,24.02,31.211,False,,28696068.0,13.072
+Ghana,GHA,Sub-Saharan Africa,Lower middle income,False,2017,25.248,20.759,22.994,False,,30008354.0,4.489000000000001
+Ghana,GHA,Sub-Saharan Africa,Lower middle income,False,2021,27.069,18.363,22.745,False,,32518665.0,8.706
+Ghana,GHA,Sub-Saharan Africa,Lower middle income,False,2022,29.803,25.242,27.604,False,,33149152.0,4.561
+Ghana,GHA,Sub-Saharan Africa,Lower middle income,False,2023,24.07,19.714,21.934,False,,33787914.0,4.356000000000002
+Ghana,GHA,Sub-Saharan Africa,Lower middle income,False,2024,26.283,21.501,23.91,False,,34427414.0,4.782
+Greece,GRC,Europe & Central Asia,High income,False,2015,17.889,17.904,17.896,False,,10820883.0,-0.015000000000000568
+Greece,GRC,Europe & Central Asia,High income,False,2016,16.183,16.296,16.239,False,,10775971.0,-0.11299999999999955
+Greece,GRC,Europe & Central Asia,High income,False,2017,16.184,15.583,15.885,False,,10754679.0,0.6010000000000009
+Greece,GRC,Europe & Central Asia,High income,False,2018,14.619,14.756,14.688,False,,10732882.0,-0.13700000000000045
+Greece,GRC,Europe & Central Asia,High income,False,2019,13.115,12.837,12.977,False,,10721582.0,0.27800000000000047
+Greece,GRC,Europe & Central Asia,High income,False,2020,13.642,13.416,13.53,False,,10698599.0,0.2259999999999991
+Greece,GRC,Europe & Central Asia,High income,False,2021,12.025,12.071,12.048,False,,10570130.0,-0.045999999999999375
+Greece,GRC,Europe & Central Asia,High income,False,2022,12.053,10.659,11.352,False,,10437805.0,1.3940000000000001
+Greece,GRC,Europe & Central Asia,High income,False,2023,12.378,12.63,12.505,False,,10407351.0,-0.25200000000000067
+Greece,GRC,Europe & Central Asia,High income,False,2024,10.075,10.781,10.43,False,,10405134.0,-0.7060000000000013
+Grenada,GRD,Latin America & Caribbean,Upper middle income,False,2018,32.052,19.919,26.434,False,,115691.0,12.133
+Grenada,GRD,Latin America & Caribbean,Upper middle income,False,2019,22.388,23.873,23.131,False,,115981.0,-1.4849999999999994
+Grenada,GRD,Latin America & Caribbean,Upper middle income,False,2020,26.943,29.355,28.138,False,,116341.0,-2.411999999999999
+Grenada,GRD,Latin America & Caribbean,Upper middle income,False,2021,26.853,26.617,26.734,False,,116688.0,0.23600000000000065
+Grenada,GRD,Latin America & Caribbean,Upper middle income,False,2023,20.65,19.565,20.092,False,,117081.0,1.0849999999999973
+Guatemala,GTM,Latin America & Caribbean,Upper middle income,False,2015,46.937,6.718,26.664,False,,15971743.0,40.218999999999994
+Guatemala,GTM,Latin America & Caribbean,Upper middle income,False,2016,45.829,8.345,27.42,False,,16268760.0,37.484
+Guatemala,GTM,Latin America & Caribbean,Upper middle income,False,2017,46.743,7.09,27.263,False,,16567357.0,39.653000000000006
+Guatemala,GTM,Latin America & Caribbean,Upper middle income,False,2018,45.392,8.81,27.79,False,,16845685.0,36.582
+Guatemala,GTM,Latin America & Caribbean,Upper middle income,False,2019,45.749,9.508,28.185,False,,17103803.0,36.241
+Guatemala,GTM,Latin America & Caribbean,Upper middle income,False,2021,40.827,10.412,26.139,False,,17598650.0,30.415
+Guatemala,GTM,Latin America & Caribbean,Upper middle income,False,2022,44.347,12.897,29.552,False,,17847877.0,31.450000000000003
+Guatemala,GTM,Latin America & Caribbean,Upper middle income,False,2023,38.403,7.511,23.824,False,,18124838.0,30.892
+Guatemala,GTM,Latin America & Caribbean,Upper middle income,False,2024,35.832,9.204,24.03,False,,18406359.0,26.628
+Guinea,GIN,Sub-Saharan Africa,Lower middle income,False,2019,41.492,24.845,34.301,False,,13034346.0,16.647
+Guinea-Bissau,GNB,Sub-Saharan Africa,Low income,False,2018,28.192,14.662,21.585,False,,1922168.0,13.53
+Guinea-Bissau,GNB,Sub-Saharan Africa,Low income,False,2019,33.648,28.562,31.157,False,,1967696.0,5.086000000000002
+Guinea-Bissau,GNB,Sub-Saharan Africa,Low income,False,2022,15.173,11.198,13.201,False,,2105529.0,3.9749999999999996
+Guyana,GUY,Latin America & Caribbean,High income,False,2018,52.054,33.787,42.926,False,,791556.0,18.267000000000003
+Guyana,GUY,Latin America & Caribbean,High income,False,2019,52.742,38.281,45.662,False,,807665.0,14.460999999999999
+Guyana,GUY,Latin America & Caribbean,High income,False,2020,51.887,41.726,46.8,False,,807481.0,10.161000000000001
+Guyana,GUY,Latin America & Caribbean,High income,False,2021,50.682,38.494,44.774,False,,815482.0,12.188000000000002
+Guyana,GUY,Latin America & Caribbean,High income,False,2024,39.31,23.554,31.311,False,,831087.0,15.756000000000004
+Honduras,HND,Latin America & Caribbean,Lower middle income,False,2015,41.979,11.6,26.957,False,,9237305.0,30.378999999999998
+Honduras,HND,Latin America & Caribbean,Lower middle income,False,2016,42.162,12.673,27.817,False,,9412380.0,29.488999999999997
+Honduras,HND,Latin America & Caribbean,Lower middle income,False,2017,42.614,12.113,27.716,False,,9588137.0,30.500999999999998
+Honduras,HND,Latin America & Caribbean,Lower middle income,False,2018,42.224,11.562,26.681,False,,9765210.0,30.662
+Honduras,HND,Latin America & Caribbean,Lower middle income,False,2019,43.423,12.331,28.106,False,,9943633.0,31.092000000000002
+Honduras,HND,Latin America & Caribbean,Lower middle income,False,2021,41.825,21.633,31.916,False,,10289877.0,20.192000000000004
+Honduras,HND,Latin America & Caribbean,Lower middle income,False,2022,45.281,15.734,31.232,False,,10463872.0,29.546999999999997
+Honduras,HND,Latin America & Caribbean,Lower middle income,False,2023,43.672,17.077,30.39,False,,10644851.0,26.594999999999995
+Honduras,HND,Latin America & Caribbean,Lower middle income,False,2024,43.554,16.619,30.75,False,,10825703.0,26.935000000000002
+"Hong Kong SAR, China",HKG,East Asia & Pacific,High income,False,2015,6.766,6.441,6.603,False,,7291300.0,0.3250000000000002
+"Hong Kong SAR, China",HKG,East Asia & Pacific,High income,False,2016,5.907,6.289,6.099,False,,7336600.0,-0.3819999999999997
+"Hong Kong SAR, China",HKG,East Asia & Pacific,High income,False,2017,6.164,6.603,6.384,False,,7393200.0,-0.43900000000000006
+"Hong Kong SAR, China",HKG,East Asia & Pacific,High income,False,2018,6.109,6.865,6.488,False,,7452600.0,-0.7560000000000002
+"Hong Kong SAR, China",HKG,East Asia & Pacific,High income,False,2019,6.062,7.392,6.725,False,,7507900.0,-1.33
+"Hong Kong SAR, China",HKG,East Asia & Pacific,High income,False,2020,8.275,9.7,8.992,False,,7481000.0,-1.424999999999999
+"Hong Kong SAR, China",HKG,East Asia & Pacific,High income,False,2021,6.328,8.135,7.242,False,,7413100.0,-1.8069999999999995
+"Hong Kong SAR, China",HKG,East Asia & Pacific,High income,False,2022,6.479,6.917,6.701,False,,7346100.0,-0.4379999999999997
+"Hong Kong SAR, China",HKG,East Asia & Pacific,High income,False,2023,5.625,6.252,5.942,False,,7536100.0,-0.6269999999999998
+"Hong Kong SAR, China",HKG,East Asia & Pacific,High income,False,2024,5.062,6.257,5.668,False,,7524100.0,-1.1949999999999994
+Hungary,HUN,Europe & Central Asia,High income,False,2015,12.794,10.425,11.581,False,,9797755.0,2.3689999999999998
+Hungary,HUN,Europe & Central Asia,High income,False,2016,13.346,8.857,11.047,False,,9759755.0,4.489000000000001
+Hungary,HUN,Europe & Central Asia,High income,False,2017,14.327,7.906,11.039,False,,9726756.0,6.421
+Hungary,HUN,Europe & Central Asia,High income,False,2018,14.061,7.603,10.741,False,,9706964.0,6.458
+Hungary,HUN,Europe & Central Asia,High income,False,2019,13.231,8.928,11.015,False,,9694824.0,4.302999999999999
+Hungary,HUN,Europe & Central Asia,High income,False,2020,14.068,9.554,11.743,False,,9670419.0,4.513999999999999
+Hungary,HUN,Europe & Central Asia,High income,False,2021,13.18,8.197,10.615,False,,9630932.0,4.9830000000000005
+Hungary,HUN,Europe & Central Asia,High income,False,2022,11.375,8.385,9.841,False,,9605074.0,2.99
+Hungary,HUN,Europe & Central Asia,High income,False,2023,11.133,8.595,9.832,False,,9592186.0,2.5379999999999985
+Hungary,HUN,Europe & Central Asia,High income,False,2024,11.456,8.581,9.98,False,,9562065.0,2.875
+IDA blend,IDB,Aggregates,Aggregates,True,2016,43.9738287539319,17.0090990205211,30.6802159500821,False,,578463670.0,26.9647297334108
+IDA blend,IDB,Aggregates,Aggregates,True,2019,40.5157124846424,14.1827378022962,27.3104306780583,False,,614017319.0,26.332974682346197
+Iceland,ISL,Europe & Central Asia,High income,False,2015,3.186,6.257,4.751,False,,330815.0,-3.0709999999999997
+Iceland,ISL,Europe & Central Asia,High income,False,2016,3.653,4.87,4.286,False,,335439.0,-1.217
+Iceland,ISL,Europe & Central Asia,High income,False,2017,3.832,4.28,4.066,False,,343400.0,-0.4480000000000004
+Iceland,ISL,Europe & Central Asia,High income,False,2018,5.844,4.817,5.305,False,,352721.0,1.0270000000000001
+Iceland,ISL,Europe & Central Asia,High income,False,2019,3.684,6.68,5.237,False,,360563.0,-2.9959999999999996
+Iceland,ISL,Europe & Central Asia,High income,False,2020,6.222,7.066,6.655,False,,366463.0,-0.8439999999999994
+Iceland,ISL,Europe & Central Asia,High income,False,2021,5.604,8.251,6.973,False,,372520.0,-2.6469999999999994
+Iceland,ISL,Europe & Central Asia,High income,False,2022,4.246,7.771,6.08,False,,382003.0,-3.5249999999999995
+Iceland,ISL,Europe & Central Asia,High income,False,2023,3.501,7.952,5.843,False,,385663.0,-4.4510000000000005
+Iceland,ISL,Europe & Central Asia,High income,False,2024,3.606,4.307,3.975,False,,386506.0,-0.7010000000000005
+India,IND,South Asia,Lower middle income,False,2018,48.076,15.302,30.805,False,,1374659064.0,32.774
+India,IND,South Asia,Lower middle income,False,2019,47.568,16.032,31.195,False,,1389030312.0,31.535999999999998
+India,IND,South Asia,Lower middle income,False,2020,45.673,17.651,30.703,False,,1402617695.0,28.022000000000002
+India,IND,South Asia,Lower middle income,False,2021,43.53,13.722,28.006,False,,1414203896.0,29.808
+India,IND,South Asia,Lower middle income,False,2022,41.835,11.16,25.763,False,,1425423212.0,30.675
+India,IND,South Asia,Lower middle income,False,2023,38.127,10.231,23.494,False,,1438069596.0,27.896
+India,IND,South Asia,Lower middle income,False,2024,39.04,10.325,24.188,False,,1450935791.0,28.715
+Indonesia,IDN,East Asia & Pacific,Upper middle income,False,2015,29.412,16.629,22.919,False,,261799249.0,12.782999999999998
+Indonesia,IDN,East Asia & Pacific,Upper middle income,False,2016,29.103,16.082,22.479,False,,264627418.0,13.021
+Indonesia,IDN,East Asia & Pacific,Upper middle income,False,2017,28.03,15.271,21.449,False,,267346658.0,12.759
+Indonesia,IDN,East Asia & Pacific,Upper middle income,False,2018,27.859,15.8,21.738,False,,269951846.0,12.059000000000001
+Indonesia,IDN,East Asia & Pacific,Upper middle income,False,2019,26.116,15.084,20.547,False,,272489381.0,11.032
+Indonesia,IDN,East Asia & Pacific,Upper middle income,False,2020,26.807,16.89,21.8,False,,274814866.0,9.916999999999998
+Indonesia,IDN,East Asia & Pacific,Upper middle income,False,2021,26.096,18.889,22.455,False,,276758053.0,7.207000000000001
+Indonesia,IDN,East Asia & Pacific,Upper middle income,False,2022,27.189,17.675,22.336,False,,278830529.0,9.514
+Indonesia,IDN,East Asia & Pacific,Upper middle income,False,2023,26.456,16.965,21.569,False,,281190067.0,9.491
+"Iran, Islamic Rep.",IRN,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,False,2015,47.457,18.554,32.746,False,,82619362.0,28.903000000000002
+"Iran, Islamic Rep.",IRN,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,False,2016,46.133,19.38,32.382,False,,83812228.0,26.753000000000004
+"Iran, Islamic Rep.",IRN,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,False,2017,45.975,19.333,32.263,False,,85026754.0,26.642000000000003
+"Iran, Islamic Rep.",IRN,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,False,2018,45.678,19.062,32.09,False,,86117998.0,26.615999999999996
+"Iran, Islamic Rep.",IRN,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,False,2019,43.62,18.0,30.401,False,,87051648.0,25.619999999999997
+"Iran, Islamic Rep.",IRN,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,False,2020,41.492,18.258,29.404,False,,87723443.0,23.233999999999998
+"Iran, Islamic Rep.",IRN,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,False,2021,39.011,16.935,27.468,False,,88455488.0,22.076000000000004
+"Iran, Islamic Rep.",IRN,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,False,2022,37.752,17.189,26.94,False,,89524246.0,20.563000000000002
+"Iran, Islamic Rep.",IRN,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,False,2023,35.977,16.184,25.65,False,,90608707.0,19.792999999999996
+"Iran, Islamic Rep.",IRN,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,False,2024,34.071,15.416,24.322,False,,91567738.0,18.654999999999998
+Iraq,IRQ,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,False,2021,52.713,22.121,36.932,False,,43071211.0,30.592000000000002
+Ireland,IRL,Europe & Central Asia,High income,False,2015,12.914,15.616,14.293,False,,4701957.0,-2.702
+Ireland,IRL,Europe & Central Asia,High income,False,2016,11.672,13.551,12.629,False,,4762722.0,-1.8789999999999996
+Ireland,IRL,Europe & Central Asia,High income,False,2017,10.53,11.411,10.979,False,,4827445.0,-0.8810000000000002
+Ireland,IRL,Europe & Central Asia,High income,False,2018,9.954,10.265,10.113,False,,4898022.0,-0.31099999999999994
+Ireland,IRL,Europe & Central Asia,High income,False,2019,9.961,10.396,10.182,False,,4976456.0,-0.4350000000000005
+Ireland,IRL,Europe & Central Asia,High income,False,2020,11.405,12.778,12.103,False,,5039747.0,-1.373000000000001
+Ireland,IRL,Europe & Central Asia,High income,False,2021,6.283,8.163,7.24,False,,5110585.0,-1.88
+Ireland,IRL,Europe & Central Asia,High income,False,2022,7.773,5.16,6.441,False,,5212836.0,2.6129999999999995
+Ireland,IRL,Europe & Central Asia,High income,False,2023,4.918,5.209,5.067,False,,5311538.0,-0.2909999999999995
+Ireland,IRL,Europe & Central Asia,High income,False,2024,4.704,6.568,5.667,False,,5395790.0,-1.8639999999999999
+Israel,ISR,"Middle East, North Africa, Afghanistan & Pakistan",High income,False,2015,16.014,12.599,14.314,False,,8380100.0,3.414999999999999
+Israel,ISR,"Middle East, North Africa, Afghanistan & Pakistan",High income,False,2016,15.012,12.349,13.683,False,,8546000.0,2.6630000000000003
+Israel,ISR,"Middle East, North Africa, Afghanistan & Pakistan",High income,False,2017,15.011,12.139,13.575,False,,8713300.0,2.872
+Israel,ISR,"Middle East, North Africa, Afghanistan & Pakistan",High income,False,2018,14.23,12.601,13.418,False,,8882800.0,1.6289999999999996
+Israel,ISR,"Middle East, North Africa, Afghanistan & Pakistan",High income,False,2019,14.814,13.748,14.285,False,,9054000.0,1.0660000000000007
+Israel,ISR,"Middle East, North Africa, Afghanistan & Pakistan",High income,False,2020,16.299,15.823,16.064,False,,9215100.0,0.4759999999999991
+Israel,ISR,"Middle East, North Africa, Afghanistan & Pakistan",High income,False,2021,17.177,16.339,16.762,False,,9371400.0,0.838000000000001
+Israel,ISR,"Middle East, North Africa, Afghanistan & Pakistan",High income,False,2022,16.134,14.758,15.453,False,,9557500.0,1.3760000000000012
+Israel,ISR,"Middle East, North Africa, Afghanistan & Pakistan",High income,False,2023,15.663,14.192,14.935,False,,9849000.0,1.471
+Israel,ISR,"Middle East, North Africa, Afghanistan & Pakistan",High income,False,2024,15.692,14.828,15.266,False,,10002200.0,0.8640000000000008
+Italy,ITA,Europe & Central Asia,High income,False,2015,20.912,21.971,21.457,False,,60229605.0,-1.059000000000001
+Italy,ITA,Europe & Central Asia,High income,False,2016,19.693,20.238,19.974,False,,60115223.0,-0.5449999999999982
+Italy,ITA,Europe & Central Asia,High income,False,2017,19.919,20.463,20.2,False,,60002252.0,-0.5440000000000005
+Italy,ITA,Europe & Central Asia,High income,False,2018,19.412,19.078,19.239,False,,59877221.0,0.33399999999999963
+Italy,ITA,Europe & Central Asia,High income,False,2019,18.006,18.241,18.128,False,,59729081.0,-0.23499999999999943
+Italy,ITA,Europe & Central Asia,High income,False,2020,18.995,19.26,19.132,False,,59438851.0,-0.26500000000000057
+Italy,ITA,Europe & Central Asia,High income,False,2021,20.005,19.548,19.768,False,,59133173.0,0.45700000000000074
+Italy,ITA,Europe & Central Asia,High income,False,2022,15.402,16.283,15.858,False,,59013667.0,-0.881000000000002
+Italy,ITA,Europe & Central Asia,High income,False,2023,12.28,13.039,12.672,False,,58984216.0,-0.7590000000000003
+Italy,ITA,Europe & Central Asia,High income,False,2024,11.596,12.298,11.959,False,,58952704.0,-0.702
+Jamaica,JAM,Latin America & Caribbean,Upper middle income,False,2016,32.749,26.86,29.764,False,,2809915.0,5.889000000000003
+Jamaica,JAM,Latin America & Caribbean,Upper middle income,False,2017,31.306,24.546,27.877,False,,2815764.0,6.760000000000002
+Jamaica,JAM,Latin America & Caribbean,Upper middle income,False,2018,28.837,23.368,26.058,False,,2820097.0,5.469000000000001
+Jamaica,JAM,Latin America & Caribbean,Upper middle income,False,2019,24.932,20.917,22.908,False,,2823271.0,4.014999999999997
+Jamaica,JAM,Latin America & Caribbean,Upper middle income,False,2020,31.526,27.856,29.665,False,,2830739.0,3.669999999999998
+Jamaica,JAM,Latin America & Caribbean,Upper middle income,False,2021,27.91,24.225,26.052,False,,2837682.0,3.6849999999999987
+Jamaica,JAM,Latin America & Caribbean,Upper middle income,False,2022,22.643,20.958,21.79,False,,2839144.0,1.6850000000000023
+Jamaica,JAM,Latin America & Caribbean,Upper middle income,False,2023,20.282,19.13,19.696,False,,2839786.0,1.152000000000001
+Japan,JPN,East Asia & Pacific,High income,False,2015,4.77,2.6,3.66,False,,127141000.0,2.1699999999999995
+Japan,JPN,East Asia & Pacific,High income,False,2016,4.56,2.58,3.55,False,,127076000.0,1.9799999999999995
+Japan,JPN,East Asia & Pacific,High income,False,2017,4.43,2.42,3.32,False,,126972000.0,2.01
+Japan,JPN,East Asia & Pacific,High income,False,2018,3.56,2.24,2.97,False,,126811000.0,1.3199999999999998
+Japan,JPN,East Asia & Pacific,High income,False,2019,3.76,2.73,3.14,False,,126633000.0,1.0299999999999998
+Jordan,JOR,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,False,2017,48.256,28.796,38.059,False,,10234226.0,19.46
+Jordan,JOR,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,False,2018,43.831,30.164,36.519,False,,10462306.0,13.667000000000002
+Jordan,JOR,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,False,2019,43.776,29.317,36.001,False,,10671891.0,14.459000000000003
+Jordan,JOR,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,False,2020,41.077,30.597,35.385,False,,10865228.0,10.479999999999997
+Jordan,JOR,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,False,2021,38.286,28.333,32.849,False,,11066356.0,9.953000000000003
+Jordan,JOR,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,False,2022,36.055,27.486,31.495,False,,11256263.0,8.568999999999999
+Jordan,JOR,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,False,2023,34.544,26.285,30.233,False,,11439213.0,8.258999999999997
+Jordan,JOR,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,False,2024,33.066,25.952,29.39,False,,11552876.0,7.114000000000001
+Kazakhstan,KAZ,Europe & Central Asia,Upper middle income,False,2015,,,8.464,False,,18084169.0,
+Kazakhstan,KAZ,Europe & Central Asia,Upper middle income,False,2016,,,9.491,False,,18363600.0,
+Kenya,KEN,Sub-Saharan Africa,Lower middle income,False,2016,18.241,9.196,13.731,False,,48139687.0,9.045
+Kenya,KEN,Sub-Saharan Africa,Lower middle income,False,2019,24.288,14.972,19.667,False,,51202827.0,9.316
+Kenya,KEN,Sub-Saharan Africa,Lower middle income,False,2021,24.637,12.08,18.503,False,,53219166.0,12.557
+Kiribati,KIR,East Asia & Pacific,Lower middle income,False,2015,47.597,46.19,46.89,False,,116815.0,1.4070000000000036
+Kiribati,KIR,East Asia & Pacific,Lower middle income,False,2019,50.428,53.456,52.01,True,rate>50%; ,123921.0,-3.028000000000006
+Kiribati,KIR,East Asia & Pacific,Lower middle income,False,2020,55.847,51.583,53.669,True,rate>50%; ,126099.0,4.264000000000003
+Kiribati,KIR,East Asia & Pacific,Lower middle income,False,2023,39.536,31.493,35.412,False,,132530.0,8.043000000000003
+Kosovo,XKX,Europe & Central Asia,Upper middle income,False,2015,34.947,28.268,31.427,False,,1788274.0,6.679000000000002
+Kosovo,XKX,Europe & Central Asia,Upper middle income,False,2016,34.171,26.475,30.103,False,,1777568.0,7.695999999999998
+Kosovo,XKX,Europe & Central Asia,Upper middle income,False,2017,31.388,23.775,27.406,False,,1791019.0,7.613000000000003
+Kosovo,XKX,Europe & Central Asia,Upper middle income,False,2018,29.855,29.545,29.692,False,,1797086.0,0.3099999999999987
+Kosovo,XKX,Europe & Central Asia,Upper middle income,False,2019,34.249,31.139,32.612,False,,1788891.0,3.110000000000003
+Kosovo,XKX,Europe & Central Asia,Upper middle income,False,2020,33.153,33.778,33.478,False,,1790151.0,-0.625
+Kosovo,XKX,Europe & Central Asia,Upper middle income,False,2021,32.441,31.674,32.045,False,,1786079.0,0.767000000000003
+Kosovo,XKX,Europe & Central Asia,Upper middle income,False,2022,33.765,32.091,32.901,False,,1768096.0,1.6739999999999995
+Kosovo,XKX,Europe & Central Asia,Upper middle income,False,2023,33.852,32.685,33.257,False,,1682668.0,1.1669999999999945
+Kosovo,XKX,Europe & Central Asia,Upper middle income,False,2024,31.078,29.065,30.04,False,,1594353.0,2.012999999999998
+Kyrgyz Republic,KGZ,Europe & Central Asia,Lower middle income,False,2015,29.595,14.031,21.674,False,,6040036.0,15.563999999999998
+Kyrgyz Republic,KGZ,Europe & Central Asia,Lower middle income,False,2016,29.029,12.368,20.545,False,,6175338.0,16.661
+Kyrgyz Republic,KGZ,Europe & Central Asia,Lower middle income,False,2017,30.51,12.867,21.523,False,,6306696.0,17.643
+Kyrgyz Republic,KGZ,Europe & Central Asia,Lower middle income,False,2018,29.547,12.157,20.691,False,,6444079.0,17.39
+Kyrgyz Republic,KGZ,Europe & Central Asia,Lower middle income,False,2019,30.3,13.143,21.553,False,,6590211.0,17.157
+Kyrgyz Republic,KGZ,Europe & Central Asia,Lower middle income,False,2020,30.865,14.887,22.719,False,,6726596.0,15.977999999999998
+Kyrgyz Republic,KGZ,Europe & Central Asia,Lower middle income,False,2021,28.04,12.198,19.964,False,,6851224.0,15.841999999999999
+Kyrgyz Republic,KGZ,Europe & Central Asia,Lower middle income,False,2022,28.02,11.94,19.826,False,,6975220.0,16.08
+Kyrgyz Republic,KGZ,Europe & Central Asia,Lower middle income,False,2023,26.083,12.578,19.307,False,,7099750.0,13.504999999999999
+Lao PDR,LAO,East Asia & Pacific,Lower middle income,False,2015,7.142,6.396,6.781,False,,6801645.0,0.7460000000000004
+Lao PDR,LAO,East Asia & Pacific,Lower middle income,False,2017,27.876,23.605,25.8,False,,7018147.0,4.271000000000001
+Lao PDR,LAO,East Asia & Pacific,Lower middle income,False,2022,24.614,20.392,22.509,False,,7559007.0,4.222000000000001
+Latin America & Caribbean,LCN,Aggregates,Aggregates,True,2015,29.5756856897897,12.8897623838546,21.1779966910623,False,,618868462.0,16.6859233059351
+Latin America & Caribbean,LCN,Aggregates,Aggregates,True,2016,29.4743265301977,13.8561000092725,21.6402054569542,False,,624737786.0,15.6182265209252
+Latin America & Caribbean,LCN,Aggregates,Aggregates,True,2017,29.3248570223747,14.1786247765133,21.7145864486824,False,,630414986.0,15.1462322458614
+Latin America & Caribbean,LCN,Aggregates,Aggregates,True,2018,29.1467468093743,14.2929422015411,21.6901434783769,False,,635778081.0,14.8538046078332
+Latin America & Caribbean,LCN,Aggregates,Aggregates,True,2019,28.655272587675,14.4672169818892,21.5403878590861,False,,640962372.0,14.1880556057858
+Latin America & Caribbean,LCN,Aggregates,Aggregates,True,2020,29.1993842427509,19.4524663409105,24.2634816897224,False,,645498187.0,9.746917901840398
+Latin America & Caribbean,LCN,Aggregates,Aggregates,True,2021,27.9290854370822,15.249876759073,21.5512593328694,False,,649236092.0,12.6792086780092
+Latin America & Caribbean,LCN,Aggregates,Aggregates,True,2022,26.268991837503,13.9556758123947,20.1211662760691,False,,653108131.0,12.313316025108298
+Latin America & Caribbean,LCN,Aggregates,Aggregates,True,2023,25.2931466748322,12.999110419236,19.1404519121267,False,,657616519.0,12.2940362555962
+Latin America & Caribbean,LCN,Aggregates,Aggregates,True,2024,24.6905289932004,12.5933535730087,18.670429239613,False,,662185614.0,12.097175420191698
+Latin America & Caribbean (excluding high income),LAC,Aggregates,Aggregates,True,2015,29.9362880446875,12.7646919877273,21.3012479812766,False,,581649117.0,17.1715960569602
+Latin America & Caribbean (excluding high income),LAC,Aggregates,Aggregates,True,2016,29.8421919738295,13.842807093795,21.8246865734741,False,,587206002.0,15.9993848800345
+Latin America & Caribbean (excluding high income),LAC,Aggregates,Aggregates,True,2017,29.6558163789273,14.1685027849107,21.8780913331957,False,,592522502.0,15.487313594016602
+Latin America & Caribbean (excluding high income),LAC,Aggregates,Aggregates,True,2018,29.2534290777552,14.2880109328981,21.7449183755833,False,,597518751.0,14.9654181448571
+Latin America & Caribbean (excluding high income),LAC,Aggregates,Aggregates,True,2019,28.7874632169688,14.4546141990323,21.6043169145403,False,,602249777.0,14.3328490179365
+Latin America & Caribbean (excluding high income),LAC,Aggregates,Aggregates,True,2020,29.7138250712624,19.5661908621176,24.5770289028588,False,,606535582.0,10.147634209144798
+Latin America & Caribbean (excluding high income),LAC,Aggregates,Aggregates,True,2021,28.3692666341886,15.265588067332,21.7821759024889,False,,610122057.0,13.103678566856601
+Latin America & Caribbean (excluding high income),LAC,Aggregates,Aggregates,True,2022,26.7128699574531,13.9959611524013,20.3694992797102,False,,613861839.0,12.716908805051801
+Latin America & Caribbean (excluding high income),LAC,Aggregates,Aggregates,True,2023,25.6758613333451,12.9488233453978,19.3116034824517,False,,618190397.0,12.7270379879473
+Latin America & Caribbean (excluding high income),LAC,Aggregates,Aggregates,True,2024,25.1088292944235,12.5628112353752,18.8704366388519,False,,622564181.0,12.5460180590483
+Latin America & the Caribbean (IDA & IBRD countries),TLA,Aggregates,Aggregates,True,2015,29.6249173558365,12.8365916744948,21.1753265860763,False,,603091701.0,16.788325681341703
+Latin America & the Caribbean (IDA & IBRD countries),TLA,Aggregates,Aggregates,True,2016,29.4743265301977,13.8561000092725,21.6402054569542,False,,609017063.0,15.6182265209252
+Latin America & the Caribbean (IDA & IBRD countries),TLA,Aggregates,Aggregates,True,2017,29.3248570223747,14.1786247765133,21.7145864486824,False,,614776664.0,15.1462322458614
+Latin America & the Caribbean (IDA & IBRD countries),TLA,Aggregates,Aggregates,True,2018,29.1524741108083,14.2956086724039,21.6944393029084,False,,620274430.0,14.8568654384044
+Latin America & the Caribbean (IDA & IBRD countries),TLA,Aggregates,Aggregates,True,2019,28.655272587675,14.4672169818892,21.5403878590861,False,,625467307.0,14.1880556057858
+Latin America & the Caribbean (IDA & IBRD countries),TLA,Aggregates,Aggregates,True,2020,29.2572132387515,19.4464780220446,24.2888902642249,False,,630051021.0,9.810735216706899
+Latin America & the Caribbean (IDA & IBRD countries),TLA,Aggregates,Aggregates,True,2021,27.9290854370822,15.249876759073,21.5512593328694,False,,633862610.0,12.6792086780092
+Latin America & the Caribbean (IDA & IBRD countries),TLA,Aggregates,Aggregates,True,2022,26.268991837503,13.9556758123947,20.1211662760691,False,,637837815.0,12.313316025108298
+Latin America & the Caribbean (IDA & IBRD countries),TLA,Aggregates,Aggregates,True,2023,25.2931466748322,12.999110419236,19.1404519121267,False,,642397939.0,12.2940362555962
+Latin America & the Caribbean (IDA & IBRD countries),TLA,Aggregates,Aggregates,True,2024,24.6905289932004,12.5933535730087,18.670429239613,False,,647003746.0,12.097175420191698
+Latvia,LVA,Europe & Central Asia,High income,False,2015,11.727,9.366,10.518,False,,1977527.0,2.3610000000000007
+Latvia,LVA,Europe & Central Asia,High income,False,2016,9.711,12.629,11.205,False,,1959537.0,-2.9179999999999993
+Latvia,LVA,Europe & Central Asia,High income,False,2017,11.867,12.041,11.956,False,,1942248.0,-0.1739999999999995
+Latvia,LVA,Europe & Central Asia,High income,False,2018,7.092,8.665,7.897,False,,1927174.0,-1.5729999999999995
+Latvia,LVA,Europe & Central Asia,High income,False,2019,8.607,9.838,9.24,False,,1913822.0,-1.2309999999999999
+Latvia,LVA,Europe & Central Asia,High income,False,2020,8.543,8.552,8.547,False,,1900449.0,-0.009000000000000341
+Latvia,LVA,Europe & Central Asia,High income,False,2021,8.908,8.477,8.687,False,,1884490.0,0.43099999999999916
+Latvia,LVA,Europe & Central Asia,High income,False,2022,4.972,10.445,7.767,False,,1879383.0,-5.473
+Latvia,LVA,Europe & Central Asia,High income,False,2023,4.541,6.808,5.7,False,,1883710.0,-2.2669999999999995
+Latvia,LVA,Europe & Central Asia,High income,False,2024,9.129,10.622,9.89,False,,1866124.0,-1.4930000000000003
+Lebanon,LBN,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2019,28.889,17.91,23.518,False,,5794594.0,10.979
+Lesotho,LSO,Sub-Saharan Africa,Lower middle income,False,2019,42.138,28.201,35.152,False,,2209405.0,13.936999999999998
+Lesotho,LSO,Sub-Saharan Africa,Lower middle income,False,2024,43.388,32.691,37.98,False,,2337423.0,10.696999999999996
+Liberia,LBR,Sub-Saharan Africa,Low income,False,2016,16.834,8.92,13.233,False,,4755608.0,7.914
+Liberia,LBR,Sub-Saharan Africa,Low income,False,2017,40.852,38.842,39.937,False,,4848925.0,2.009999999999998
+Lithuania,LTU,Europe & Central Asia,High income,False,2015,9.316,9.082,9.196,False,,2911109.0,0.23399999999999999
+Lithuania,LTU,Europe & Central Asia,High income,False,2016,8.783,10.002,9.405,False,,2877325.0,-1.2190000000000012
+Lithuania,LTU,Europe & Central Asia,High income,False,2017,9.228,9.073,9.149,False,,2842639.0,0.15499999999999936
+Lithuania,LTU,Europe & Central Asia,High income,False,2018,7.61,8.447,8.039,False,,2819200.0,-0.8369999999999989
+Lithuania,LTU,Europe & Central Asia,High income,False,2019,7.529,9.714,8.649,False,,2811089.0,-2.1850000000000005
+Lithuania,LTU,Europe & Central Asia,High income,False,2020,9.193,12.246,10.76,False,,2810369.0,-3.053000000000001
+Lithuania,LTU,Europe & Central Asia,High income,False,2021,10.901,11.702,11.314,False,,2808380.0,-0.8010000000000002
+Lithuania,LTU,Europe & Central Asia,High income,False,2022,9.121,10.162,9.653,False,,2831639.0,-1.0410000000000004
+Lithuania,LTU,Europe & Central Asia,High income,False,2023,12.595,14.452,13.546,False,,2871585.0,-1.8569999999999993
+Lithuania,LTU,Europe & Central Asia,High income,False,2024,12.922,16.786,14.912,False,,2888278.0,-3.8640000000000008
+Luxembourg,LUX,Europe & Central Asia,High income,False,2015,5.421,6.181,5.808,False,,569604.0,-0.7599999999999998
+Luxembourg,LUX,Europe & Central Asia,High income,False,2016,6.837,5.623,6.218,False,,582014.0,1.2139999999999995
+Luxembourg,LUX,Europe & Central Asia,High income,False,2017,5.822,6.561,6.195,False,,596336.0,-0.7389999999999999
+Luxembourg,LUX,Europe & Central Asia,High income,False,2018,6.785,4.456,5.599,False,,607950.0,2.3289999999999997
+Luxembourg,LUX,Europe & Central Asia,High income,False,2019,4.453,5.085,4.775,False,,620001.0,-0.6319999999999997
+Luxembourg,LUX,Europe & Central Asia,High income,False,2020,5.153,8.207,6.712,False,,630419.0,-3.054000000000001
+Luxembourg,LUX,Europe & Central Asia,High income,False,2021,8.595,10.994,9.827,False,,640064.0,-2.398999999999999
+Luxembourg,LUX,Europe & Central Asia,High income,False,2022,9.67,10.252,9.969,False,,653103.0,-0.5820000000000007
+Luxembourg,LUX,Europe & Central Asia,High income,False,2023,10.513,5.967,8.184,False,,666430.0,4.546
+Luxembourg,LUX,Europe & Central Asia,High income,False,2024,9.64,10.79,10.231,False,,677012.0,-1.1499999999999986
+"Macao SAR, China",MAC,East Asia & Pacific,High income,False,2015,5.36,5.25,5.31,False,,642900.0,0.11000000000000032
+"Macao SAR, China",MAC,East Asia & Pacific,High income,False,2016,4.32,5.56,4.96,False,,652500.0,-1.2399999999999993
+Madagascar,MDG,Sub-Saharan Africa,Low income,False,2022,29.998,18.442,24.327,False,,30437261.0,11.556000000000001
+Malawi,MWI,Sub-Saharan Africa,Low income,False,2017,29.5,16.809,23.445,False,,18039715.0,12.690999999999999
+Malawi,MWI,Sub-Saharan Africa,Low income,False,2020,24.887,13.665,19.41,False,,19533888.0,11.222000000000001
+Malawi,MWI,Sub-Saharan Africa,Low income,False,2024,45.426,32.839,39.419,False,,21655286.0,12.587000000000003
+Malaysia,MYS,East Asia & Pacific,Upper middle income,False,2016,15.25,8.42,11.69,False,,31789685.0,6.83
+Malaysia,MYS,East Asia & Pacific,Upper middle income,False,2017,15.09,8.8,11.8,False,,32355644.0,6.289999999999999
+Malaysia,MYS,East Asia & Pacific,Upper middle income,False,2018,16.08,9.14,12.47,False,,32910967.0,6.939999999999998
+Malaysia,MYS,East Asia & Pacific,Upper middle income,False,2019,15.04,8.1,11.41,False,,33440596.0,6.9399999999999995
+Malaysia,MYS,East Asia & Pacific,Upper middle income,False,2020,14.75,12.6,13.63,False,,33889558.0,2.1500000000000004
+Malaysia,MYS,East Asia & Pacific,Upper middle income,False,2021,11.61,7.09,9.25,False,,34282399.0,4.52
+Malaysia,MYS,East Asia & Pacific,Upper middle income,False,2022,10.57,9.91,10.22,False,,34695493.0,0.6600000000000001
+Maldives,MDV,South Asia,Upper middle income,False,2016,26.081,22.457,24.338,False,,443308.0,3.6239999999999988
+Maldives,MDV,South Asia,Upper middle income,False,2019,28.506,24.072,26.27,False,,487731.0,4.434000000000001
+Mali,MLI,Sub-Saharan Africa,Low income,False,2015,33.833,14.896,24.945,False,,18593022.0,18.936999999999998
+Mali,MLI,Sub-Saharan Africa,Low income,False,2016,43.422,21.881,33.977,False,,19191289.0,21.540999999999997
+Mali,MLI,Sub-Saharan Africa,Low income,False,2017,38.179,17.217,28.556,False,,19813011.0,20.962000000000003
+Mali,MLI,Sub-Saharan Africa,Low income,False,2018,36.851,14.971,26.716,False,,20442030.0,21.88
+Mali,MLI,Sub-Saharan Africa,Low income,False,2019,44.891,17.555,31.804,False,,21068405.0,27.336
+Mali,MLI,Sub-Saharan Africa,Low income,False,2020,43.316,15.21,30.862,False,,21713836.0,28.106
+Mali,MLI,Sub-Saharan Africa,Low income,False,2022,43.194,17.122,31.519,False,,23072640.0,26.072000000000003
+Mali,MLI,Sub-Saharan Africa,Low income,False,2023,42.718,17.656,31.343,False,,23769127.0,25.062000000000005
+Mali,MLI,Sub-Saharan Africa,Low income,False,2024,44.415,13.813,30.122,False,,24478595.0,30.601999999999997
+Malta,MLT,"Middle East, North Africa, Afghanistan & Pakistan",High income,False,2015,11.871,9.298,10.538,False,,444220.0,2.5730000000000004
+Malta,MLT,"Middle East, North Africa, Afghanistan & Pakistan",High income,False,2016,10.802,6.855,8.758,False,,454505.0,3.946999999999999
+Malta,MLT,"Middle East, North Africa, Afghanistan & Pakistan",High income,False,2017,8.77,8.414,8.585,False,,467106.0,0.35599999999999987
+Malta,MLT,"Middle East, North Africa, Afghanistan & Pakistan",High income,False,2018,7.899,6.901,7.365,False,,483903.0,0.9980000000000002
+Malta,MLT,"Middle East, North Africa, Afghanistan & Pakistan",High income,False,2019,9.997,8.358,9.113,False,,503912.0,1.6389999999999993
+Malta,MLT,"Middle East, North Africa, Afghanistan & Pakistan",High income,False,2020,8.032,11.003,9.638,False,,515490.0,-2.971
+Malta,MLT,"Middle East, North Africa, Afghanistan & Pakistan",High income,False,2021,11.731,11.506,11.61,False,,518150.0,0.22499999999999964
+Malta,MLT,"Middle East, North Africa, Afghanistan & Pakistan",High income,False,2022,6.269,6.097,6.177,False,,531113.0,0.1719999999999997
+Malta,MLT,"Middle East, North Africa, Afghanistan & Pakistan",High income,False,2023,7.738,8.006,7.882,False,,552747.0,-0.2679999999999998
+Malta,MLT,"Middle East, North Africa, Afghanistan & Pakistan",High income,False,2024,8.098,7.625,7.845,False,,568847.0,0.47300000000000075
+Marshall Islands,MHL,East Asia & Pacific,Upper middle income,False,2019,46.483,39.394,42.941,False,,44007.0,7.088999999999999
+Marshall Islands,MHL,East Asia & Pacific,Upper middle income,False,2021,42.019,38.075,39.972,False,,41367.0,3.9439999999999955
+Mauritania,MRT,Sub-Saharan Africa,Lower middle income,False,2017,45.205,22.694,35.528,False,,4210600.0,22.511
+Mauritania,MRT,Sub-Saharan Africa,Lower middle income,False,2019,54.847,32.026,44.085,False,,4467708.0,22.820999999999998
+Mauritius,MUS,Sub-Saharan Africa,Upper middle income,False,2015,24.541,15.685,20.087,False,,1262879.0,8.856
+Mauritius,MUS,Sub-Saharan Africa,Upper middle income,False,2016,25.61,15.091,20.319,False,,1263747.0,10.519
+Mauritius,MUS,Sub-Saharan Africa,Upper middle income,False,2017,25.096,14.839,19.939,False,,1264887.0,10.257
+Mauritius,MUS,Sub-Saharan Africa,Upper middle income,False,2018,23.917,17.053,20.461,False,,1265577.0,6.864000000000001
+Mauritius,MUS,Sub-Saharan Africa,Upper middle income,False,2019,21.249,14.948,18.078,False,,1265985.0,6.300999999999998
+Mauritius,MUS,Sub-Saharan Africa,Upper middle income,False,2020,47.649,36.145,41.724,False,,1266014.0,11.503999999999998
+Mauritius,MUS,Sub-Saharan Africa,Upper middle income,False,2021,32.513,29.923,31.211,False,,1266334.0,2.59
+Mauritius,MUS,Sub-Saharan Africa,Upper middle income,False,2022,22.81,18.702,20.742,False,,1262523.0,4.107999999999997
+Mauritius,MUS,Sub-Saharan Africa,Upper middle income,False,2023,20.152,14.634,17.37,False,,1248647.0,5.518000000000001
+Mauritius,MUS,Sub-Saharan Africa,Upper middle income,False,2024,16.911,10.884,13.944,False,,1245779.0,6.027000000000001
+Mexico,MEX,Latin America & Caribbean,Upper middle income,False,2015,30.733,8.795,19.716,False,,121072306.0,21.938000000000002
+Mexico,MEX,Latin America & Caribbean,Upper middle income,False,2016,30.451,8.581,19.498,False,,122251351.0,21.87
+Mexico,MEX,Latin America & Caribbean,Upper middle income,False,2017,29.374,8.081,18.701,False,,123400057.0,21.293
+Mexico,MEX,Latin America & Caribbean,Upper middle income,False,2018,28.58,8.297,18.412,False,,124573711.0,20.282999999999998
+Mexico,MEX,Latin America & Caribbean,Upper middle income,False,2019,27.713,8.883,18.299,False,,125762982.0,18.830000000000002
+Mexico,MEX,Latin America & Caribbean,Upper middle income,False,2020,28.896,11.302,20.052,False,,126799054.0,17.594
+Mexico,MEX,Latin America & Caribbean,Upper middle income,False,2021,26.564,9.447,17.918,False,,127648148.0,17.117
+Mexico,MEX,Latin America & Caribbean,Upper middle income,False,2022,24.951,8.616,16.824,False,,128613117.0,16.335
+Mexico,MEX,Latin America & Caribbean,Upper middle income,False,2023,23.808,7.945,15.913,False,,129739759.0,15.863
+Mexico,MEX,Latin America & Caribbean,Upper middle income,False,2024,23.406,8.188,15.885,False,,130861007.0,15.217999999999998
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,Aggregates,Aggregates,True,2019,45.5852832202431,12.1003235807808,28.4827928441917,False,,742714463.0,33.484959639462296
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,Aggregates,Aggregates,True,2020,56.2179357810247,20.2537847720438,37.7315886996416,False,,756405281.0,35.9641510089809
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,Aggregates,Aggregates,True,2021,48.9576971313685,16.1095465957811,32.1641368778773,False,,767578451.0,32.84815053558739
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,Aggregates,Aggregates,True,2015,47.0041256890135,12.1681591832806,29.4487310200439,False,,631082594.0,34.8359665057329
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,Aggregates,Aggregates,True,2019,47.3741271708347,12.1713666924467,29.4276524528463,False,,675805691.0,35.202760478388
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,Aggregates,Aggregates,True,2020,58.573827355751,20.5971451663516,39.0910206371341,False,,687728758.0,37.9766821893994
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,Aggregates,Aggregates,True,2021,51.0198455517272,16.2518689702586,33.3210679450618,False,,699536053.0,34.7679765814686
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,Aggregates,Aggregates,True,2015,46.8789409811774,12.2930483128689,29.4531615391092,False,,635352686.0,34.5858926683085
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,Aggregates,Aggregates,True,2019,47.2482999103839,12.2767598777721,29.4240833354497,False,,680490997.0,34.9715400326118
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,Aggregates,Aggregates,True,2020,58.32152083964,20.6456410124715,38.999000678004,False,,692532027.0,37.6758798271685
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,Aggregates,Aggregates,True,2021,50.8477920280247,16.3118984998326,33.2712731037863,False,,704458802.0,34.5358935281921
+Moldova,MDA,Europe & Central Asia,Upper middle income,False,2015,12.787,18.488,15.768,False,,2835978.0,-5.700999999999999
+Moldova,MDA,Europe & Central Asia,Upper middle income,False,2016,12.49,19.674,16.272,False,,2803186.0,-7.183999999999999
+Moldova,MDA,Europe & Central Asia,Upper middle income,False,2017,15.31,18.356,16.922,False,,2755189.0,-3.046000000000001
+Moldova,MDA,Europe & Central Asia,Upper middle income,False,2018,13.913,21.387,17.83,False,,2707203.0,-7.474
+Moldova,MDA,Europe & Central Asia,Upper middle income,False,2019,15.992,18.884,17.479,False,,2664224.0,-2.8919999999999995
+Moldova,MDA,Europe & Central Asia,Upper middle income,False,2020,14.506,16.603,15.592,False,,2635130.0,-2.0970000000000013
+Moldova,MDA,Europe & Central Asia,Upper middle income,False,2021,13.288,13.8,13.55,False,,2595809.0,-0.5120000000000005
+Moldova,MDA,Europe & Central Asia,Upper middle income,False,2022,14.772,15.155,14.963,False,,2528654.0,-0.3829999999999991
+Moldova,MDA,Europe & Central Asia,Upper middle income,False,2023,12.092,14.556,13.308,False,,2457783.0,-2.4639999999999986
+Moldova,MDA,Europe & Central Asia,Upper middle income,False,2024,10.794,12.18,11.491,False,,2402306.0,-1.3859999999999992
+Mongolia,MNG,East Asia & Pacific,Upper middle income,False,2015,19.793,13.95,16.806,False,,3026864.0,5.843
+Mongolia,MNG,East Asia & Pacific,Upper middle income,False,2016,22.345,18.684,20.454,False,,3088856.0,3.660999999999998
+Mongolia,MNG,East Asia & Pacific,Upper middle income,False,2017,22.076,17.733,19.822,False,,3148917.0,4.343
+Mongolia,MNG,East Asia & Pacific,Upper middle income,False,2018,21.532,16.287,18.884,False,,3208189.0,5.245000000000001
+Mongolia,MNG,East Asia & Pacific,Upper middle income,False,2019,21.592,17.651,19.528,False,,3267673.0,3.940999999999999
+Mongolia,MNG,East Asia & Pacific,Upper middle income,False,2020,21.716,16.763,19.173,False,,3327204.0,4.952999999999999
+Mongolia,MNG,East Asia & Pacific,Upper middle income,False,2021,18.485,16.238,17.331,False,,3383741.0,2.247
+Mongolia,MNG,East Asia & Pacific,Upper middle income,False,2022,17.356,13.414,15.318,False,,3433748.0,3.942000000000002
+Mongolia,MNG,East Asia & Pacific,Upper middle income,False,2023,16.006,13.358,14.622,False,,3481145.0,2.6479999999999997
+Mongolia,MNG,East Asia & Pacific,Upper middle income,False,2024,11.827,8.043,9.903,False,,3524788.0,3.7840000000000007
+Montenegro,MNE,Europe & Central Asia,Upper middle income,False,2015,18.276,19.976,19.154,False,,624651.0,-1.6999999999999993
+Montenegro,MNE,Europe & Central Asia,Upper middle income,False,2016,18.028,18.745,18.398,False,,625353.0,-0.7170000000000023
+Montenegro,MNE,Europe & Central Asia,Upper middle income,False,2017,17.052,16.347,16.687,False,,625982.0,0.7049999999999983
+Montenegro,MNE,Europe & Central Asia,Upper middle income,False,2018,13.736,18.68,16.298,False,,626438.0,-4.943999999999999
+Montenegro,MNE,Europe & Central Asia,Upper middle income,False,2019,15.772,18.804,17.344,False,,626753.0,-3.0319999999999983
+Montenegro,MNE,Europe & Central Asia,Upper middle income,False,2020,20.649,21.507,21.094,False,,626590.0,-0.8580000000000005
+Montenegro,MNE,Europe & Central Asia,Upper middle income,False,2021,16.425,24.613,20.657,False,,625053.0,-8.187999999999999
+Montenegro,MNE,Europe & Central Asia,Upper middle income,False,2022,18.397,21.735,20.133,False,,623591.0,-3.338000000000001
+Montenegro,MNE,Europe & Central Asia,Upper middle income,False,2023,17.717,17.533,17.621,False,,623529.0,0.1839999999999975
+Montenegro,MNE,Europe & Central Asia,Upper middle income,False,2024,12.072,16.193,14.246,False,,623525.0,-4.121000000000002
+Mozambique,MOZ,Sub-Saharan Africa,Low income,False,2022,22.182,15.848,19.239,False,,32656246.0,6.333999999999998
+Myanmar,MMR,East Asia & Pacific,Lower middle income,False,2015,25.221,11.19,18.62,False,,51089056.0,14.031
+Myanmar,MMR,East Asia & Pacific,Lower middle income,False,2017,22.893,9.67,16.586,False,,51894938.0,13.223
+Myanmar,MMR,East Asia & Pacific,Lower middle income,False,2018,17.893,7.266,12.786,False,,52272247.0,10.627
+Myanmar,MMR,East Asia & Pacific,Lower middle income,False,2019,19.32,7.79,13.782,False,,52640713.0,11.530000000000001
+Myanmar,MMR,East Asia & Pacific,Lower middle income,False,2020,20.72,8.884,15.02,False,,53016522.0,11.835999999999999
+Namibia,NAM,Sub-Saharan Africa,Lower middle income,False,2016,38.747,28.032,33.545,False,,2439213.0,10.715
+Namibia,NAM,Sub-Saharan Africa,Lower middle income,False,2018,34.341,29.372,31.884,False,,2577327.0,4.969000000000001
+Namibia,NAM,Sub-Saharan Africa,Lower middle income,False,2023,32.605,30.634,31.61,False,,2963095.0,1.9709999999999965
+Nauru,NRU,East Asia & Pacific,High income,False,2021,48.884,33.366,40.986,False,,11709.0,15.518
+Nauru,NRU,East Asia & Pacific,High income,False,2024,50.098,50.712,50.41,True,rate>50%; ,11947.0,-0.6140000000000043
+Nepal,NPL,South Asia,Lower middle income,False,2015,,86.79,,,,,
+Nepal,NPL,South Asia,Lower middle income,False,2017,45.817,21.156,34.763,False,,28011258.0,24.661
+Netherlands,NLD,Europe & Central Asia,High income,False,2015,3.933,4.497,4.22,False,,16939923.0,-0.5640000000000001
+Netherlands,NLD,Europe & Central Asia,High income,False,2016,4.675,4.516,4.594,False,,17030314.0,0.1589999999999998
+Netherlands,NLD,Europe & Central Asia,High income,False,2017,3.8,4.554,4.182,False,,17131296.0,-0.7540000000000004
+Netherlands,NLD,Europe & Central Asia,High income,False,2018,3.884,4.165,4.027,False,,17231624.0,-0.28100000000000014
+Netherlands,NLD,Europe & Central Asia,High income,False,2019,4.107,4.401,4.256,False,,17344874.0,-0.2939999999999996
+Netherlands,NLD,Europe & Central Asia,High income,False,2020,4.113,5.213,4.673,False,,17441500.0,-1.0999999999999996
+Netherlands,NLD,Europe & Central Asia,High income,False,2021,2.705,3.439,3.079,False,,17533044.0,-0.734
+Netherlands,NLD,Europe & Central Asia,High income,False,2022,3.472,3.053,3.259,False,,17700982.0,0.41900000000000004
+Netherlands,NLD,Europe & Central Asia,High income,False,2023,3.923,3.517,3.717,False,,17877117.0,0.40600000000000014
+Netherlands,NLD,Europe & Central Asia,High income,False,2024,4.173,4.108,4.14,False,,17993485.0,0.06500000000000039
+New Caledonia,NCL,East Asia & Pacific,High income,False,2017,41.969,36.623,39.239,False,,283546.0,5.346000000000004
+New Caledonia,NCL,East Asia & Pacific,High income,False,2018,32.373,32.49,32.432,False,,283541.0,-0.11700000000000443
+New Caledonia,NCL,East Asia & Pacific,High income,False,2019,28.875,26.982,27.912,False,,283606.0,1.8930000000000007
+New Caledonia,NCL,East Asia & Pacific,High income,False,2020,32.531,33.494,33.022,False,,284176.0,-0.963000000000001
+New Caledonia,NCL,East Asia & Pacific,High income,False,2022,24.385,22.878,23.618,False,,287123.0,1.5070000000000014
+New Caledonia,NCL,East Asia & Pacific,High income,False,2023,25.793,23.727,24.742,False,,289870.0,2.065999999999999
+New Zealand,NZL,East Asia & Pacific,High income,False,2015,13.54,9.67,11.54,False,,4609400.0,3.869999999999999
+New Zealand,NZL,East Asia & Pacific,High income,False,2016,13.44,11.02,12.18,False,,4714100.0,2.42
+New Zealand,NZL,East Asia & Pacific,High income,False,2017,13.41,10.52,11.92,False,,4813600.0,2.8900000000000006
+New Zealand,NZL,East Asia & Pacific,High income,False,2018,12.75,11.39,12.04,False,,4900600.0,1.3599999999999994
+New Zealand,NZL,East Asia & Pacific,High income,False,2019,12.45,10.84,11.62,False,,4970300.0,1.6099999999999994
+New Zealand,NZL,East Asia & Pacific,High income,False,2020,13.88,12.06,12.94,False,,5072400.0,1.8200000000000003
+New Zealand,NZL,East Asia & Pacific,High income,False,2021,12.68,11.15,11.89,False,,5084600.0,1.5299999999999994
+New Zealand,NZL,East Asia & Pacific,High income,False,2022,11.95,11.21,11.57,False,,5081700.0,0.7399999999999984
+New Zealand,NZL,East Asia & Pacific,High income,False,2023,12.4,11.02,11.69,False,,5200000.0,1.3800000000000008
+New Zealand,NZL,East Asia & Pacific,High income,False,2024,13.16,12.41,12.78,False,,5290000.0,0.75
+Niger,NER,Sub-Saharan Africa,Low income,False,2017,77.205,56.938,68.658,True,rate>50%; ,21435446.0,20.266999999999996
+Niger,NER,Sub-Saharan Africa,Low income,False,2019,35.296,11.078,24.261,False,,22947757.0,24.218
+Niger,NER,Sub-Saharan Africa,Low income,False,2022,22.036,8.749,15.657,False,,25311973.0,13.287
+Nigeria,NGA,Sub-Saharan Africa,Lower middle income,False,2016,31.977,23.162,27.063,False,,195443700.0,8.815000000000001
+Nigeria,NGA,Sub-Saharan Africa,Lower middle income,False,2019,32.984,21.184,27.097,False,,209485641.0,11.8
+Nigeria,NGA,Sub-Saharan Africa,Lower middle income,False,2022,18.922,8.82,13.86,False,,223150896.0,10.102
+Nigeria,NGA,Sub-Saharan Africa,Lower middle income,False,2023,14.973,8.52,11.723,False,,227882945.0,6.453000000000001
+Nigeria,NGA,Sub-Saharan Africa,Lower middle income,False,2024,13.442,10.519,11.909,False,,232679478.0,2.923
+North America,NAC,Aggregates,Aggregates,True,2015,13.2722181958933,11.7793761314655,12.5222375324238,False,,357583083.0,1.4928420644277995
+North America,NAC,Aggregates,Aggregates,True,2016,12.7427832195896,11.4574210800886,12.0974569697615,False,,360527592.0,1.2853621395009984
+North America,NAC,Aggregates,Aggregates,True,2017,11.7381266845972,10.4164661758881,11.0733178475889,False,,363217262.0,1.3216605087090993
+North America,NAC,Aggregates,Aggregates,True,2018,11.5479452974444,10.540224622228,11.0420599091655,False,,365666028.0,1.007720675216401
+North America,NAC,Aggregates,Aggregates,True,2019,10.9576550456944,10.1702040951252,10.5636763570693,False,,367908829.0,0.7874509505692
+North America,NAC,Aggregates,Aggregates,True,2020,14.4341016770058,14.1091597656781,14.2736589958243,False,,369671124.0,0.32494191132770034
+North America,NAC,Aggregates,Aggregates,True,2021,12.5000503303322,12.0147266673578,12.2600722460611,False,,370404678.0,0.4853236629744
+North America,NAC,Aggregates,Aggregates,True,2022,11.580676849207,10.9630142774879,11.2752037776375,False,,373011185.0,0.6176625717190998
+North America,NAC,Aggregates,Aggregates,True,2023,11.3343322604091,11.1389863545848,11.2384194897636,False,,376868838.0,0.19534590582430056
+North America,NAC,Aggregates,Aggregates,True,2024,11.9776140038498,11.4749295312414,11.7290888927634,False,,381330762.0,0.502684472608399
+North Macedonia,MKD,Europe & Central Asia,Upper middle income,False,2015,25.01,24.809,24.907,False,,1912430.0,0.2010000000000005
+North Macedonia,MKD,Europe & Central Asia,Upper middle income,False,2016,25.471,24.18,24.807,False,,1906313.0,1.2910000000000004
+North Macedonia,MKD,Europe & Central Asia,Upper middle income,False,2017,26.62,24.142,25.344,False,,1898657.0,2.4780000000000015
+North Macedonia,MKD,Europe & Central Asia,Upper middle income,False,2018,25.504,23.548,24.496,False,,1889051.0,1.956000000000003
+North Macedonia,MKD,Europe & Central Asia,Upper middle income,False,2019,19.72,17.683,18.669,False,,1876262.0,2.036999999999999
+North Macedonia,MKD,Europe & Central Asia,Upper middle income,False,2020,19.959,19.736,19.844,False,,1856124.0,0.22299999999999898
+North Macedonia,MKD,Europe & Central Asia,Upper middle income,False,2021,17.829,18.764,18.311,False,,1837114.0,-0.9349999999999987
+North Macedonia,MKD,Europe & Central Asia,Upper middle income,False,2022,18.742,18.128,18.427,False,,1831712.0,0.6140000000000008
+North Macedonia,MKD,Europe & Central Asia,Upper middle income,False,2023,19.596,18.689,19.131,False,,1827816.0,0.907
+North Macedonia,MKD,Europe & Central Asia,Upper middle income,False,2024,17.434,19.451,18.47,False,,1824359.0,-2.0169999999999995
+Norway,NOR,Europe & Central Asia,High income,False,2015,5.529,6.908,6.239,False,,5188607.0,-1.3790000000000004
+Norway,NOR,Europe & Central Asia,High income,False,2016,6.164,6.691,6.434,False,,5234519.0,-0.5270000000000001
+Norway,NOR,Europe & Central Asia,High income,False,2017,5.662,6.135,5.905,False,,5276968.0,-0.47299999999999986
+Norway,NOR,Europe & Central Asia,High income,False,2018,4.936,6.16,5.566,False,,5311916.0,-1.2240000000000002
+Norway,NOR,Europe & Central Asia,High income,False,2019,5.187,5.686,5.443,False,,5347896.0,-0.49899999999999967
+Norway,NOR,Europe & Central Asia,High income,False,2020,5.142,7.105,6.152,False,,5379475.0,-1.963
+Norway,NOR,Europe & Central Asia,High income,False,2021,5.95,7.398,6.692,False,,5408320.0,-1.4479999999999995
+Norway,NOR,Europe & Central Asia,High income,False,2022,5.556,6.862,6.225,False,,5457127.0,-1.306
+Norway,NOR,Europe & Central Asia,High income,False,2023,5.507,5.918,5.717,False,,5519601.0,-0.4110000000000005
+Norway,NOR,Europe & Central Asia,High income,False,2024,5.251,6.359,5.818,False,,5572279.0,-1.1079999999999997
+OECD members,OED,Aggregates,Aggregates,True,2015,17.2683350095974,11.1114717635843,14.136776902823,False,,1331674197.0,6.156863246013101
+OECD members,OED,Aggregates,Aggregates,True,2016,16.8615741634915,10.8629104605629,13.8058399807075,False,,1340141055.0,5.998663702928601
+OECD members,OED,Aggregates,Aggregates,True,2017,16.3515332296182,10.3877835806273,13.302326704289,False,,1348125258.0,5.963749648990902
+OECD members,OED,Aggregates,Aggregates,True,2018,16.0012497646149,10.3080649986942,13.1001699184573,False,,1356197538.0,5.6931847659207016
+OECD members,OED,Aggregates,Aggregates,True,2019,15.6303121408932,10.5459150936091,13.0323340498815,False,,1364143219.0,5.084397047284099
+OECD members,OED,Aggregates,Aggregates,True,2020,17.464738394911,13.4342939542647,15.400665638378,False,,1369306579.0,4.030444440646299
+OECD members,OED,Aggregates,Aggregates,True,2021,16.9644579679917,12.243018207795,14.5501254887106,False,,1371780402.0,4.721439760196699
+OECD members,OED,Aggregates,Aggregates,True,2022,15.8931820368639,11.2003314640792,13.5060471059364,False,,1378591781.0,4.6928505727847
+OECD members,OED,Aggregates,Aggregates,True,2023,15.2064375112727,11.1036965166099,13.1174875203598,False,,1387846131.0,4.102740994662799
+OECD members,OED,Aggregates,Aggregates,True,2024,15.3183733529143,11.4073092067832,13.335564782825,False,,1396826761.0,3.9110641461310998
+Oman,OMN,"Middle East, North Africa, Afghanistan & Pakistan",High income,False,2022,32.11,20.76,25.5,False,,4730226.0,11.349999999999998
+Other small states,OSS,Aggregates,Aggregates,True,2016,24.2569964646969,17.3618603046438,20.7586016173181,False,,11851918.0,6.895136160053102
+Other small states,OSS,Aggregates,Aggregates,True,2021,24.2061643129204,21.5010455521044,22.8443327727539,False,,12541889.0,2.7051187608159992
+Pakistan,PAK,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2015,53.626,7.407,30.41,False,,217290883.0,46.218999999999994
+Pakistan,PAK,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2016,61.144,13.888,38.02,False,,220138869.0,47.256
+Pakistan,PAK,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2018,54.943,7.545,30.958,False,,226928892.0,47.397999999999996
+Pakistan,PAK,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2019,52.545,7.6,29.708,False,,230800899.0,44.945
+Pakistan,PAK,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2020,66.807,20.052,42.625,False,,235001746.0,46.755
+Pakistan,PAK,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2021,56.417,13.59,34.564,False,,239477801.0,42.827
+Palau,PLW,East Asia & Pacific,High income,False,2020,19.222,16.962,18.041,False,,17792.0,2.2600000000000016
+Palau,PLW,East Asia & Pacific,High income,False,2023,10.042,12.252,11.273,False,,17727.0,-2.210000000000001
+Panama,PAN,Latin America & Caribbean,High income,False,2015,27.153,9.959,18.449,False,,3960035.0,17.194
+Panama,PAN,Latin America & Caribbean,High income,False,2016,24.058,10.299,17.09,False,,4029086.0,13.759
+Panama,PAN,Latin America & Caribbean,High income,False,2017,23.914,10.63,17.198,False,,4098707.0,13.284
+Panama,PAN,Latin America & Caribbean,High income,False,2018,23.083,9.905,16.381,False,,4167860.0,13.177999999999999
+Panama,PAN,Latin America & Caribbean,High income,False,2019,22.792,10.952,16.683,False,,4234700.0,11.840000000000002
+Panama,PAN,Latin America & Caribbean,High income,False,2020,22.157,15.182,18.735,False,,4293261.0,6.975
+Panama,PAN,Latin America & Caribbean,High income,False,2021,22.962,15.715,19.298,False,,4345405.0,7.247
+Panama,PAN,Latin America & Caribbean,High income,False,2022,22.186,13.229,17.564,False,,4400773.0,8.957
+Panama,PAN,Latin America & Caribbean,High income,False,2023,21.442,9.169,15.139,False,,4458759.0,12.273
+Panama,PAN,Latin America & Caribbean,High income,False,2024,19.26,10.276,14.704,False,,4515577.0,8.984000000000002
+Papua New Guinea,PNG,East Asia & Pacific,Lower middle income,False,2022,31.166,24.385,27.69,False,,10203169.0,6.780999999999999
+Paraguay,PRY,Latin America & Caribbean,Upper middle income,False,2015,24.204,10.8,17.45,False,,6159103.0,13.404
+Paraguay,PRY,Latin America & Caribbean,Upper middle income,False,2016,27.496,10.011,18.568,False,,6249126.0,17.485
+Paraguay,PRY,Latin America & Caribbean,Upper middle income,False,2017,27.637,10.328,18.586,False,,6338660.0,17.309
+Peru,PER,Latin America & Caribbean,Upper middle income,False,2015,21.629,15.662,18.586,False,,30457600.0,5.9670000000000005
+Peru,PER,Latin America & Caribbean,Upper middle income,False,2016,22.429,16.085,19.196,False,,30866494.0,6.343999999999998
+Peru,PER,Latin America & Caribbean,Upper middle income,False,2017,20.52,14.266,17.353,False,,31324637.0,6.254
+Peru,PER,Latin America & Caribbean,Upper middle income,False,2018,21.115,14.459,17.749,False,,31897584.0,6.655999999999999
+Peru,PER,Latin America & Caribbean,Upper middle income,False,2019,20.237,13.626,16.873,False,,32449303.0,6.610999999999999
+Peru,PER,Latin America & Caribbean,Upper middle income,False,2020,29.44,22.052,25.676,False,,32838579.0,7.388000000000002
+Peru,PER,Latin America & Caribbean,Upper middle income,False,2021,26.004,19.507,22.695,False,,33155882.0,6.497
+Peru,PER,Latin America & Caribbean,Upper middle income,False,2022,25.767,19.882,22.779,False,,33475438.0,5.884999999999998
+Philippines,PHL,East Asia & Pacific,Upper middle income,False,2015,29.446,17.704,23.481,False,,105312992.0,11.742
+Philippines,PHL,East Asia & Pacific,Upper middle income,False,2016,29.896,16.058,22.808,False,,106735719.0,13.838000000000001
+Philippines,PHL,East Asia & Pacific,Upper middle income,False,2017,29.15,15.79,22.294,False,,108119693.0,13.36
+Philippines,PHL,East Asia & Pacific,Upper middle income,False,2018,26.317,14.758,20.376,False,,109465287.0,11.559000000000001
+Philippines,PHL,East Asia & Pacific,Upper middle income,False,2019,24.798,14.193,19.338,False,,110804683.0,10.604999999999999
+Philippines,PHL,East Asia & Pacific,Upper middle income,False,2020,25.296,17.682,21.406,False,,112081264.0,7.614000000000001
+Philippines,PHL,East Asia & Pacific,Upper middle income,False,2021,21.049,14.541,17.721,False,,113100950.0,6.507999999999999
+Philippines,PHL,East Asia & Pacific,Upper middle income,False,2022,15.65,10.396,12.96,False,,113964338.0,5.254
+Philippines,PHL,East Asia & Pacific,Upper middle income,False,2023,3.891,2.135,2.991,False,,114891199.0,1.7560000000000002
+Philippines,PHL,East Asia & Pacific,Upper middle income,False,2024,20.23,12.88,16.459,False,,115843670.0,7.35
+Poland,POL,Europe & Central Asia,High income,False,2015,11.609,12.059,11.841,False,,37986412.0,-0.4499999999999993
+Poland,POL,Europe & Central Asia,High income,False,2016,12.103,11.012,11.544,False,,37970087.0,1.0909999999999993
+Poland,POL,Europe & Central Asia,High income,False,2017,11.793,9.438,10.585,False,,37974826.0,2.3549999999999986
+Poland,POL,Europe & Central Asia,High income,False,2018,11.475,8.55,9.974,False,,37974750.0,2.924999999999999
+Poland,POL,Europe & Central Asia,High income,False,2019,10.835,8.376,9.573,False,,37965475.0,2.4590000000000014
+Poland,POL,Europe & Central Asia,High income,False,2020,11.039,9.283,10.136,False,,37515748.0,1.7560000000000002
+Poland,POL,Europe & Central Asia,High income,False,2021,13.387,11.555,12.445,False,,36981559.0,1.8320000000000007
+Poland,POL,Europe & Central Asia,High income,False,2022,11.235,9.805,10.5,False,,36821749.0,1.4299999999999997
+Poland,POL,Europe & Central Asia,High income,False,2023,10.364,10.115,10.236,False,,36687353.0,0.24900000000000055
+Poland,POL,Europe & Central Asia,High income,False,2024,10.422,10.658,10.543,False,,36559233.0,-0.23599999999999888
+Portugal,PRT,Europe & Central Asia,High income,False,2015,12.014,10.334,11.161,False,,10358076.0,1.6799999999999997
+Portugal,PRT,Europe & Central Asia,High income,False,2016,10.226,10.678,10.456,False,,10325452.0,-0.45199999999999996
+Portugal,PRT,Europe & Central Asia,High income,False,2017,9.539,9.12,9.325,False,,10300300.0,0.4190000000000005
+Portugal,PRT,Europe & Central Asia,High income,False,2018,8.27,8.367,8.32,False,,10283822.0,-0.09700000000000131
+Portugal,PRT,Europe & Central Asia,High income,False,2019,8.551,7.405,7.966,False,,10286263.0,1.146
+Portugal,PRT,Europe & Central Asia,High income,False,2020,8.724,9.508,9.125,False,,10297081.0,-0.7839999999999989
+Portugal,PRT,Europe & Central Asia,High income,False,2021,7.537,8.556,8.057,False,,10361831.0,-1.0189999999999992
+Portugal,PRT,Europe & Central Asia,High income,False,2022,7.88,7.672,7.774,False,,10434332.0,0.20800000000000018
+Portugal,PRT,Europe & Central Asia,High income,False,2023,8.176,8.872,8.531,False,,10578174.0,-0.6959999999999997
+Portugal,PRT,Europe & Central Asia,High income,False,2024,7.481,8.03,7.761,False,,10694681.0,-0.5489999999999995
+Post-demographic dividend,PST,Aggregates,Aggregates,True,2015,12.1362045607696,11.0656455824764,11.5940447725765,False,,1097889139.0,1.0705589782932012
+Post-demographic dividend,PST,Aggregates,Aggregates,True,2016,11.709261219806,10.713061238845,11.2040267340889,False,,1102965925.0,0.9961999809610003
+Post-demographic dividend,PST,Aggregates,Aggregates,True,2017,10.9436073448478,10.0637503159094,10.4893824643545,False,,1107159559.0,0.8798570289383996
+Post-demographic dividend,PST,Aggregates,Aggregates,True,2018,10.3700429654421,9.71595471497113,10.0479012208701,False,,1111104033.0,0.65408825047097
+Post-demographic dividend,PST,Aggregates,Aggregates,True,2019,9.91352260824919,9.54656833745059,9.71973849450989,False,,1114895817.0,0.3669542707985993
+Post-demographic dividend,PST,Aggregates,Aggregates,True,2020,12.5747947253095,12.77850707342,12.6833643324389,False,,1117003860.0,-0.20371234811049987
+Post-demographic dividend,PST,Aggregates,Aggregates,True,2021,11.2480913176235,11.5056601996807,11.384862090737,False,,1116578102.0,-0.25756888205719974
+Post-demographic dividend,PST,Aggregates,Aggregates,True,2022,10.5119888745448,10.5034009641567,10.5126293670249,False,,1117420833.0,0.008587910388099473
+Post-demographic dividend,PST,Aggregates,Aggregates,True,2023,10.3281856580379,10.6447414624652,10.4928007971701,False,,1121263972.0,-0.3165558044273009
+Post-demographic dividend,PST,Aggregates,Aggregates,True,2024,11.181301095229,11.4664620657583,11.3314859553873,False,,1128299339.0,-0.2851609705293008
+Puerto Rico (US),PRI,Latin America & Caribbean,High income,False,2015,20.335,22.982,21.682,False,,3535167.0,-2.6469999999999985
+Puerto Rico (US),PRI,Latin America & Caribbean,High income,False,2020,18.22,20.708,19.487,False,,3281591.0,-2.4879999999999995
+Romania,ROU,Europe & Central Asia,High income,False,2015,21.387,14.983,18.084,False,,19815616.0,6.404
+Romania,ROU,Europe & Central Asia,High income,False,2016,20.844,14.106,17.382,False,,19702267.0,6.738000000000001
+Romania,ROU,Europe & Central Asia,High income,False,2017,18.412,12.061,15.154,False,,19588715.0,6.350999999999999
+Romania,ROU,Europe & Central Asia,High income,False,2018,17.842,11.35,14.517,False,,19473970.0,6.491999999999999
+Romania,ROU,Europe & Central Asia,High income,False,2019,17.938,11.52,14.657,False,,19371648.0,6.417999999999999
+Romania,ROU,Europe & Central Asia,High income,False,2020,18.105,11.574,14.754,False,,19265250.0,6.531000000000001
+Romania,ROU,Europe & Central Asia,High income,False,2021,21.48,14.736,18.015,False,,19122059.0,6.744
+Romania,ROU,Europe & Central Asia,High income,False,2022,20.922,14.294,17.518,False,,19048502.0,6.628
+Romania,ROU,Europe & Central Asia,High income,False,2023,19.606,13.623,16.541,False,,19061062.0,5.983000000000002
+Romania,ROU,Europe & Central Asia,High income,False,2024,20.737,13.529,17.037,False,,19051804.0,7.207999999999998
+Russian Federation,RUS,Europe & Central Asia,High income,False,2015,14.87,9.88,12.32,False,,144640716.0,4.989999999999998
+Russian Federation,RUS,Europe & Central Asia,High income,False,2016,14.93,10.58,12.71,False,,145015460.0,4.35
+Russian Federation,RUS,Europe & Central Asia,High income,False,2022,11.165,9.029,10.076,False,,144236933.0,2.1359999999999992
+Russian Federation,RUS,Europe & Central Asia,High income,False,2023,9.906,7.571,8.701,False,,143826130.0,2.335000000000001
+Russian Federation,RUS,Europe & Central Asia,High income,False,2024,9.846,7.088,8.424,False,,143669648.0,2.758
+Rwanda,RWA,Sub-Saharan Africa,Low income,False,2017,29.977,20.903,25.594,False,,12202060.0,9.074000000000002
+Rwanda,RWA,Sub-Saharan Africa,Low income,False,2018,30.738,21.487,26.304,False,,12487996.0,9.251000000000001
+Rwanda,RWA,Sub-Saharan Africa,Low income,False,2019,32.761,24.114,28.55,False,,12776103.0,8.647000000000002
+Rwanda,RWA,Sub-Saharan Africa,Low income,False,2020,29.504,22.685,26.139,False,,13065837.0,6.819000000000003
+Rwanda,RWA,Sub-Saharan Africa,Low income,False,2021,30.771,27.256,29.042,False,,13355260.0,3.5150000000000006
+Rwanda,RWA,Sub-Saharan Africa,Low income,False,2022,29.893,27.261,28.584,False,,13651030.0,2.6320000000000014
+Rwanda,RWA,Sub-Saharan Africa,Low income,False,2023,31.27,24.498,27.923,False,,13954471.0,6.7719999999999985
+Rwanda,RWA,Sub-Saharan Africa,Low income,False,2024,29.832,21.757,25.862,False,,14256567.0,8.075
+Samoa,WSM,East Asia & Pacific,Upper middle income,False,2017,35.574,22.383,28.737,False,,205415.0,13.190999999999999
+Samoa,WSM,East Asia & Pacific,Upper middle income,False,2018,35.389,20.239,27.55,False,,207582.0,15.150000000000002
+Samoa,WSM,East Asia & Pacific,Upper middle income,False,2022,32.725,27.611,30.09,False,,215261.0,5.114000000000001
+Sao Tome and Principe,STP,Sub-Saharan Africa,Lower middle income,False,2017,51.063,39.828,45.497,False,,206970.0,11.235
+Saudi Arabia,SAU,"Middle East, North Africa, Afghanistan & Pakistan",High income,False,2019,23.308,8.553,15.6,False,,30063799.0,14.754999999999999
+Saudi Arabia,SAU,"Middle East, North Africa, Afghanistan & Pakistan",High income,False,2020,26.618,14.547,20.323,False,,31552510.0,12.070999999999998
+Saudi Arabia,SAU,"Middle East, North Africa, Afghanistan & Pakistan",High income,False,2021,23.862,14.973,19.22,False,,30784383.0,8.888999999999998
+Saudi Arabia,SAU,"Middle East, North Africa, Afghanistan & Pakistan",High income,False,2022,23.611,13.504,18.369,False,,32175224.0,10.107000000000001
+Saudi Arabia,SAU,"Middle East, North Africa, Afghanistan & Pakistan",High income,False,2023,21.548,13.28,16.986,False,,33702731.0,8.267999999999999
+Saudi Arabia,SAU,"Middle East, North Africa, Afghanistan & Pakistan",High income,False,2024,20.954,12.552,16.163,False,,35300280.0,8.402000000000001
+Senegal,SEN,Sub-Saharan Africa,Lower middle income,False,2015,42.77,28.761,36.263,False,,14593331.0,14.009000000000004
+Senegal,SEN,Sub-Saharan Africa,Lower middle income,False,2016,39.261,18.935,29.519,False,,15034521.0,20.326000000000004
+Senegal,SEN,Sub-Saharan Africa,Lower middle income,False,2017,43.573,26.204,35.519,False,,15475002.0,17.369
+Senegal,SEN,Sub-Saharan Africa,Lower middle income,False,2019,44.222,21.613,32.712,False,,16352922.0,22.609
+Senegal,SEN,Sub-Saharan Africa,Lower middle income,False,2022,43.03,25.111,33.88,False,,17651103.0,17.919
+Senegal,SEN,Sub-Saharan Africa,Lower middle income,False,2023,40.186,21.332,30.565,False,,18077573.0,18.854
+Senegal,SEN,Sub-Saharan Africa,Lower middle income,False,2024,43.655,26.637,35.174,False,,18501984.0,17.018
+Serbia,SRB,Europe & Central Asia,Upper middle income,False,2015,20.065,20.645,20.363,False,,7095383.0,-0.5799999999999983
+Serbia,SRB,Europe & Central Asia,Upper middle income,False,2016,18.674,17.511,18.076,False,,7058322.0,1.1630000000000003
+Serbia,SRB,Europe & Central Asia,Upper middle income,False,2017,17.659,17.511,17.582,False,,7020858.0,0.1479999999999997
+Serbia,SRB,Europe & Central Asia,Upper middle income,False,2018,17.51,16.48,16.98,False,,6982604.0,1.0300000000000011
+Serbia,SRB,Europe & Central Asia,Upper middle income,False,2019,16.186,15.17,15.663,False,,6945235.0,1.016
+Serbia,SRB,Europe & Central Asia,Upper middle income,False,2020,15.093,17.198,16.177,False,,6899126.0,-2.1050000000000004
+Serbia,SRB,Europe & Central Asia,Upper middle income,False,2021,16.801,16.631,16.714,False,,6834326.0,0.16999999999999815
+Serbia,SRB,Europe & Central Asia,Upper middle income,False,2022,13.178,13.281,13.231,False,,6664449.0,-0.10299999999999976
+Serbia,SRB,Europe & Central Asia,Upper middle income,False,2023,12.157,12.626,12.397,False,,6623183.0,-0.4689999999999994
+Serbia,SRB,Europe & Central Asia,Upper middle income,False,2024,12.493,12.697,12.598,False,,6586476.0,-0.20399999999999885
+Seychelles,SYC,Sub-Saharan Africa,High income,False,2019,22.358,21.282,21.822,False,,97625.0,1.0760000000000005
+Seychelles,SYC,Sub-Saharan Africa,High income,False,2020,22.152,29.821,26.009,False,,98462.0,-7.6690000000000005
+Seychelles,SYC,Sub-Saharan Africa,High income,False,2023,17.112,23.465,20.365,False,,119773.0,-6.3530000000000015
+Seychelles,SYC,Sub-Saharan Africa,High income,False,2024,15.827,18.045,16.932,False,,121354.0,-2.2180000000000017
+Sierra Leone,SLE,Sub-Saharan Africa,Low income,False,2018,27.204,24.389,25.913,False,,7554563.0,2.8150000000000013
+Singapore,SGP,East Asia & Pacific,High income,False,2015,4.7,2.7,3.6,False,,5535002.0,2.0
+Singapore,SGP,East Asia & Pacific,High income,False,2016,5.2,2.9,4.1,False,,5607283.0,2.3000000000000003
+Singapore,SGP,East Asia & Pacific,High income,False,2017,5.5,3.6,4.5,False,,5612253.0,1.9
+Singapore,SGP,East Asia & Pacific,High income,False,2018,5.6,3.1,4.3,False,,5638676.0,2.4999999999999996
+Singapore,SGP,East Asia & Pacific,High income,False,2019,5.17,3.19,4.13,False,,5703569.0,1.98
+Singapore,SGP,East Asia & Pacific,High income,False,2020,5.58,3.41,4.46,False,,5685807.0,2.17
+Singapore,SGP,East Asia & Pacific,High income,False,2021,7.288,7.78,7.543,False,,5453566.0,-0.492
+Singapore,SGP,East Asia & Pacific,High income,False,2022,5.619,7.555,6.623,False,,5637022.0,-1.936
+Singapore,SGP,East Asia & Pacific,High income,False,2023,5.912,7.528,6.757,False,,5917648.0,-1.6159999999999997
+Singapore,SGP,East Asia & Pacific,High income,False,2024,5.524,7.274,6.446,False,,6036860.0,-1.75
+Slovak Republic,SVK,Europe & Central Asia,High income,False,2015,14.383,13.582,13.973,False,,5423801.0,0.8009999999999984
+Slovak Republic,SVK,Europe & Central Asia,High income,False,2016,14.172,11.271,12.688,False,,5430798.0,2.901
+Slovak Republic,SVK,Europe & Central Asia,High income,False,2017,14.062,10.673,12.326,False,,5439232.0,3.3889999999999993
+Slovak Republic,SVK,Europe & Central Asia,High income,False,2018,12.331,8.572,10.405,False,,5446771.0,3.7590000000000003
+Slovak Republic,SVK,Europe & Central Asia,High income,False,2019,11.802,9.221,10.479,False,,5454147.0,2.5809999999999995
+Slovak Republic,SVK,Europe & Central Asia,High income,False,2020,11.775,9.773,10.748,False,,5458827.0,2.0020000000000007
+Slovak Republic,SVK,Europe & Central Asia,High income,False,2021,11.487,10.682,11.075,False,,5447247.0,0.8049999999999997
+Slovak Republic,SVK,Europe & Central Asia,High income,False,2022,9.584,10.387,9.995,False,,5431752.0,-0.8030000000000008
+Slovak Republic,SVK,Europe & Central Asia,High income,False,2023,8.044,10.24,9.166,False,,5426740.0,-2.1959999999999997
+Slovak Republic,SVK,Europe & Central Asia,High income,False,2024,8.641,8.853,8.75,False,,5422069.0,-0.21199999999999974
+Slovenia,SVN,Europe & Central Asia,High income,False,2015,9.05,9.95,9.506,False,,2063531.0,-0.8999999999999986
+Slovenia,SVN,Europe & Central Asia,High income,False,2016,6.949,9.084,8.032,False,,2065042.0,-2.135
+Slovenia,SVN,Europe & Central Asia,High income,False,2017,6.259,6.749,6.518,False,,2066388.0,-0.4899999999999993
+Slovenia,SVN,Europe & Central Asia,High income,False,2018,7.217,6.079,6.619,False,,2073894.0,1.138
+Slovenia,SVN,Europe & Central Asia,High income,False,2019,8.136,6.047,7.029,False,,2088385.0,2.0889999999999995
+Slovenia,SVN,Europe & Central Asia,High income,False,2020,8.533,6.929,7.683,False,,2102419.0,1.6039999999999992
+Slovenia,SVN,Europe & Central Asia,High income,False,2021,6.371,6.802,6.597,False,,2108079.0,-0.43099999999999916
+Slovenia,SVN,Europe & Central Asia,High income,False,2022,9.07,7.48,8.234,False,,2112076.0,1.5899999999999999
+Slovenia,SVN,Europe & Central Asia,High income,False,2023,7.484,7.082,7.27,False,,2120461.0,0.40200000000000014
+Slovenia,SVN,Europe & Central Asia,High income,False,2024,6.582,7.59,7.125,False,,2127400.0,-1.008
+"Somalia, Fed. Rep.",SOM,Sub-Saharan Africa,Low income,False,2019,49.728,37.23,43.734,False,,16030971.0,12.498000000000005
+"Somalia, Fed. Rep.",SOM,Sub-Saharan Africa,Low income,False,2022,58.305,42.073,50.951,True,rate>50%; ,17801897.0,16.232
+South Africa,ZAF,Sub-Saharan Africa,Upper middle income,False,2015,33.071,27.948,30.499,False,,56723537.0,5.1229999999999976
+South Africa,ZAF,Sub-Saharan Africa,Upper middle income,False,2016,33.875,28.588,31.222,False,,57259551.0,5.286999999999999
+South Africa,ZAF,Sub-Saharan Africa,Upper middle income,False,2017,33.817,28.228,31.014,False,,57635162.0,5.588999999999999
+South Africa,ZAF,Sub-Saharan Africa,Upper middle income,False,2018,34.152,28.986,31.563,False,,58613001.0,5.166
+South Africa,ZAF,Sub-Saharan Africa,Upper middle income,False,2019,34.276,30.653,32.46,False,,59587885.0,3.6230000000000047
+South Africa,ZAF,Sub-Saharan Africa,Upper middle income,False,2020,33.82,30.983,32.399,False,,60562381.0,2.8369999999999997
+South Africa,ZAF,Sub-Saharan Africa,Upper middle income,False,2021,34.639,31.246,32.94,False,,61502603.0,3.3930000000000042
+South Africa,ZAF,Sub-Saharan Africa,Upper middle income,False,2022,36.64,33.741,35.188,False,,62378410.0,2.899000000000001
+South Africa,ZAF,Sub-Saharan Africa,Upper middle income,False,2023,35.506,32.453,33.977,False,,63212384.0,3.0529999999999973
+South Africa,ZAF,Sub-Saharan Africa,Upper middle income,False,2024,35.606,33.618,34.61,False,,64007187.0,1.9879999999999995
+South Asia,SAS,Aggregates,Aggregates,True,2018,47.8339249421133,15.3212233195242,30.7116876765848,False,,1589164714.0,32.5127016225891
+South Asia,SAS,Aggregates,Aggregates,True,2019,47.2983790808474,15.9972165283406,31.0548470403562,False,,1605412986.0,31.301162552506796
+South Asia,SAS,Aggregates,Aggregates,True,2020,45.4163203146161,17.617202299937,30.5757048004556,False,,1621073417.0,27.799118014679102
+South Asia,SAS,Aggregates,Aggregates,True,2021,43.2555111012436,13.726178768723,27.885240948948,False,,1634785356.0,29.529332332520596
+South Asia,SAS,Aggregates,Aggregates,True,2022,38.8266318565034,11.1178384479667,24.4651982366017,False,,1648009565.0,27.7087934085367
+South Asia,SAS,Aggregates,Aggregates,True,2023,35.590179817654,10.2120292236201,22.4044648732116,False,,1662580579.0,25.378150594033897
+South Asia,SAS,Aggregates,Aggregates,True,2024,36.5059574427135,10.4046434540593,23.1196822324946,False,,1677384532.0,26.1013139886542
+South Asia (IDA & IBRD),TSA,Aggregates,Aggregates,True,2018,47.8339249421133,15.3212233195242,30.7116876765848,False,,1589164714.0,32.5127016225891
+South Asia (IDA & IBRD),TSA,Aggregates,Aggregates,True,2019,47.2983790808474,15.9972165283406,31.0548470403562,False,,1605412986.0,31.301162552506796
+South Asia (IDA & IBRD),TSA,Aggregates,Aggregates,True,2020,45.4163203146161,17.617202299937,30.5757048004556,False,,1621073417.0,27.799118014679102
+South Asia (IDA & IBRD),TSA,Aggregates,Aggregates,True,2021,43.2555111012436,13.726178768723,27.885240948948,False,,1634785356.0,29.529332332520596
+South Asia (IDA & IBRD),TSA,Aggregates,Aggregates,True,2022,38.8266318565034,11.1178384479667,24.4651982366017,False,,1648009565.0,27.7087934085367
+South Asia (IDA & IBRD),TSA,Aggregates,Aggregates,True,2023,35.590179817654,10.2120292236201,22.4044648732116,False,,1662580579.0,25.378150594033897
+South Asia (IDA & IBRD),TSA,Aggregates,Aggregates,True,2024,36.5059574427135,10.4046434540593,23.1196822324946,False,,1677384532.0,26.1013139886542
+Spain,ESP,Europe & Central Asia,High income,False,2015,13.064,16.062,14.603,False,,46422303.0,-2.998000000000001
+Spain,ESP,Europe & Central Asia,High income,False,2016,13.29,14.273,13.793,False,,46458139.0,-0.9830000000000005
+Spain,ESP,Europe & Central Asia,High income,False,2017,11.658,12.62,12.151,False,,46571232.0,-0.9619999999999997
+Spain,ESP,Europe & Central Asia,High income,False,2018,11.193,12.46,11.841,False,,46782011.0,-1.2670000000000012
+Spain,ESP,Europe & Central Asia,High income,False,2019,11.187,11.959,11.584,False,,47118501.0,-0.7720000000000002
+Spain,ESP,Europe & Central Asia,High income,False,2020,12.2,15.089,13.682,False,,47359424.0,-2.889000000000001
+Spain,ESP,Europe & Central Asia,High income,False,2021,10.2,13.104,11.688,False,,47443821.0,-2.904
+Spain,ESP,Europe & Central Asia,High income,False,2022,9.178,9.261,9.221,False,,47786102.0,-0.08299999999999841
+Spain,ESP,Europe & Central Asia,High income,False,2023,8.945,9.635,9.3,False,,48352528.0,-0.6899999999999995
+Spain,ESP,Europe & Central Asia,High income,False,2024,8.81,9.936,9.392,False,,48848840.0,-1.1259999999999994
+Sri Lanka,LKA,South Asia,Upper middle income,False,2015,35.241,17.411,26.63,False,,20970000.0,17.83
+Sri Lanka,LKA,South Asia,Upper middle income,False,2016,35.401,18.069,27.09,False,,21209000.0,17.332000000000004
+Sri Lanka,LKA,South Asia,Upper middle income,False,2017,32.157,16.775,24.722,False,,21453000.0,15.381999999999998
+Sri Lanka,LKA,South Asia,Upper middle income,False,2018,31.06,17.052,24.184,False,,21670000.0,14.008
+Sri Lanka,LKA,South Asia,Upper middle income,False,2019,28.969,13.335,21.213,False,,21803000.0,15.634
+Sri Lanka,LKA,South Asia,Upper middle income,False,2020,27.504,15.331,21.512,False,,21919000.0,12.173000000000002
+Sri Lanka,LKA,South Asia,Upper middle income,False,2021,24.202,14.363,19.378,False,,22156000.0,9.839000000000002
+Sri Lanka,LKA,South Asia,Upper middle income,False,2022,22.321,13.535,18.051,False,,22181000.0,8.786000000000001
+Sri Lanka,LKA,South Asia,Upper middle income,False,2023,22.587,13.736,18.198,False,,22037000.0,8.850999999999999
+Sri Lanka,LKA,South Asia,Upper middle income,False,2024,22.441,11.908,17.234,False,,21916000.0,10.533
+St. Lucia,LCA,Latin America & Caribbean,Upper middle income,False,2016,32.137,35.196,33.633,False,,175646.0,-3.0589999999999975
+St. Lucia,LCA,Latin America & Caribbean,Upper middle income,False,2017,32.265,35.082,33.755,False,,176342.0,-2.817
+St. Lucia,LCA,Latin America & Caribbean,Upper middle income,False,2018,30.905,33.846,32.492,False,,177017.0,-2.9409999999999954
+St. Lucia,LCA,Latin America & Caribbean,Upper middle income,False,2019,27.503,32.122,29.941,False,,177661.0,-4.619
+St. Lucia,LCA,Latin America & Caribbean,Upper middle income,False,2020,32.502,38.304,35.411,False,,178250.0,-5.802
+St. Lucia,LCA,Latin America & Caribbean,Upper middle income,False,2021,38.77,39.589,39.203,False,,178522.0,-0.8189999999999955
+St. Lucia,LCA,Latin America & Caribbean,Upper middle income,False,2022,23.473,30.289,27.088,False,,178781.0,-6.8160000000000025
+St. Lucia,LCA,Latin America & Caribbean,Upper middle income,False,2023,32.777,29.468,30.931,False,,179285.0,3.309000000000001
+St. Lucia,LCA,Latin America & Caribbean,Upper middle income,False,2024,21.025,24.308,22.627,False,,179744.0,-3.2830000000000013
+Sudan,SDN,Sub-Saharan Africa,Low income,False,2022,62.055,29.563,46.529,False,,49383346.0,32.492000000000004
+Suriname,SUR,Latin America & Caribbean,Upper middle income,False,2016,21.849,14.727,18.193,False,,587757.0,7.122
+Sweden,SWE,Europe & Central Asia,High income,False,2015,6.599,7.006,6.809,False,,9799186.0,-0.40700000000000003
+Sweden,SWE,Europe & Central Asia,High income,False,2016,6.178,6.973,6.589,False,,9923085.0,-0.7949999999999999
+Sweden,SWE,Europe & Central Asia,High income,False,2017,6.273,6.274,6.273,False,,10057698.0,-0.001000000000000334
+Sweden,SWE,Europe & Central Asia,High income,False,2018,5.987,6.346,6.174,False,,10175214.0,-0.359
+Sweden,SWE,Europe & Central Asia,High income,False,2019,5.41,5.633,5.527,False,,10278887.0,-0.22299999999999986
+Sweden,SWE,Europe & Central Asia,High income,False,2020,6.414,6.61,6.517,False,,10353442.0,-0.19600000000000062
+Sweden,SWE,Europe & Central Asia,High income,False,2021,4.661,5.426,5.061,False,,10415811.0,-0.7650000000000006
+Sweden,SWE,Europe & Central Asia,High income,False,2022,4.819,5.065,4.948,False,,10486941.0,-0.24600000000000044
+Sweden,SWE,Europe & Central Asia,High income,False,2023,5.16,5.082,5.12,False,,10536632.0,0.07800000000000029
+Sweden,SWE,Europe & Central Asia,High income,False,2024,5.131,5.992,5.576,False,,10569709.0,-0.8609999999999998
+Switzerland,CHE,Europe & Central Asia,High income,False,2015,8.733,9.944,9.351,False,,8282396.0,-1.2110000000000003
+Switzerland,CHE,Europe & Central Asia,High income,False,2016,8.03,9.287,8.672,False,,8373338.0,-1.2570000000000014
+Switzerland,CHE,Europe & Central Asia,High income,False,2017,6.911,9.302,8.133,False,,8451840.0,-2.391
+Switzerland,CHE,Europe & Central Asia,High income,False,2018,6.962,8.845,7.925,False,,8514329.0,-1.883000000000001
+Switzerland,CHE,Europe & Central Asia,High income,False,2019,5.873,9.454,7.707,False,,8575280.0,-3.5810000000000004
+Switzerland,CHE,Europe & Central Asia,High income,False,2020,7.141,10.031,8.621,False,,8638167.0,-2.8900000000000006
+Switzerland,CHE,Europe & Central Asia,High income,False,2021,8.831,10.287,9.578,False,,8704546.0,-1.4560000000000013
+Switzerland,CHE,Europe & Central Asia,High income,False,2022,8.877,9.563,9.23,False,,8777088.0,-0.6859999999999999
+Switzerland,CHE,Europe & Central Asia,High income,False,2023,6.377,6.831,6.611,False,,8888822.0,-0.4540000000000006
+Switzerland,CHE,Europe & Central Asia,High income,False,2024,5.888,7.878,6.915,False,,9005582.0,-1.9900000000000002
+Tajikistan,TJK,Europe & Central Asia,Lower middle income,False,2016,57.628,26.314,41.328,False,,8865631.0,31.314
+Tanzania,TZA,Sub-Saharan Africa,Lower middle income,False,2020,15.787,7.254,11.671,False,,60972798.0,8.533000000000001
+Tanzania,TZA,Sub-Saharan Africa,Lower middle income,False,2024,17.659,7.771,12.828,False,,68560157.0,9.887999999999998
+Thailand,THA,East Asia & Pacific,Upper middle income,False,2015,18.008,9.253,13.591,False,,70540795.0,8.754999999999999
+Thailand,THA,East Asia & Pacific,Upper middle income,False,2016,19.398,10.621,14.966,False,,70859841.0,8.777
+Thailand,THA,East Asia & Pacific,Upper middle income,False,2017,19.685,11.573,15.585,False,,71160187.0,8.111999999999998
+Thailand,THA,East Asia & Pacific,Upper middle income,False,2018,18.915,10.743,14.782,False,,71376079.0,8.171999999999999
+Thailand,THA,East Asia & Pacific,Upper middle income,False,2019,18.607,11.245,14.88,False,,71522271.0,7.362
+Thailand,THA,East Asia & Pacific,Upper middle income,False,2020,18.528,11.83,15.135,False,,71641484.0,6.697999999999999
+Thailand,THA,East Asia & Pacific,Upper middle income,False,2021,18.237,11.36,14.751,False,,71727332.0,6.876999999999999
+Thailand,THA,East Asia & Pacific,Upper middle income,False,2022,16.374,10.336,13.347,False,,71735329.0,6.0379999999999985
+Thailand,THA,East Asia & Pacific,Upper middle income,False,2023,15.546,9.396,12.463,False,,71702435.0,6.149999999999999
+Thailand,THA,East Asia & Pacific,Upper middle income,False,2024,15.804,9.859,12.824,False,,71668011.0,5.945
+Timor-Leste,TLS,East Asia & Pacific,Lower middle income,False,2015,24.482,17.545,21.004,False,,1205131.0,6.936999999999998
+Timor-Leste,TLS,East Asia & Pacific,Lower middle income,False,2016,25.695,16.233,20.951,False,,1228312.0,9.462
+Timor-Leste,TLS,East Asia & Pacific,Lower middle income,False,2021,32.565,29.828,31.171,False,,1350139.0,2.7369999999999983
+Timor-Leste,TLS,East Asia & Pacific,Lower middle income,False,2022,29.192,29.053,29.122,False,,1369295.0,0.13899999999999935
+Togo,TGO,Sub-Saharan Africa,Lower middle income,False,2015,20.874,15.053,17.759,False,,7071502.0,5.820999999999998
+Togo,TGO,Sub-Saharan Africa,Lower middle income,False,2017,31.534,18.28,25.078,False,,7324386.0,13.253999999999998
+Togo,TGO,Sub-Saharan Africa,Lower middle income,False,2019,14.862,5.681,10.398,False,,7619925.0,9.181000000000001
+Togo,TGO,Sub-Saharan Africa,Lower middle income,False,2022,15.486,10.347,13.02,False,,8068616.0,5.139000000000001
+Tonga,TON,East Asia & Pacific,Upper middle income,False,2016,31.468,17.617,24.218,False,,105524.0,13.850999999999999
+Tonga,TON,East Asia & Pacific,Upper middle income,False,2018,30.385,25.363,27.922,False,,105567.0,5.022000000000002
+Tonga,TON,East Asia & Pacific,Upper middle income,False,2021,23.276,13.816,18.677,False,,105490.0,9.459999999999999
+Tonga,TON,East Asia & Pacific,Upper middle income,False,2023,27.826,23.255,25.611,False,,104597.0,4.5710000000000015
+Trinidad and Tobago,TTO,Latin America & Caribbean,High income,False,2019,18.19,11.303,14.605,False,,1363985.0,6.8870000000000005
+Trinidad and Tobago,TTO,Latin America & Caribbean,High income,False,2020,21.496,12.975,17.057,False,,1366725.0,8.520999999999999
+Trinidad and Tobago,TTO,Latin America & Caribbean,High income,False,2021,17.455,13.54,15.465,False,,1367558.0,3.914999999999999
+Trinidad and Tobago,TTO,Latin America & Caribbean,High income,False,2022,18.073,15.696,16.882,False,,1365805.0,2.3770000000000007
+Trinidad and Tobago,TTO,Latin America & Caribbean,High income,False,2023,16.912,11.768,14.381,False,,1367510.0,5.143999999999998
+Trinidad and Tobago,TTO,Latin America & Caribbean,High income,False,2024,18.035,13.631,15.847,False,,1368333.0,4.404
+Tunisia,TUN,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2019,26.582,26.986,26.788,False,,11875081.0,-0.4039999999999999
+Tunisia,TUN,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2021,18.335,20.638,19.53,False,,12048622.0,-2.303000000000001
+Tunisia,TUN,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2022,22.086,25.378,23.768,False,,12119334.0,-3.2920000000000016
+Tunisia,TUN,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2023,20.791,24.43,22.648,False,,12200431.0,-3.6389999999999993
+Turkiye,TUR,Europe & Central Asia,Upper middle income,False,2015,33.808,14.287,24.032,False,,78218479.0,19.521
+Turkiye,TUR,Europe & Central Asia,Upper middle income,False,2016,33.499,14.563,23.964,False,,79277962.0,18.936
+Turkiye,TUR,Europe & Central Asia,Upper middle income,False,2017,34.046,14.602,24.188,False,,80312698.0,19.444
+Turkiye,TUR,Europe & Central Asia,Upper middle income,False,2018,33.554,15.643,24.461,False,,81407204.0,17.911
+Turkiye,TUR,Europe & Central Asia,Upper middle income,False,2019,33.977,18.337,26.052,False,,82579440.0,15.639999999999997
+Turkiye,TUR,Europe & Central Asia,Upper middle income,False,2020,35.74,21.218,28.335,False,,83384680.0,14.522000000000002
+Turkiye,TUR,Europe & Central Asia,Upper middle income,False,2021,32.37,17.464,24.753,False,,84147318.0,14.905999999999999
+Turkiye,TUR,Europe & Central Asia,Upper middle income,False,2022,32.314,16.359,24.158,False,,84979913.0,15.954999999999998
+Turkiye,TUR,Europe & Central Asia,Upper middle income,False,2023,29.776,15.615,22.494,False,,85325965.0,14.161
+Turkiye,TUR,Europe & Central Asia,Upper middle income,False,2024,30.124,16.22,22.946,False,,85518661.0,13.904
+Tuvalu,TUV,East Asia & Pacific,Upper middle income,False,2016,45.779,24.368,34.258,False,,10930.0,21.411000000000005
+Tuvalu,TUV,East Asia & Pacific,Upper middle income,False,2017,44.846,46.177,45.536,False,,10869.0,-1.331000000000003
+Tuvalu,TUV,East Asia & Pacific,Upper middle income,False,2022,35.537,33.298,34.349,False,,9992.0,2.238999999999997
+Uganda,UGA,Sub-Saharan Africa,Low income,False,2017,22.142,13.761,18.104,False,,40177388.0,8.381
+Uganda,UGA,Sub-Saharan Africa,Low income,False,2019,14.296,7.131,10.684,False,,42999637.0,7.164999999999999
+Uganda,UGA,Sub-Saharan Africa,Low income,False,2021,17.767,9.343,13.765,False,,45910930.0,8.424
+Ukraine,UKR,Europe & Central Asia,Upper middle income,False,2015,20.47,14.93,17.63,False,,45784896.0,5.539999999999999
+Ukraine,UKR,Europe & Central Asia,Upper middle income,False,2016,21.32,15.36,18.26,False,,45616832.0,5.960000000000001
+Ukraine,UKR,Europe & Central Asia,Upper middle income,False,2017,19.65,13.46,16.47,False,,45436041.0,6.189999999999998
+United Arab Emirates,ARE,"Middle East, North Africa, Afghanistan & Pakistan",High income,False,2021,17.681,6.403,10.717,False,,9575152.0,11.278000000000002
+United Arab Emirates,ARE,"Middle East, North Africa, Afghanistan & Pakistan",High income,False,2022,17.622,5.579,9.985,False,,10074977.0,12.043
+United Arab Emirates,ARE,"Middle East, North Africa, Afghanistan & Pakistan",High income,False,2023,14.891,5.95,8.917,False,,10483751.0,8.940999999999999
+United Kingdom,GBR,Europe & Central Asia,High income,False,2015,14.105,11.722,12.895,False,,65087000.0,2.383000000000001
+United Kingdom,GBR,Europe & Central Asia,High income,False,2016,13.15,12.252,12.692,False,,65606000.0,0.8979999999999997
+United Kingdom,GBR,Europe & Central Asia,High income,False,2017,12.267,12.255,12.261,False,,65964000.0,0.011999999999998678
+United Kingdom,GBR,Europe & Central Asia,High income,False,2018,13.037,11.659,12.333,False,,66287000.0,1.3780000000000001
+United Kingdom,GBR,Europe & Central Asia,High income,False,2019,12.155,12.508,12.335,False,,66628000.0,-0.35299999999999976
+United Kingdom,GBR,Europe & Central Asia,High income,False,2020,11.916,13.264,12.607,False,,66740000.0,-1.347999999999999
+United Kingdom,GBR,Europe & Central Asia,High income,False,2021,10.49,12.287,11.41,False,,66978000.0,-1.7970000000000006
+United Kingdom,GBR,Europe & Central Asia,High income,False,2022,11.07,12.521,11.809,False,,67636000.0,-1.4510000000000005
+United Kingdom,GBR,Europe & Central Asia,High income,False,2023,12.122,13.459,12.802,False,,68526000.0,-1.3369999999999997
+United Kingdom,GBR,Europe & Central Asia,High income,False,2024,13.09,15.468,14.3,False,,69281000.0,-2.378
+United States,USA,North America,High income,False,2015,13.335,11.561,12.442,False,,321815121.0,1.774000000000001
+United States,USA,North America,High income,False,2016,12.812,11.233,12.017,False,,324353340.0,1.5789999999999988
+United States,USA,North America,High income,False,2017,11.761,10.195,10.972,False,,326608609.0,1.565999999999999
+United States,USA,North America,High income,False,2018,11.543,10.309,10.922,False,,328529577.0,1.234
+United States,USA,North America,High income,False,2019,10.934,9.89,10.409,False,,330226227.0,1.0439999999999987
+United States,USA,North America,High income,False,2020,14.194,13.593,13.892,False,,331578104.0,0.6010000000000009
+United States,USA,North America,High income,False,2021,12.621,11.791,12.204,False,,332100166.0,0.8300000000000001
+United States,USA,North America,High income,False,2022,11.723,10.768,11.244,False,,333996304.0,0.9550000000000001
+United States,USA,North America,High income,False,2023,11.391,10.995,11.191,False,,336755052.0,0.3960000000000008
+United States,USA,North America,High income,False,2024,11.994,11.206,11.597,False,,340003797.0,0.7880000000000003
+Uruguay,URY,Latin America & Caribbean,High income,False,2015,22.303,15.39,18.733,False,,3368017.0,6.913
+Uruguay,URY,Latin America & Caribbean,High income,False,2016,22.16,15.409,18.682,False,,3379283.0,6.7509999999999994
+Uruguay,URY,Latin America & Caribbean,High income,False,2017,21.179,14.728,17.868,False,,3388438.0,6.450999999999999
+Uruguay,URY,Latin America & Caribbean,High income,False,2018,20.782,15.387,17.954,False,,3394534.0,5.395
+Uruguay,URY,Latin America & Caribbean,High income,False,2019,20.172,15.369,17.685,False,,3397206.0,4.803000000000001
+Uruguay,URY,Latin America & Caribbean,High income,False,2020,18.901,15.434,17.108,False,,3398968.0,3.4670000000000005
+Uruguay,URY,Latin America & Caribbean,High income,False,2021,16.478,13.534,14.94,False,,3396695.0,2.944000000000001
+Uruguay,URY,Latin America & Caribbean,High income,False,2022,15.106,13.476,14.273,False,,3390913.0,1.629999999999999
+Uruguay,URY,Latin America & Caribbean,High income,False,2023,15.896,13.88,14.863,False,,3388081.0,2.016
+Uruguay,URY,Latin America & Caribbean,High income,False,2024,15.139,12.959,14.028,False,,3386588.0,2.1799999999999997
+Vanuatu,VUT,East Asia & Pacific,Lower middle income,False,2019,38.696,30.128,34.5,False,,291985.0,8.567999999999998
+Vanuatu,VUT,East Asia & Pacific,Lower middle income,False,2020,50.188,44.926,47.532,False,,298858.0,5.2620000000000005
+"Venezuela, RB",VEN,Latin America & Caribbean,Lower middle income,False,2016,27.276,13.553,20.253,False,,30765720.0,13.722999999999999
+"Venezuela, RB",VEN,Latin America & Caribbean,Lower middle income,False,2017,30.969,15.108,22.847,False,,30565323.0,15.861
+"Venezuela, RB",VEN,Latin America & Caribbean,Lower middle income,False,2020,30.1,44.04,37.13,False,,28444077.0,-13.939999999999998
+Viet Nam,VNM,East Asia & Pacific,Upper middle income,False,2015,12.623,7.295,9.884,False,,92823254.0,5.327999999999999
+Viet Nam,VNM,East Asia & Pacific,Upper middle income,False,2016,11.84,7.206,9.47,False,,94000117.0,4.6339999999999995
+Viet Nam,VNM,East Asia & Pacific,Upper middle income,False,2017,12.013,7.512,9.702,False,,95176977.0,4.501
+Viet Nam,VNM,East Asia & Pacific,Upper middle income,False,2018,10.631,6.001,8.305,False,,96237319.0,4.63
+Viet Nam,VNM,East Asia & Pacific,Upper middle income,False,2019,15.085,11.521,13.237,False,,97173776.0,3.564
+Viet Nam,VNM,East Asia & Pacific,Upper middle income,False,2020,16.022,12.463,14.184,False,,98079191.0,3.5589999999999993
+Viet Nam,VNM,East Asia & Pacific,Upper middle income,False,2021,16.276,13.651,14.922,False,,98935098.0,2.625
+Viet Nam,VNM,East Asia & Pacific,Upper middle income,False,2022,12.384,9.832,11.062,False,,99680655.0,2.5519999999999996
+Viet Nam,VNM,East Asia & Pacific,Upper middle income,False,2023,11.759,9.947,10.818,False,,100352192.0,1.8120000000000012
+Viet Nam,VNM,East Asia & Pacific,Upper middle income,False,2024,11.379,9.189,10.253,False,,100987686.0,2.1899999999999995
+West Bank and Gaza,PSE,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2015,35.974,24.018,29.854,False,,4270092.0,11.955999999999996
+West Bank and Gaza,PSE,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2016,37.253,24.35,30.648,False,,4367088.0,12.902999999999999
+West Bank and Gaza,PSE,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2017,37.315,25.927,31.484,False,,4454805.0,11.387999999999998
+West Bank and Gaza,PSE,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2018,37.432,26.326,31.749,False,,4569087.0,11.106000000000002
+West Bank and Gaza,PSE,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2019,36.621,21.933,29.11,False,,4685306.0,14.688000000000002
+West Bank and Gaza,PSE,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2020,35.522,25.39,30.344,False,,4803269.0,10.131999999999998
+West Bank and Gaza,PSE,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2021,33.522,22.832,28.062,False,,4922749.0,10.689999999999998
+West Bank and Gaza,PSE,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2022,31.186,19.936,25.443,False,,5043612.0,11.25
+West Bank and Gaza,PSE,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2024,27.871,25.634,26.729,False,,5289152.0,2.2369999999999983
+Zambia,ZMB,Sub-Saharan Africa,Lower middle income,False,2015,46.791,35.642,41.371,False,,16399089.0,11.148999999999994
+Zambia,ZMB,Sub-Saharan Africa,Lower middle income,False,2017,34.485,23.247,29.342,False,,17441320.0,11.238
+Zambia,ZMB,Sub-Saharan Africa,Lower middle income,False,2018,36.88,28.329,32.826,False,,17973569.0,8.551000000000002
+Zambia,ZMB,Sub-Saharan Africa,Lower middle income,False,2019,37.569,26.828,32.543,False,,18513839.0,10.741000000000003
+Zambia,ZMB,Sub-Saharan Africa,Lower middle income,False,2020,35.512,25.771,31.055,False,,19059395.0,9.741
+Zambia,ZMB,Sub-Saharan Africa,Lower middle income,False,2021,36.166,26.533,31.361,False,,19603607.0,9.632999999999996
+Zambia,ZMB,Sub-Saharan Africa,Lower middle income,False,2022,33.469,25.247,29.368,False,,20152938.0,8.222000000000001
+Zambia,ZMB,Sub-Saharan Africa,Lower middle income,False,2023,32.336,25.422,28.926,False,,20723965.0,6.913999999999998
+Zambia,ZMB,Sub-Saharan Africa,Lower middle income,False,2024,31.37,22.013,26.694,False,,21314956.0,9.357
+Zimbabwe,ZWE,Sub-Saharan Africa,Lower middle income,False,2019,36.174,22.633,29.368,False,,15271368.0,13.541
+Zimbabwe,ZWE,Sub-Saharan Africa,Lower middle income,False,2021,35.561,25.3,30.431,False,,15797210.0,10.261
+Zimbabwe,ZWE,Sub-Saharan Africa,Lower middle income,False,2022,37.689,26.635,32.236,False,,16069056.0,11.053999999999998
+Zimbabwe,ZWE,Sub-Saharan Africa,Lower middle income,False,2023,36.045,23.764,29.98,False,,16340822.0,12.281000000000002
+Zimbabwe,ZWE,Sub-Saharan Africa,Lower middle income,False,2024,42.968,28.689,35.994,False,,16634373.0,14.279000000000003
