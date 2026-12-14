@@ -22,6 +22,15 @@ STEPS = [
     ("dashboard.py", "Building interactive dashboard"),
 ]
 
+# Decision stories (each is self-contained and re-uses data/clean)
+STORY_STEPS = [
+    ("stories/01_prioritization/analysis.py", "Story 01: Prioritization"),
+    ("stories/02_shock_recovery/analysis.py", "Story 02: Shock & Recovery"),
+    ("stories/03_unemp_vs_inactivity/analysis.py", "Story 03: Unemployment vs Inactivity"),
+    ("stories/04_gender_gap_trend/analysis.py", "Story 04: Gender Gap Trend"),
+    ("stories/05_positive_deviance/analysis.py", "Story 05: Positive Deviance"),
+]
+
 
 def main():
     print("=" * 60)
@@ -34,6 +43,23 @@ def main():
         print(f"{'-' * 50}")
         result = subprocess.run(
             [sys.executable, str(SRC / script)],
+            cwd=str(BASE),
+            env={**os.environ, "PYTHONIOENCODING": "utf-8"},
+        )
+        if result.returncode != 0:
+            print(f"\n** {script} failed with return code {result.returncode}")
+            sys.exit(result.returncode)
+
+    # Run decision stories
+    print(f"\n{'=' * 60}")
+    print("  Decision Stories")
+    print(f"{'=' * 60}")
+    for script, desc in STORY_STEPS:
+        print(f"\n{'-' * 50}")
+        print(f">> {desc}")
+        print(f"{'-' * 50}")
+        result = subprocess.run(
+            [sys.executable, str(BASE / script)],
             cwd=str(BASE),
             env={**os.environ, "PYTHONIOENCODING": "utf-8"},
         )
